@@ -1186,6 +1186,29 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 **Правило:** вопрос — *wem?* (кому?). Приставочные *ab-, an-, auf-, bei-, ein-, entgegen-, nach-, vor-, zu-* часто дают Dativ: *nachlaufen, zusehen, beistehen*.
 
+### «Перевёртыши»: кто подлежащее у gefallen, fehlen, schmecken
+
+У части глаголов с Dativ русская и немецкая фраза устроены одинаково: человек — в дательном, предмет — подлежащее. Ошибка возникает, когда русский переводит через «я»: «я скучаю», «я люблю (на вкус)».
+
+| Русская фраза | Немецкая | Подлежащее |
+|---|---|---|
+| Я по тебе скучаю. | *Du fehlst mir.* | *du* — «ты мне не хватаешь» |
+| Мне не хватает денег. | *Mir fehlt das Geld.* / *Es fehlt mir an Geld.* | *das Geld* / безличное *es* |
+| Мне нравятся эти туфли. | *Die Schuhe gefallen mir.* | *die Schuhe* — глагол во мн. числе |
+| Мне вкусно. | *Es schmeckt mir.* | *es* |
+| Мне идёт эта куртка. | *Die Jacke steht mir.* | *die Jacke* |
+| Мне подходит в пятницу. | *Freitag passt mir.* | *Freitag* |
+| Мне это удалось. | *Das ist mir gelungen.* | *das* |
+| Мне холодно. | *Mir ist kalt.* | безличное (без *es* в начале фразы) |
+| Мне плохо. | *Mir ist schlecht.* | безличное: тошнит, а не «мне плохо в жизни» |
+| Мне это неважно. | *Das ist mir egal.* | *das* |
+
+**Ловушки:**
+
+- ❌ *Ich bin kalt* — значит «я холодный (по характеру)». ✔ *Mir ist kalt.* — Мне холодно.
+- ❌ *Ich fehle dich* — ✔ *Du fehlst mir.* Порядок можно менять, падежи — нет: *Mir fehlst du.* — Мне не хватает именно тебя.
+- *Gefallen* и *mögen*: *Ich mag Kaffee* — Я люблю кофе (вообще); *Der Kaffee gefällt mir* звучит странно — о еде говорят *schmecken*: *Der Kaffee schmeckt mir.* — Мне нравится этот кофе.
+
 ### Глаголы с Akkusativ и Dativ одновременно
 
 *Kosten, geben, schicken, zeigen, schenken, sagen, erklären, erzählen, empfehlen, leihen, verbieten, erlauben*: человек — Dativ, предмет — Akkusativ.
@@ -1610,6 +1633,23 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - **Условное без *wenn*:** *Hätte ich Zeit, würde ich kommen.* — Если бы у меня было время, я бы пришёл. (глагол на первом месте вместо *wenn*).
 - **Вводные слова** (*also, nun, ja, nein, na ja*): не влияют на порядок: *Also, ich komme jetzt.*
 - **Акцент:** *Das habe ich nicht gesagt!* — Этого я не говорил! (дополнение на первом месте для акцента).
+
+### Выделение: первое место, es war … der, was … ist
+
+Первое место в немецком предложении (*Vorfeld*) — главный инструмент выделения. Перед глаголом можно поставить почти любую часть предложения, и она получит логическое ударение. Русский делает то же интонацией и словом «именно».
+
+| Приём | Пример и перевод |
+|---|---|
+| **Дополнение в начале** | *Den Film habe ich schon gesehen.* — Этот фильм я уже видел. *Meinem Bruder habe ich nichts gesagt.* — Брату я ничего не сказал. |
+| **Обстоятельство в начале** | *Gestern war ich nicht da.* — Вчера меня не было. |
+| **Es war …, der / die / das …** | *Es war Anna, die angerufen hat.* — Звонила именно Анна. *Es ist dieser Punkt, den ich nicht verstehe.* — Именно этот пункт я не понимаю. |
+| **Was …, ist …** | *Was ich brauche, ist Ruhe.* — Что мне нужно, так это покой. *Was mich stört, ist der Lärm.* — Меня раздражает шум. |
+| **Der / die / das + указание** | *Den kenne ich!* [разг.] — Его-то я знаю! *Das habe ich nicht gewusst.* — Этого я не знал. |
+| **Частицы** | *Gerade das ist das Problem.* — Именно в этом проблема. *Ausgerechnet heute!* — И как назло именно сегодня! *Sogar Max kommt.* — Даже Макс придёт. |
+
+**Конструкция с *es war … der* встречается реже, чем в английском.** Немецкий обычно обходится порядком слов и ударением: *Anna hat angerufen* с ударением на *Anna* — «Звонила Анна». Поэтому начинайте с перестановки, а не с *es war*.
+
+**Ловушка:** после вынесенного вперёд элемента глагол по-прежнему второй: ❌ *Den Film ich habe gesehen* — ✔ *Den Film habe ich gesehen.*
 
 ### Типичные ошибки русскоязычных
 
@@ -4970,6 +5010,19 @@ Hauptstraße 12
 - *Das war ein toller Abend.* — Это был чудесный вечер.
 - *Es hat mir sehr gut gefallen.* — Мне очень понравилось.
 
+### Экстренные случаи
+
+- *Hilfe!* — Помогите! *Haltet den Dieb!* — Держите вора!
+- *Rufen Sie bitte einen Krankenwagen!* — Вызовите, пожалуйста, скорую!
+- *Es hat einen Unfall gegeben.* — Произошла авария.
+- *Man hat mir die Brieftasche gestohlen.* — У меня украли кошелёк.
+- *Ich möchte eine Anzeige erstatten.* — Я хочу подать заявление в полицию.
+- *Ich habe meinen Pass verloren.* — Я потерял паспорт.
+- *Wo ist die nächste Polizeiwache?* — Где ближайший полицейский участок? (Австрия: *die Polizeiinspektion*)
+- *Feuer!* — Пожар! *Es brennt!* — Горит!
+
+**Номера:** 112 — скорая и пожарные (вся Европа), 110 — полиция (Германия), 133 — полиция (Австрия), 117 — полиция (Швейцария). *der Notruf* — экстренный вызов; *die Notaufnahme* — приёмный покой; *der Notarzt* — врач скорой помощи.
+
 :::
 
 ::: {.colloquial-section}
@@ -5208,7 +5261,199 @@ Hauptstraße 12
 
 ::: {.colloquial-section}
 
-## 47. Сленг, молодёжная речь и сокращения {#сленг}
+## 47. Город, улица и транспорт {#город-и-транспорт}
+
+Слова и фразы для улицы, дороги и транспорта. Самые нужные фразы о поездах и дороге — в разделе 44, расстояния и ориентиры — в разделе 46. Здесь — подробнее: светофор и переход, городской транспорт, такси, вождение и велосипед. Варианты Австрии и Швейцарии помечены (Австрия), (Швейцария).
+
+### Как объяснить дорогу
+
+| Что сказать | По-немецки | Комментарий |
+|---|---|---|
+| Идите прямо | *Gehen Sie geradeaus.* | *immer geradeaus* — всё время прямо. |
+| Поверните направо / налево | *Biegen Sie rechts / links ab.* | *abbiegen* — сворачивать; в разговоре проще: *Gehen Sie rechts.* — Идите направо. |
+| Вторая улица налево | *die zweite Straße links* | *Nehmen Sie die zweite links.* — Свернёте на вторую налево. |
+| Перейдите улицу | *Gehen Sie über die Straße.* | *über die Kreuzung* — через перекрёсток. |
+| До светофора | *bis zur Ampel* | *An der Ampel links.* — На светофоре налево. |
+| На перекрёстке | *an der Kreuzung* | *am Kreisverkehr* — на круговом движении. |
+| В конце улицы | *am Ende der Straße* | *Es ist am Ende der Straße auf der linken Seite.* — Это в конце улицы, по левую сторону. |
+| Напротив | *gegenüber* | *gegenüber vom Rathaus* / *dem Rathaus gegenüber* — напротив ратуши. |
+| Вы не ошибётесь | *Sie können es nicht verfehlen.* | Вы его точно увидите. |
+
+**Падеж направления.** «Куда?» — *zu* + Dativ к объекту: *zum Bahnhof, zur Post*; «по» — *entlang* после существительного: *Gehen Sie die Straße entlang.* — Идите вдоль этой улицы. Подробно о предлогах места — в разделе 29.
+
+### Светофор, переход, перекрёсток
+
+| Что сказать | По-немецки | Комментарий |
+|---|---|---|
+| Светофор | *die Ampel, -n* | *Die Ampel ist rot.* — Горит красный. |
+| Загорелся зелёный | *Die Ampel ist grün geworden.* / *Es ist grün.* [разг.] | |
+| Жёлтый | *Gelb* | *bei Gelb fahren* — проехать на жёлтый. |
+| Проехать на красный | *über Rot fahren* / *bei Rot über die Ampel fahren* | *Er ist über Rot gefahren.* — Он проехал на красный. |
+| Перейти на красный | *bei Rot über die Straße gehen* | В Германии на красный не переходят даже на пустой улице: это частая тема замечаний. |
+| Пешеходный переход | *der Zebrastreifen, -* | *der Fußgängerüberweg* — официально. В Швейцарии — *der Fussgängerstreifen*. |
+| Пешеходный светофор | *die Fußgängerampel* | *das Ampelmännchen* — человечек на светофоре; восточногерманский человечек в шляпе стал символом Берлина. |
+| Уступи дорогу | *Vorfahrt gewähren* | *Rechts vor links* — помеха справа: правило на перекрёстках без знаков. |
+
+**Тротуар:** *der Bürgersteig, der Gehweg* (Швейцария: *das Trottoir*). **Проезжая часть:** *die Fahrbahn*. **Обочина:** *der Straßenrand*.
+
+### Общественный транспорт
+
+| Слово | Значение | Пример и перевод |
+|---|---|---|
+| *die Haltestelle, -n* | остановка | *An der nächsten Haltestelle steigen wir aus.* — На следующей остановке выходим. |
+| *die U-Bahn / S-Bahn* | метро / городская электричка | *Nimm die U2 bis Alexanderplatz.* — Езжай на U2 до Александерплац. |
+| *die Straßenbahn* / *die Tram* | трамвай | *die Bim* [разг., Австрия] — трамвай. |
+| *das Gleis, -e* | путь, платформа | *Der Zug fährt von Gleis 7.* — Поезд отходит с седьмого пути. |
+| *die Fahrkarte, -n* / *das Ticket, -s* | билет | Швейцария: *das Billett*; Австрия: *der Fahrschein*. |
+| *der Fahrkartenautomat* | билетный автомат | *Am Automaten kann man auch mit Karte zahlen.* — В автомате можно платить и картой. |
+| *entwerten* | прокомпостировать | *Bitte entwerten Sie Ihre Fahrkarte.* — Прокомпостируйте билет. |
+| *umsteigen* | пересесть | *In Köln musst du umsteigen.* — В Кёльне нужно пересесть. |
+| *einsteigen / aussteigen* | сесть / выйти | *Bitte nicht mehr einsteigen!* — Посадка закончена! |
+| *der Anschluss* | пересадочный поезд, стыковка | *Ich habe meinen Anschluss verpasst.* — Я опоздал на пересадку. |
+| *die Verspätung* | опоздание | *Der Zug hat zwanzig Minuten Verspätung.* — Поезд опаздывает на двадцать минут. |
+| *der Schienenersatzverkehr* | автобус вместо поезда (при ремонте) | Слово, которое знает каждый пассажир в Германии. |
+| *der Berufsverkehr* | час пик | *Im Berufsverkehr ist die S-Bahn voll.* — В час пик электричка забита. |
+
+**Контроль:** *die Fahrkartenkontrolle* — проверка билетов; *der Kontrolleur* — контролёр; *schwarzfahren* — ехать зайцем.
+
+### Такси и приложения
+
+- *Können Sie mir ein Taxi rufen?* — Можете вызвать мне такси?
+- *Ich bestelle mir ein Taxi über die App.* — Я закажу такси через приложение.
+- *Zum Hauptbahnhof, bitte.* — На центральный вокзал, пожалуйста.
+- *Können Sie hier halten?* — Можете здесь остановиться?
+- *Stimmt so.* — Сдачи не надо. (самая частая формула при оплате)
+
+**Слова:** *der Taxistand* — стоянка такси; *der Fahrpreis* — стоимость поездки; *das Trinkgeld* — чаевые (обычно округляют сумму или дают 5–10 %).
+
+### За рулём
+
+| Слово | Значение | Пример и перевод |
+|---|---|---|
+| *tanken* | заправляться | *Ich muss noch tanken.* — Мне ещё нужно заправиться. *die Tankstelle* — заправка. |
+| *das Benzin / der Diesel* | бензин / дизель | *Super oder Diesel?* — Бензин или дизель? |
+| *die Autobahn, -en* | автобан | На многих участках нет ограничения скорости; *die Raststätte* — придорожный комплекс. |
+| *der Stau, -s* | пробка | *Wir stehen im Stau.* — Мы стоим в пробке. |
+| *parken* (Швейцария: *parkieren*) | парковаться | *Hier darf man nicht parken.* — Здесь нельзя парковаться. *der Parkplatz* — парковка, место; *das Parkhaus* — многоуровневая стоянка. |
+| *der Führerschein* | права | *den Führerschein machen* — учиться на права. |
+| *der Strafzettel / das Knöllchen* [разг.] | штраф | *Ich habe ein Knöllchen bekommen.* — Мне выписали штраф за парковку. |
+| *die Vignette* | дорожная наклейка | Нужна на автомагистралях Австрии и Швейцарии. |
+| *die Umleitung* | объезд | *Wegen einer Baustelle gibt es eine Umleitung.* — Из-за ремонта объезд. |
+
+**Полезные фразы:**
+
+- *Ich habe eine Panne.* — У меня сломалась машина.
+- *Ich habe einen Platten.* [разг.] — У меня спустило колесо.
+- *Ich wurde geblitzt.* [разг.] — Меня сфотографировала камера (за превышение скорости).
+- *Fahr rechts ran.* [разг.] — Прижмись вправо, остановись.
+
+### Пешком, на велосипеде и самокате
+
+- *Das ist zu Fuß erreichbar.* — Туда можно дойти пешком.
+- *Lass uns laufen.* [разг.] — Давай пешком. (*laufen* в разговоре — «идти пешком», не только «бежать»)
+- *das Fahrrad, das Rad* — велосипед; Швейцария: *das Velo*. *Rad fahren* — ездить на велосипеде.
+- *der Radweg* — велодорожка. Пешеходам на велодорожку заходить нельзя: велосипедисты звонят и ругаются.
+- *der E-Scooter* — электросамокат; *der Roller* — самокат, мопед.
+- *Achtung, Radfahrer!* — Осторожно, велосипедисты!
+
+### Ситуации
+
+- *Fährt dieser Bus in die Innenstadt?* — Этот автобус идёт в центр?
+- *Wie viele Stationen sind es noch?* — Сколько ещё остановок?
+- *Können Sie mir Bescheid sagen, wenn wir da sind?* — Скажете мне, когда приедем?
+- *Der Zug fällt heute aus.* — Поезд сегодня отменён.
+- *Ich habe meine Haltestelle verpasst.* — Я проехал свою остановку.
+- *Wo kann ich hier ein Fahrrad leihen?* — Где здесь можно взять велосипед напрокат?
+
+:::
+
+::: {.colloquial-section}
+
+## 48. Идиомы и устойчивые выражения {#идиомы}
+
+Идиомы (*Redewendungen*) не переводятся по словам. Немецкие выражения часто строятся на бытовых образах: колбаса, пиво, кошка, помидоры. Буквальный перевод дан в скобках, когда он помогает запомнить образ.
+
+### Еда и напитки
+
+| Выражение | Значение | Пример и перевод |
+|---|---|---|
+| *Das ist mir Wurst / wurscht.* [разг.] (мне это колбаса) | мне всё равно | *Ob wir gehen oder bleiben, ist mir Wurst.* — Пойдём мы или останемся, мне без разницы. |
+| *Es geht um die Wurst.* (речь о колбасе) | решающий момент | *Jetzt geht's um die Wurst!* — Сейчас всё решится! |
+| *Das ist nicht mein Bier.* (не моё пиво) | не моё дело | *Was er macht, ist nicht mein Bier.* — Что он делает — не моё дело. |
+| *Tomaten auf den Augen haben* (помидоры на глазах) | не замечать очевидного | *Hast du Tomaten auf den Augen?* — Ты что, ослеп? |
+| *seinen Senf dazugeben* (добавить свою горчицу) | вставить свои пять копеек | *Er muss immer seinen Senf dazugeben.* — Ему всегда надо вставить свои пять копеек. |
+| *Das ist ein Kinderspiel.* | проще простого | *Die Prüfung war ein Kinderspiel.* — Экзамен был проще пареной репы. |
+| *die Extrawurst* (отдельная колбаса) | особое отношение | *Er will immer eine Extrawurst.* — Ему всегда нужны особые условия. |
+
+### Тело
+
+| Выражение | Значение | Пример и перевод |
+|---|---|---|
+| *Daumen drücken* (жать большие пальцы) | держать кулаки | *Ich drücke dir die Daumen!* — Держу за тебя кулаки! |
+| *jemandem auf den Keks / Wecker gehen* [разг.] | действовать на нервы | *Du gehst mir auf den Keks!* — Ты меня достал! |
+| *Hals- und Beinbruch!* (перелома шеи и ноги) | ни пуха ни пера | *Morgen ist dein Auftritt? Hals- und Beinbruch!* — Завтра выступление? Ни пуха ни пера! |
+| *die Nase voll haben* (иметь полный нос) | быть сытым по горло | *Ich habe die Nase voll von dem Regen.* — Меня достал этот дождь. |
+| *auf großem Fuß leben* (жить на большой ноге) | жить на широкую ногу | *Seit dem Lottogewinn leben sie auf großem Fuß.* — После выигрыша в лотерею они живут на широкую ногу. |
+| *ein Auge zudrücken* | закрыть глаза (на что-то) | *Diesmal drücke ich ein Auge zu.* — На этот раз я закрою на это глаза. |
+| *sich den Kopf zerbrechen* | ломать голову | *Zerbrich dir nicht den Kopf darüber.* — Не ломай над этим голову. |
+| *jemanden auf den Arm nehmen* (взять на руки) | разыграть | *Du nimmst mich auf den Arm!* — Ты меня разыгрываешь! |
+
+### Животные
+
+| Выражение | Значение | Пример и перевод |
+|---|---|---|
+| *die Katze im Sack kaufen* | купить кота в мешке | *Ohne Probefahrt kaufe ich nicht die Katze im Sack.* — Без тест-драйва я кота в мешке не куплю. |
+| *Da liegt der Hund begraben.* (здесь зарыта собака) | вот в чём дело | *Ach, da liegt der Hund begraben!* — Так вот где собака зарыта! |
+| *Schwein haben* (иметь свинью) | повезти | *Da hast du aber Schwein gehabt!* [разг.] — Ну тебе и повезло! |
+| *Ich glaub, mein Schwein pfeift!* [разг.] (кажется, моя свинья свистит) | ушам своим не верю | *Er will mehr Geld? Ich glaub, mein Schwein pfeift!* — Он хочет больше денег? Ну это уже слишком! |
+| *mit den Hühnern ins Bett gehen* (ложиться с курами) | ложиться очень рано | *Opa geht mit den Hühnern ins Bett.* — Дедушка ложится с петухами. |
+| *einen Kater haben* (иметь кота) | страдать похмельем | *Nach der Party hatte ich einen Kater.* — После вечеринки у меня было похмелье. |
+| *Affentheater* (обезьяний театр) | цирк, балаган | *Was soll dieses Affentheater?* — Что это за цирк? |
+
+### Деньги, работа, время
+
+| Выражение | Значение | Пример и перевод |
+|---|---|---|
+| *pleite sein* [разг.] | быть на мели | *Ich bin total pleite.* — Я совсем на мели. |
+| *Das kostet ein Vermögen.* | стоит целое состояние | *Die Reparatur hat ein Vermögen gekostet.* — Ремонт обошёлся в целое состояние. |
+| *Feierabend machen* | закончить рабочий день | *Lass uns Feierabend machen.* — Давай закругляться. *Schönen Feierabend!* — Хорошего вечера (после работы)! |
+| *blau machen* (делать синее) | прогулять работу | *Er hat gestern blaugemacht.* — Он вчера прогулял. |
+| *auf Zack sein* [разг.] | быть расторопным | *Die neue Kollegin ist echt auf Zack.* — Новая коллега очень толковая. |
+| *Es ist höchste Eisenbahn.* (самая высокая железная дорога) | пора, давно пора | *Es ist höchste Eisenbahn, wir müssen los!* — Пора бежать! |
+| *auf die lange Bank schieben* (отодвинуть на длинную скамью) | откладывать в долгий ящик | *Schieb das nicht auf die lange Bank.* — Не откладывай это. |
+
+### Характер и поведение
+
+| Выражение | Значение | Пример и перевод |
+|---|---|---|
+| *Ich verstehe nur Bahnhof.* (понимаю только «вокзал») | ничего не понимаю | *Er hat mir das erklärt, aber ich verstehe nur Bahnhof.* — Он мне объяснил, но я ничего не понял. |
+| *Das ist nicht das Gelbe vom Ei.* (не желток) | так себе | *Das Hotel war nicht das Gelbe vom Ei.* — Отель был так себе. |
+| *um den heißen Brei herumreden* | ходить вокруг да около | *Red nicht um den heißen Brei herum!* — Не ходи вокруг да около! |
+| *die Kirche im Dorf lassen* (оставить церковь в деревне) | не преувеличивать | *Lass mal die Kirche im Dorf.* — Не преувеличивай. |
+| *Torschlusspanik haben* | паниковать, что упустишь время (о браке, детях) | *Mit 39 bekam sie Torschlusspanik.* — В 39 лет её охватила паника, что время уходит. |
+| *ins Fettnäpfchen treten* (наступить в горшочек с жиром) | попасть впросак | *Mit der Frage bin ich ins Fettnäpfchen getreten.* — С этим вопросом я попал впросак. |
+
+### Пословицы
+
+- *Aller Anfang ist schwer.* — Лиха беда начало.
+- *Übung macht den Meister.* — Повторение — мать учения.
+- *Morgenstund hat Gold im Mund.* — Кто рано встаёт, тому бог подаёт.
+- *Wer A sagt, muss auch B sagen.* — Назвался груздем — полезай в кузов.
+- *Ordnung muss sein.* — Порядок прежде всего (часто с иронией о немцах).
+- *Lügen haben kurze Beine.* — У лжи короткие ноги.
+- *Kommt Zeit, kommt Rat.* — Утро вечера мудренее.
+
+### Как учить идиомы
+
+- Учите выражение **целиком, с падежом**: *jemandem (Dat.) auf den Keks gehen*, *jemanden (Akk.) auf den Arm nehmen*.
+- Многие идиомы разговорные: *Schwein haben, pleite sein, auf den Keks gehen* хороши с друзьями, но не в деловом письме.
+- В Австрии и Швейцарии часть выражений своя: *Das ist mir Powidl* [разг., Австрия] — Мне всё равно (*Powidl* — сливовое повидло).
+
+:::
+
+::: {.colloquial-section}
+
+## 49. Сленг, молодёжная речь и сокращения {#сленг}
 
 Немецкий разговорный язык любит короткие формы и заимствования. Сленг быстро меняется: слова, популярные у молодёжи сегодня, через пять лет могут звучать устарело. Ниже — основа, которая держится дольше всего; новые модные слова ищите в *Jugendwort des Jahres*.
 
@@ -5369,7 +5614,7 @@ Hauptstraße 12
 
 ::: {.colloquial-section}
 
-## 48. Ругательства и их смягчённые варианты {#ругательства}
+## 50. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
 
