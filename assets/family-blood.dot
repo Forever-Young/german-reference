@@ -1,0 +1,37 @@
+digraph blood {
+  graph [label=<Линия ведёт от старшего поколения к младшему>, labelloc=b, fontsize=10, fontcolor="#293747", rankdir=TB, nodesep=0.3, ranksep=0.4, fontname="Arial", bgcolor="white", pad=0.2, newrank=true];
+  node  [shape=box, style="rounded", fontname="Arial", fontsize=11, color="#293747", fontcolor="#293747", margin="0.16,0.06"];
+  edge  [color="#293747", arrowhead=none];
+
+  ta [label=<<b>Ururgroßvater</b><br/>прапрадед>];
+  ba [label=<<b>Urgroßvater /<br/>Urgroßmutter</b><br/>прадед / прабабушка>];
+  ab [label=<<b>Großvater /<br/>Großmutter</b><br/>дедушка / бабушка>];
+  ta2 [label=<<b>Großonkel /<br/>Großtante</b><br/>брат или сестра дедушки или<br/>бабушки>];
+  pa [label=<<b>Vater /<br/>Mutter</b><br/>отец / мать>];
+  ti [label=<<b>Onkel /<br/>Tante</b><br/>дядя / тётя>];
+  yo [label=<<b>ich</b><br/>я>, penwidth=2];
+  he [label=<<b>Bruder /<br/>Schwester</b><br/>брат / сестра>];
+  pr [label=<<b>Cousin /<br/>Cousine</b><br/>двоюродный брат или сестра>];
+  pr2 [label=<<b>Cousin zweiten Grades /<br/>Cousine zweiten Grades</b><br/>троюродный брат или сестра>];
+  hi [label=<<b>Sohn /<br/>Tochter</b><br/>сын / дочь>];
+  so [label=<<b>Neffe /<br/>Nichte</b><br/>племянник / племянница>];
+  ni [label=<<b>Enkel /<br/>Enkelin</b><br/>внук / внучка>];
+  sn [label=<<b>Großneffe /<br/>Großnichte</b><br/>внучатый племянник / внучатая<br/>племянница>];
+  bn [label=<<b>Urenkel /<br/>Urenkelin</b><br/>правнук / правнучка>];
+  tn [label=<<b>Ururenkel</b><br/>праправнук>];
+  pti [label=<<b>der Cousin meines Vaters</b><br/>двоюродный брат отца>];
+
+  { rank=same; ab; ta2; }
+  { rank=same; pa; ti; pti; }
+  { rank=same; yo; he; pr; pr2; }
+  { rank=same; hi; so; }
+  { rank=same; ni; sn; }
+
+  ta -> ba -> ab -> pa -> yo -> hi -> ni -> bn -> tn;
+  ba -> ta2;
+  ab -> ti;
+  pa -> he;
+  ti -> pr;
+  ta2 -> pti -> pr2;
+  he -> so -> sn;
+}
