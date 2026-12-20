@@ -4,7 +4,7 @@
 
 Читать онлайн: **[german.f-y.name](https://german.f-y.name/)**.
 
-Справочник подготовлен с помощью искусственного интеллекта и может содержать ошибки: носитель языка текст не проверял. Если нашли ошибку, сообщите о ней в [issues](https://github.com/Forever-Young/german-reference/issues).
+Справочник подготовлен с помощью искусственного интеллекта и может содержать ошибки: носитель языка текст не проверял. Если нашли ошибку, напишите на [support+german@f-y.name](mailto:support+german@f-y.name) или сообщите о ней в [issues](https://github.com/Forever-Young/german-reference/issues).
 
 ## Готовые книги
 
