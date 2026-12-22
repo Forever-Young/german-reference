@@ -473,6 +473,11 @@ Futur I используется реже, чем в русском. Значе�
 | Präsens | *Du gehst jetzt sofort nach Hause!* — Ты сейчас же идёшь домой! | резкий приказ |
 | *werden* | *Jetzt wird geschlafen!* — Теперь спать! | указание |
 | *sollen* | *Du sollst nicht lügen.* — Не лги. | заповедь, пересказ чужих указаний |
+| *sollen* в 3-м лице | *Er soll reinkommen.* — Пусть войдёт. *Sie soll mich anrufen.* — Пусть она мне позвонит. | «пусть», через кого-то |
+| Место или направление | *Zu Tisch!* — За стол! *Ab ins Bett!* [разг.] — Марш в кровать! *Raus hier!* — Вон отсюда! | позвать, прогнать |
+| Существительное или инфинитив + *verboten* | *Betreten verboten!* — Вход запрещён! *Rauchen verboten.* — Курить запрещено. | таблички |
+| *dass* + глагол в конце | *Dass du mir ja pünktlich bist!* — Смотри не опаздывай! | наказ, угроза |
+| *Wirst du wohl …!* | *Wirst du wohl still sein!* — Да замолчишь ты наконец! | раздражение |
 
 ### Infinitiv и *zu*-Infinitiv {level=B1}
 
@@ -554,6 +559,34 @@ Partizip I описывает действие, которое происход�
 | *Работая, он слушает музыку.* | *Während er arbeitet, hört er Musik.* / *Er hört bei der Arbeit Musik.* |
 
 Иногда помогает Partizip I как наречие (*Er kam lachend herein.*), но это ограниченная конструкция.
+
+### Инфинитив с предлогом: beim Essen, zum Lesen, durch Üben {#инфинитив-с-предлогом level=B1}
+
+::: {.drill}
+**Потренироваться:** *beim Essen*, *zum Lesen*, *indem*, приказы и ошибки с Partizip I — [drills.f-y.name/de/infinitiv](https://drills.f-y.name/de/infinitiv).
+:::
+
+Инфинитив с большой буквы — существительное среднего рода. С предлогом он заменяет придаточное.
+
+| Модель | Значение | Пример и перевод |
+|---|---|---|
+| **beim + инфинитив** | когда, во время | *Beim Essen spricht man nicht.* — За едой не разговаривают. |
+| **zum + инфинитив** | для чего | *Zum Lesen brauche ich eine Brille.* — Для чтения мне нужны очки. |
+| **durch + инфинитив** | каким способом | *Durch Üben wird man besser.* — Практикуясь, становишься лучше. |
+| **vor / nach dem + инфинитив** | до, после | *Nach dem Essen gehen wir spazieren.* — После еды мы идём гулять. |
+| **vor + инфинитив** | от чувства | *Vor Lachen konnte ich nicht sprechen.* — От смеха я не мог говорить. |
+
+В разговоре чаще звучат придаточные. ***Indem*** отвечает на вопрос «каким способом»: *Man lernt, indem man übt.* — Учатся, практикуясь. Условие без *wenn*: *Hätte ich das gewusst, wäre ich nicht gekommen.* — Знал бы я, не пришёл бы. Достаточное условие: *Es reicht, einen Tag vorher anzurufen.* — Достаточно позвонить за день.
+
+### Когда Partizip I не подходит {#ошибки-partizip-i level=B2}
+
+| Ошибка | Правильно | Почему |
+|---|---|---|
+| *\*Kommend nach Hause, sah ich ihn.* | *Als ich nach Hause kam, sah ich ihn.* — Придя домой, я его увидел. | Русское деепричастие — придаточное с *als, während, nachdem*. |
+| *\*Er ist sitzend auf dem Sofa.* | *Er sitzt auf dem Sofa.* — Он сидит на диване. | Поза — обычный глагол: *sitzen, liegen, stehen*. |
+| *\*Ich bin lesend.* | *Ich lese gerade.* — Я сейчас читаю. | Процесс — Präsens + *gerade*. |
+| *\*Rauchend ist ungesund.* | *Rauchen ist ungesund.* — Курить вредно. | Подлежащее — инфинитив. |
+| *\*eine Kiste, enthaltend Bücher* | *eine Kiste mit Büchern* — коробка с книгами | После существительного — предлог или *die … enthält*. |
 
 ### Типичные ошибки
 
@@ -949,6 +982,22 @@ Partizip I описывает действие, которое происход�
 - **устный рассказ о прошлом вообще:** *Letzten Sommer waren wir in Spanien. Wir sind viel gewandert.* — Прошлым летом мы были в Испании. Много ходили в походы.
 
 Разница с русским видом: *Er hat gelesen* может значить «он читал» или «он прочитал»; контекст решает: *Er hat das Buch **schon** gelesen.* — прочитал. *Er hat gestern **lange** gelesen.* — читал долго.
+
+### «Делал» или «сделал»: как это сказать по-немецки {#делал-или-сделал level=B1}
+
+Глагольного вида в немецком нет. Разницу показывают другой глагол, наречие или союз.
+
+| Ситуация | Фон, процесс | Событие |
+|---|---|---|
+| **Привычка / один раз** | *Früher bin ich oft ins Kino gegangen.* — Раньше я часто ходил в кино. | *Gestern bin ich ins Kino gegangen.* — Вчера я сходил в кино. |
+| **Процесс / прервало** | *Ich habe gerade gekocht, …* — Я как раз готовил, … | *… als das Telefon klingelte.* — … когда зазвонил телефон. |
+| **Состояние / перемена** | *Ich war krank.* — Я болел. | *Ich bin krank geworden.* — Я заболел. |
+| **Знал / узнал** | *Ich wusste es.* — Я это знал. | *Ich habe es erfahren.* — Я это узнал. |
+| **Был знаком / познакомился** | *Ich kannte ihn.* — Я его знал. | *Ich habe ihn kennengelernt.* — Я с ним познакомился. |
+| **Возраст** | *Ich war zehn.* — Мне было десять лет. | *Ich bin zehn geworden.* — Мне исполнилось десять лет. |
+| **Время на часах** | *Es war fünf Uhr.* — Было пять часов. | *Es hat fünf geschlagen.* — Пробило пять. |
+
+**Als или wenn:** *als* — один раз в прошлом, *wenn* — каждый раз: *Als ich zehn war, zogen wir um.* — Когда мне было десять, мы переехали. *Immer wenn es regnete, blieben wir zu Hause.* — Каждый раз, когда шёл дождь, мы оставались дома.
 
 ### Перфект: *haben* или *sein* {level=A2}
 
@@ -4760,6 +4809,8 @@ Anna Schmidt
 - **единицы измерения мужского и среднего рода** — **ед. число**: *zwei Euro, fünf Cent, drei Meter, vier Kilo, zwei Glas Bier, zwei Paar Schuhe, fünf Mark*; но **женского рода** — мн.: *zwei Tassen, drei Flaschen, fünf Tonnen*.
 - **Время:** *zwei Jahre, fünf Tage, drei Stunden*.
 
+**«Оба» и «по одному»:** *Beide Brüder wohnen weit weg.* — Оба брата живут далеко. *Die beiden wohnen weit weg.* — Эти двое живут далеко. *Beides* — «и то и другое»: *Ich mag beides.* — Мне нравится и то и другое. *Je* — «по»: *Sie bekamen je zwei Karten.* — Они получили по два билета.
+
 ### «Сколько?» и неопределённые количества {level=A2}
 
 | Слово | Значение | Пример |
@@ -4824,6 +4875,18 @@ Anna Schmidt
 **Склонение — как у прилагательного:** *der erste Tag, am ersten Mai, im dritten Stock, zum zweiten Mal, das vierte Kind*.
 
 **Запись:** с **точкой** после цифры: *der 1. Mai, am 30. November, Friedrich II. (der Zweite)*. В тексте допускается слово: *der erste Mai*.
+
+### Века и короли: im 21. Jahrhundert, Ludwig XIV. {#века-и-короли level=B1}
+
+| Запись | Читается | Перевод |
+|---|---|---|
+| *das 21. Jahrhundert* | *das einundzwanzigste Jahrhundert* | двадцать первый век |
+| *im 19. Jahrhundert* | *im neunzehnten Jahrhundert* | в девятнадцатом веке |
+| *Ludwig XIV.* | *Ludwig der Vierzehnte* | Людовик Четырнадцатый |
+| *unter Ludwig XIV.* | *unter Ludwig dem Vierzehnten* | при Людовике Четырнадцатом |
+| *die 90er-Jahre* | *die neunziger Jahre / die Neunzigerjahre* | девяностые годы |
+
+*Anfang / Mitte / Ende des 19. Jahrhunderts* — в начале / в середине / в конце девятнадцатого века: предлог не нужен.
 
 ### Даты {level=A2}
 
@@ -5608,6 +5671,15 @@ Hauptstraße 12
 - *Ich bin für dich da.* — Я рядом.
 - *Mein herzliches Beileid.* — Мои искренние соболезнования.
 
+### Смириться {#смириться level=B1}
+
+- *Da kann man nichts machen.* — Тут ничего не поделаешь.
+- *Es ist, wie es ist.* — Что есть, то есть.
+- *So ist das Leben.* — Такова жизнь.
+- *Es hilft alles nichts.* — Ничего не попишешь.
+- *Mir bleibt nichts anderes übrig.* — Мне ничего другого не остаётся.
+- *Dann eben nicht.* — Ну нет так нет.
+
 :::
 
 ::: {.colloquial-section}
@@ -5730,6 +5802,8 @@ Hauptstraße 12
 - *Bevor ich es vergesse …* — Пока не забыл…
 - *Wo waren wir stehen geblieben?* — На чём мы остановились?
 - *Um darauf zurückzukommen …* — Возвращаясь к этому…
+
+**Закрыть неприятную тему:** *Lassen wir das.* — Оставим это. *Darüber möchte ich nicht sprechen.* — Я не хочу об этом говорить. *Das gehört nicht hierher.* — Это сюда не относится. *Das geht dich nichts an.* — Тебя это не касается (резко).
 
 ### Проверить понимание {#понимание level=B1}
 
@@ -6735,6 +6809,7 @@ Hauptstraße 12
 | **Неужели** | *wirklich?; echt?* | [раздел&nbsp;45](#реакции-и-мнение) |
 | **Ничего себе!** | *Wahnsinn!; krass!* | [раздел&nbsp;45](#реакции-и-мнение) |
 | **Ну** | *na; tja; also* | [раздел&nbsp;32](#связующие-слова) |
+| **Оба, обе** | *beide; die beiden; beides* | [раздел&nbsp;40](#числа-и-количества) |
 
 ### О–Р {#указатель-о-р}
 
@@ -6779,6 +6854,7 @@ Hauptstraße 12
 | **Хоть бы** | *hoffentlich; wenn … nur* | [раздел&nbsp;16](#условные-предложения) |
 | **Хотя** | *obwohl* | [раздел&nbsp;15](#придаточные-предложения) |
 | **Чем…, тем…** | *je …, desto …* | [раздел&nbsp;26](#степени-сравнения) |
+| **Что поделаешь** | *da kann man nichts machen* | [раздел&nbsp;46](#смириться) |
 | **Чтобы** | *um … zu; damit; dass* | [раздел&nbsp;15](#придаточные-предложения) |
 | **Чуть не** | *fast; beinahe* + Konjunktiv II — *Ich wäre fast hingefallen.* — Я чуть не упал. | — |
 
