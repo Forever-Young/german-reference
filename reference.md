@@ -133,7 +133,7 @@
 
 *hatte* / *war* + Partizip II: *Als ich ankam, war der Zug schon abgefahren.* — Когда я пришёл, поезд уже ушёл. *Nachdem er gegessen hatte, ging er spazieren.* — После того как он поел, он пошёл гулять.
 
-Употребляется для действия, которое произошло **раньше** другого прошедшего действия. После *nachdem* правило жёсткое: главное — Präteritum / Perfekt, придаточное с *nachdem* — Plusquamperfekt / Perfekt. В разговорной речи: *Nachdem ich gegessen habe, bin ich gegangen.* — Perfekt в обеих частях.
+Употребляется для действия, которое произошло **раньше** другого прошедшего действия. С *nachdem* придаточное всегда на шаг раньше главного: главное в прошедшем — придаточное в Plusquamperfekt; главное в Präsens — придаточное в Perfekt: *Nachdem ich gegessen habe, gehe ich spazieren.* — Поев, я иду гулять. В разговорной речи встречается и Perfekt в обеих частях: *Nachdem ich gegessen habe, bin ich gegangen.* — Я поел и ушёл.
 
 Выбор вспомогательного глагола — тот же, что в Perfekt: *Er hatte … gelesen* (haben), *Er war … gefahren* (sein).
 
@@ -148,13 +148,13 @@ Futur I используется реже, чем в русском. Значе�
 3. **Приказ**: *Du wirst jetzt sofort aufräumen!* — Ты сейчас же уберёшь!
 4. **Просто будущее**, особенно если без слов времени: *Der Film wird bald beginnen.* — Фильм скоро начнётся.
 
-Когда есть слово времени, говорят Präsens: *Nächste Woche fliegen wir nach Rom.*
+Когда есть слово времени, говорят Präsens: *Nächste Woche fliegen wir nach Rom.* — На следующей неделе мы летим в Рим.
 
 ### Futur II {level=B2}
 
 *werden* + Partizip II + *haben / sein*: *Bis morgen werde ich es fertig gemacht haben.* — К завтрашнему дню я это закончу. *Er wird den Zug verpasst haben.* — Он, наверное, опоздал на поезд (предположение о прошедшем).
 
-Очень редкое: чаще используют *Perfekt* со словом *bis dann* (*Bis morgen habe ich es fertig.*) и *wohl, sicher*.
+Очень редкое: чаще используют *Perfekt* со сроком (*Bis morgen habe ich es fertig.* — К завтрашнему дню закончу) и со словами *wohl, sicher*.
 
 ### Модальные глаголы в сложных временах {level=B1}
 
@@ -263,7 +263,7 @@ Futur I используется реже, чем в русском. Значе�
 | leiden | litt | gelitten | страдать |
 | leihen | lieh | geliehen | одалживать |
 | lesen (liest) | las | gelesen | читать |
-| liegen | lag | gelegen (**ist** в Süd.) | лежать |
+| liegen | lag | gelegen (на юге **ist**) | лежать |
 | lügen | log | gelogen | лгать |
 | messen (misst) | maß | gemessen | измерять |
 | mögen (mag) | mochte | gemocht | любить, нравиться |
@@ -285,11 +285,11 @@ Futur I используется реже, чем в русском. Значе�
 | sein (ist) | war | **ist** gewesen | быть |
 | singen | sang | gesungen | петь |
 | sinken | sank | **ist** gesunken | тонуть, снижаться |
-| sitzen | saß | gesessen (**ist** в Süd.) | сидеть |
+| sitzen | saß | gesessen (на юге **ist**) | сидеть |
 | sollen (soll) | sollte | gesollt | быть должным |
 | sprechen (spricht) | sprach | gesprochen | говорить |
 | springen | sprang | **ist** gesprungen | прыгать |
-| stehen | stand | gestanden (**ist** в Süd.) | стоять |
+| stehen | stand | gestanden (на юге **ist**) | стоять |
 | stehlen (stiehlt) | stahl | gestohlen | красть |
 | steigen | stieg | **ist** gestiegen | подниматься |
 | sterben (stirbt) | starb | **ist** gestorben | умирать |
@@ -319,11 +319,11 @@ Futur I используется реже, чем в русском. Значе�
 |---|---|
 | **e → i** | *geben: du gibst, er gibt; helfen: hilft; sprechen: spricht; nehmen: du nimmst, er nimmt; treffen: trifft; werfen: wirft; essen: isst* |
 | **e → ie** | *sehen: du siehst, er sieht; lesen: liest; empfehlen: empfiehlt; stehlen: stiehlt* |
-| **a → ä** | *fahren: fährt; tragen: trägt; schlafen: schläft; laufen: läuft; fallen: fällt; halten: hält; lassen: lässt; waschen: wäscht; wachsen: wächst* |
+| **a → ä** | *fahren: fährt; tragen: trägt; schlafen: schläft; fallen: fällt; halten: hält; lassen: lässt; waschen: wäscht; wachsen: wächst* |
 | **au → äu** | *laufen: du läufst, er läuft* |
 | **Без изменения** | *gehen, stehen, kommen, bleiben, schreiben, singen, fliegen, trinken, finden* |
 
-Нет изменения у слабых глаголов и у большинства сильных с *ei, ie, o, u, i* в корне. Исключение: *halten — du hältst, er hält* (*d* + *t* → без второго *t*); *raten — du rätst, er rät*; *laden — du lädst, er lädt*.
+Нет изменения у слабых глаголов и у большинства сильных с *ei, ie, o, u, i* в корне. Если основа на *-t* или *-d* и гласная меняется, вставного *-e-* нет: *halten — du hältst, er hält*; *raten — du rätst, er rät*; *laden — du lädst, er lädt*.
 
 ### Три ловушки Partizip II {level=B1}
 
@@ -383,7 +383,7 @@ Futur I используется реже, чем в русском. Значе�
 
 - Формой Konjunktiv II пользуются в первую очередь у **sein, haben, модальных глаголов и у нескольких частых сильных** (*wissen — wüsste, kommen — käme, gehen — ginge, geben — gäbe, bleiben — bliebe, lassen — ließe, tun — täte*, оборот *es gäbe*): *Das wäre schön.* — Это было бы здорово. *Ich hätte gern einen Kaffee.* — Я бы хотел кофе. *Könnten Sie mir helfen?* — Не могли бы вы мне помочь?
 - В остальных случаях в речи выбирают **würde + инфинитив**: *Ich würde gern nach Italien fahren.* — Я бы хотел поехать в Италию. *Würdest du mir helfen?* — Ты бы мне помог?
-- Нельзя ставить *würde* два раза в одном предложении: *Wenn ich Zeit hätte, würde ich kommen* (не *\*wenn ich Zeit haben würde, würde ich kommen*).
+- Не ставьте *würde* в обе части условного предложения, это считается плохим стилем: *Wenn ich Zeit hätte, würde ich kommen* (не *\*wenn ich Zeit haben würde, würde ich kommen*).
 
 **Ошибка русскоязычных:** строить конструкцию с *бы* буквально: *Ich wäre gegangen, wenn…* Это уже Konjunktiv II Plusquamperfekt (см. ниже) — **о прошлом**, а не о настоящем.
 
@@ -411,7 +411,7 @@ Futur I используется реже, чем в русском. Значе�
 
 **4. Совет.** *Du solltest zum Arzt gehen.* — Тебе бы сходить к врачу. *An deiner Stelle würde ich nicht warten.* — На твоём месте я бы не ждал. *Du könntest sie anrufen.* — Ты мог бы ей позвонить.
 
-**5. Сравнение «как будто».** *als ob / als wenn* + Konjunktiv II (или Konjunktiv I): *Er tut, als ob er alles wüsste.* — Он делает вид, будто всё знает. *Es sieht aus, als würde es regnen.* — Похоже, будто будет дождь. Без *ob* глагол стоит сразу после *als*: *Er tut, als wüsste er alles.*
+**5. Сравнение «как будто».** *als ob / als wenn* + Konjunktiv II (или Konjunktiv I): *Er tut, als ob er alles wüsste.* — Он делает вид, будто всё знает. *Es sieht aus, als würde es regnen.* — Похоже, будто будет дождь. Без *ob* глагол стоит сразу после *als*: *Er tut, als wüsste er alles.* — Он ведёт себя так, будто всё знает.
 
 **6. Предположение, сомнение.** *Das wäre möglich.* — Это было бы возможно. *Das dürfte stimmen.* — Это, пожалуй, верно (*dürfte* — «скорее всего»). *Ich dächte, das reicht.* — Мне думается, этого достаточно.
 
@@ -469,7 +469,7 @@ Futur I используется реже, чем в русском. Значе�
 | Форма | Пример | Где |
 |---|---|---|
 | Инфинитив | *Aufstehen!* — Подъём! *Bitte anschnallen.* — Просьба пристегнуться. | вывески, команды, инструкции |
-| Partizip II | *Stillgestanden!* — Смирно! *Aufgepasst!* — Внимание! *Hiergeblieben!* | команды |
+| Partizip II | *Stillgestanden!* — Смирно! *Aufgepasst!* — Внимание! *Hiergeblieben!* — Стоять, не уходи! | команды |
 | Präsens | *Du gehst jetzt sofort nach Hause!* — Ты сейчас же идёшь домой! | резкий приказ |
 | *werden* | *Jetzt wird geschlafen!* — Теперь спать! | указание |
 | *sollen* | *Du sollst nicht lügen.* — Не лги. | заповедь, пересказ чужих указаний |
@@ -486,13 +486,13 @@ Futur I используется реже, чем в русском. Значе�
 **Без *zu*:**
 
 - после **модальных глаголов**: *Ich muss gehen.* — Мне надо идти. *Er kann schwimmen.* — Он умеет плавать. (См. [раздел 5](#модальные-глаголы).)
-- после **werden** (Futur): *Ich werde kommen.*
+- после **werden** (Futur): *Ich werde kommen.* — Я приду.
 - после **lassen**: *Er lässt mich warten.* — Он заставляет меня ждать. *Sie ließ das Auto reparieren.* — Она отдала машину в ремонт.
 - после **глаголов восприятия**: *Ich höre ihn singen.* — Я слышу, как он поёт. *Wir sehen die Kinder spielen.* — Мы видим, как дети играют.
 - после **глаголов движения и положения**: *Er geht schlafen.* — Он идёт спать. *Wir fahren einkaufen.* — Мы едем за покупками. *Sie bleibt sitzen.* — Она остаётся сидеть.
 - после **bleiben, gehen, fahren, kommen, lernen, lehren, helfen**: *Ich lerne schwimmen.* — Я учусь плавать. *Ich helfe dir kochen.* — Я помогу тебе готовить.
-- после ***heißen, finden, sehen, hören, fühlen, spüren, machen*** в значении «заставить»: *Das macht mich lachen.* — Это меня смешит.
-- после ***brauchen*** в отрицании часто с *zu*: *Du brauchst nicht zu kommen.* — Тебе не нужно приходить. (Допустимо и без *zu* в разговоре.)
+- после ***machen*** (заставить) и ***heißen*** (велеть, книжное): *Das macht mich lachen.* — Это меня смешит.
+- после ***brauchen*** в отрицании — только в разговоре: *Du brauchst nicht kommen.* В письме нужен *zu*: *Du brauchst nicht zu kommen.* — Тебе не нужно приходить.
 
 **С *zu*:**
 
@@ -502,7 +502,7 @@ Futur I используется реже, чем в русском. Значе�
 
 **Положение *zu* с отделяемой приставкой:** *zu* ставится **между** приставкой и основой, слитно: *aufzustehen, anzurufen, einzukaufen, mitzubringen*: *Es ist Zeit, aufzustehen.* — Пора вставать. С неотделяемой — отдельно: *zu besuchen, zu verstehen*.
 
-**Запятая.** Расширенный инфинитив с *zu* (*Ich habe keine Lust, nach Hause zu gehen*) в современной орфографии выделяется запятыми не всегда, но запятая обязательна: если инфинитивный оборот зависит от существительного или указательного слова (*Ich habe vor, …; Es ist wichtig, …; Er freut sich darauf, …*), и перед *um, ohne, statt, anstatt, außer, als* + *zu*. Если сомневаетесь, ставьте запятую: ошибкой это не считается.
+**Запятая.** Инфинитив с *zu* и зависимыми словами отделяют запятой: *Ich habe keine Lust, nach Hause zu gehen.* Запятая обязательна и перед *um, ohne, statt, anstatt, außer, als* + *zu*, и если оборот зависит от существительного или указательного слова (*Er freut sich darauf, …*). Одиночный инфинитив без зависимых слов можно не отделять: *Er versucht zu schlafen.* — Он пытается заснуть.
 
 **Обороты *um … zu*, *ohne … zu*, *(an)statt … zu*:**
 
@@ -514,7 +514,7 @@ Futur I используется реже, чем в русском. Значе�
 
 ### Partizip I (Präsens) {level=B1}
 
-Образование: инфинитив + **-d**: *lachend* (смеющийся), *singend, kommend, schlafend, laufend, interessant* (<*interessieren*).
+Образование: инфинитив + **-d**: *lachend* (смеющийся), *singend* (поющий), *kommend* (приходящий), *schlafend* (спящий), *laufend* (бегущий). У *sein* и *tun* — *seiend, tuend*.
 
 **Употребление.**
 
@@ -528,8 +528,8 @@ Partizip I описывает действие, которое происход�
 
 Образование — [раздел 2](#сильные-глаголы). Использование:
 
-- в **Perfekt и Plusquamperfekt**: *Ich habe gearbeitet.*
-- в **Passiv**: *Das Haus wird gebaut.*
+- в **Perfekt и Plusquamperfekt**: *Ich habe gearbeitet.* — Я работал.
+- в **Passiv**: *Das Haus wird gebaut.* — Дом строится.
 - как **прилагательное** — результат действия: *das gekochte Ei* — варёное яйцо. *die geschlossene Tür* — закрытая дверь. *ein gelungenes Fest* — удавшийся праздник.
 - **Partizip II переходного глагола — пассивное значение** (*das geschriebene Wort* — написанное слово); **непереходного** — результат: *der angekommene Gast* — прибывший гость; *die gestorbene Katze* — умершая кошка.
 
@@ -632,7 +632,7 @@ Partizip I описывает действие, которое происход�
 | **вероятность (Konj. II)** | *Das könnte stimmen.* — Это может оказаться правдой. |
 | **просьба (Konj. II)** | *Könnten Sie das wiederholen?* — Не могли бы вы повторить? |
 
-Для «знаю язык» говорят *Ich kann Deutsch* / *Ich spreche Deutsch*; без инфинитива: *Sie kann Russisch.*
+Для «знаю язык» говорят *Ich kann Deutsch* / *Ich spreche Deutsch*; без инфинитива: *Sie kann Russisch.* — Она знает русский.
 
 #### müssen
 
@@ -696,10 +696,10 @@ Partizip I описывает действие, которое происход�
 
 ### Порядок слов с модальными глаголами {level=A2}
 
-- **Главное предложение:** модальный — на втором месте, инфинитив — в конце: *Ich will morgen nach Berlin fahren.*
+- **Главное предложение:** модальный — на втором месте, инфинитив — в конце: *Ich will morgen nach Berlin fahren.* — Я хочу завтра поехать в Берлин.
 - **Придаточное:** в конце стоят инфинитив и модальный в личной форме: *…, weil ich morgen nach Berlin fahren will.*
 - **Отделяемые приставки** не отделяются от инфинитива: *Er muss früh aufstehen.* (не *\*Er muss früh stehen auf*).
-- **Без смыслового глагола** (если смысл ясен): *Ich muss nach Hause.* — Мне пора домой. *Ich will nach Hause.* *Er kann gut Deutsch.* *Ich mag Tee.* *Das darfst du nicht!* — Ты не должен.
+- **Без смыслового глагола** (если смысл ясен): *Ich muss nach Hause.* — Мне пора домой. *Ich will nach Hause.* — Я хочу домой. *Er kann gut Deutsch.* — Он хорошо знает немецкий. *Ich mag Tee.* — Я люблю чай. *Das darfst du nicht!* — Ты не должен.
 
 ### Модальные глаголы в прошедшем времени {level=B1}
 
@@ -759,7 +759,7 @@ Partizip I описывает действие, которое происход�
 |---|---|---|
 | **Приставки** | *be-, ge-, er-, ver-, zer-, ent-, emp-, miss-* | *ab-, an-, auf-, aus-, bei-, ein-, fest-, her-, hin-, los-, mit-, nach-, vor-, weg-, zu-, zurück-, zusammen-* и др. |
 | **Ударение** | на корне: *besúchen, verstéhen* | на приставке: *ánrufen, áufstehen* |
-| **Präsens** | не отделяется: *Ich besuche dich.* | уходит в конец: *Ich rufe dich an.* |
+| **Präsens** | не отделяется: *Ich besuche dich.* — Я навещу тебя. | уходит в конец: *Ich rufe dich an.* — Я тебе позвоню. |
 | **Partizip II** | без *ge-*: *besucht, verstanden* | *ge-* внутри: *angerufen, aufgestanden* |
 | **zu-Infinitiv** | *zu besuchen* | *anzurufen* |
 | **Значение** | часто новое, метафорическое | чаще прозрачное: «в, на, вверх, вместе» |
@@ -805,13 +805,13 @@ Partizip I описывает действие, которое происход�
 
 **Простое предложение:** приставка — в **самом конце**: *Der Zug fährt um 8 Uhr ab.* — Поезд отправляется в 8 часов. *Ich rufe dich morgen an.* — Я позвоню тебе завтра. *Er steht jeden Tag um sechs auf.* — Он встаёт каждый день в шесть.
 
-**С модальным глаголом, Perfekt, Futur:** глагол с приставкой **не** отделяется: *Ich muss früh aufstehen. Ich habe dich angerufen. Ich werde dich anrufen.*
+**С модальным глаголом, Perfekt, Futur:** глагол с приставкой **не** отделяется: *Ich muss früh aufstehen. Ich habe dich angerufen. Ich werde dich anrufen.* — Мне нужно рано встать. Я тебе позвонил. Я тебе позвоню.
 
-**Придаточное:** слитно: *…, weil der Zug um 8 Uhr abfährt.* *…, dass er jeden Tag um sechs aufsteht.*
+**Придаточное:** слитно: *…, weil der Zug um 8 Uhr abfährt.* — …потому что поезд отправляется в 8 часов. *…, dass er jeden Tag um sechs aufsteht.* — …что он каждый день встаёт в шесть.
 
 **Вопрос:** *Rufst du mich an?* — Позвонишь мне?
 
-**Императив:** *Ruf mich an!* *Steh auf!*
+**Императив:** *Ruf mich an!* — Позвони мне! *Steh auf!* — Вставай!
 
 **Причастие и *zu*:** *angerufen, aufgestanden, anzurufen, aufzustehen.*
 
@@ -823,16 +823,16 @@ Partizip I описывает действие, которое происход�
 
 | Глагол | Отделяемое (ударение на приставке) | Неотделяемое (ударение на корне) |
 |---|---|---|
-| **übersetzen** | *Ich **setze** den Gast **über**.* — Я перевожу гостя на другой берег. (*übersetzen*) | *Ich **übersetze** den Text.* — Я перевожу текст. (*übersétzen*) |
+| **übersetzen** | *Ich **setze** den Gast **über**.* — Я перевожу гостя на другой берег. | *Ich **übersetze** den Text.* — Я перевожу текст. (*übersétzen*) |
 | **umfahren** | *Er **fährt** das Schild **um**.* — Он сбивает знак. | *Er **umfährt** den Stau.* — Он объезжает пробку. |
 | **durchschauen** | *Er **schaut** durchs Fenster **durch**.* — Он смотрит сквозь окно. | *Ich **durchschaue** dich.* — Я вижу тебя насквозь. |
-| **wiederholen** | *Er **holt** das Buch **wieder**.* — Он снова забирает книгу. | *Ich **wiederhole** das Wort.* — Я повторяю слово. |
+| **wiederholen** | *Er **holt** das Buch **wieder**.* — Он забирает книгу обратно. | *Ich **wiederhole** das Wort.* — Я повторяю слово. |
 
 Часто: **отделяемое — буквальный смысл** (движение, положение), **неотделяемое — переносный**. Если сомневаетесь, смотрите ударение в словаре (*dúrchfahren* — проехать насквозь; *durchfáhren* — проехать/пробежать по).
 
 ### Глаголы с двумя приставками {level=B1}
 
-Если у глагола две приставки, отделяется только **первая отделяемая**, а неотделяемая остаётся при корне: *vorbereiten* (*Ich bereite das Essen vor.* — Я готовлю еду; Partizip *vorbereitet*, без *ge-*), *vorbeikommen* (*Er kommt kurz vorbei.* — Он заходит на минутку; *vorbeigekommen*), *wiedersehen* (*Wir sehen uns wieder.* — Мы увидимся; *wiedergesehen*), *zurückbekommen* (*Ich bekomme das Geld zurück.* — Я получу деньги обратно).
+Если у глагола две приставки, отделяется только **первая отделяемая**, а неотделяемая остаётся при корне: *vorbereiten* (*Ich bereite das Essen vor.* — Я готовлю еду; Partizip *vorbereitet*, без *ge-*), *zurückbekommen* (*Ich bekomme das Geld zurück.* — Я получу деньги обратно; *zurückbekommen*, тоже без *ge-*). Составная приставка отделяется целиком: *vorbeikommen* (*Er kommt kurz vorbei.* — Он заходит на минутку; *vorbeigekommen*).
 
 ### Как искать в словаре
 
@@ -852,7 +852,7 @@ Partizip I описывает действие, которое происход�
 **Потренироваться:** возвратные глаголы и падеж *sich* — [drills.f-y.name/de/sich](https://drills.f-y.name/de/sich).
 :::
 
-В русском есть *-ся*: *умываться, радоваться, интересоваться*. В немецком возвратное местоимение **sich** стоит отдельным словом, и его **форма меняется по лицам и падежам**. Многие немецкие возвратные глаголы не совпадают с русскими: по-русски «сердиться», по-немецки *sich ärgern*, но «влюбиться» — *sich verlieben*, а «бояться» — *Angst haben*.
+В русском есть *-ся*: *умываться, радоваться, интересоваться*. В немецком возвратное местоимение **sich** стоит отдельным словом, и его **форма меняется по лицам и падежам**. Часть глаголов совпадает с русскими: «сердиться» — *sich ärgern*, «влюбиться» — *sich verlieben*. Но многие расходятся: «бояться» — *Angst haben*, а *sich erholen* — «отдыхать».
 
 ### Возвратное местоимение {level=A2}
 
@@ -907,18 +907,18 @@ Partizip I описывает действие, которое происход�
 
 Дательный падеж возвратного местоимения (*mir, dir, sich, uns, euch*) — если глагол уже имеет прямое дополнение, либо в устойчивых выражениях, где «себе» — косвенный объект:
 
-- части тела и одежда: *Ich wasche mir die Hände. Er putzt sich die Zähne. Sie zieht sich einen Mantel an.*
+- части тела и одежда: *Ich wasche mir die Hände. Er putzt sich die Zähne. Sie zieht sich einen Mantel an.* — Я мою руки. Он чистит зубы. Она надевает пальто.
 - «позволить себе, представить себе, купить себе»: *Das kann ich mir nicht leisten.* — Не могу себе этого позволить. *Ich kaufe mir ein Auto.* — Я куплю себе машину. *Das merke ich mir.* — Я это запомню. *Stell dir vor!* — Представь себе!
-- безличные: *Ich tue mir weh.* — Я ушибся. *Ich habe mir den Fuß gebrochen.* — Я сломал ногу.
+- боль и травмы: *Ich tue mir weh.* — Я ушибся. *Ich habe mir den Fuß gebrochen.* — Я сломал ногу.
 
 **Притяжательное «свой»:** по-русски *Я мою свои руки* / *Я мою руки*. По-немецки *Ich wasche mir die Hände* — никакого *meine*. *Притяжательное* в таких случаях не ставят: *Er hat sich das Bein gebrochen.* — Он сломал ногу.
 
 ### Положение sich в предложении {level=B1}
 
-- **Главное предложение:** *sich* стоит сразу после спрягаемого глагола или после подлежащего-местоимения, если он на первом месте: *Ich freue mich.* / *Heute freue ich mich.* / *Freust du dich?*
-- Если подлежащее — **существительное**, местоимение *sich* обычно стоит **перед** ним: *Gestern hat sich der Chef geärgert.* (но и *Gestern hat der Chef sich geärgert* бывает). С местоименным подлежащим — *sich* после: *Gestern hat er sich geärgert.*
-- **Придаточное:** *…, weil sich der Chef geärgert hat.* / *…, weil er sich geärgert hat.* Возвратное местоимение стоит после союза и перед подлежащим-существительным, или после подлежащего-местоимения.
-- **Императив:** *Setz dich! Beeilt euch! Beeilen Sie sich!*
+- **Главное предложение:** *sich* стоит сразу после спрягаемого глагола или после подлежащего-местоимения, если на первом месте стоит другое слово: *Ich freue mich.* / *Heute freue ich mich.* — Сегодня я радуюсь. / *Freust du dich?* — Ты рад?
+- Если подлежащее — **существительное**, местоимение *sich* обычно стоит **перед** ним: *Gestern hat sich der Chef geärgert.* — Вчера начальник разозлился. (но и *Gestern hat der Chef sich geärgert* бывает). С местоименным подлежащим — *sich* после: *Gestern hat er sich geärgert.* — Вчера он разозлился.
+- **Придаточное:** *…, weil sich der Chef geärgert hat.* — …потому что начальник разозлился. / *…, weil er sich geärgert hat.* — …потому что он разозлился. Возвратное местоимение стоит после союза и перед подлежащим-существительным, или после подлежащего-местоимения.
+- **Императив:** *Setz dich! Beeilt euch! Beeilen Sie sich!* — Садись! Поторопитесь! (*ihr*) Поторопитесь! (*Sie*)
 
 ### Перфект возвратных {level=A2}
 
@@ -941,9 +941,9 @@ Partizip I описывает действие, которое происход�
 | *Я учусь (чему-то).* | *Ich lerne.* |
 | *Мы встретились.* | *Wir haben uns getroffen.* |
 | *Мне надо одеться.* | *Ich muss mich anziehen.* |
-| *Я называюсь…* | *Ich heiße …* / *Er nennt sich …* |
+| *Меня зовут… / Он называет себя…* | *Ich heiße …* / *Er nennt sich …* |
 
-Не каждое русское «-ся» даёт *sich*: «казаться» — *scheinen*, «стучаться» — *anklopfen*, «ссориться» — *streiten*. И наоборот, немецкое *sich* часто соответствует русскому глаголу без «-ся»: *sich vorstellen* — представить, *sich merken* — запомнить. Поэтому проверяйте каждый глагол по словарю.
+Не каждое русское «-ся» даёт *sich*: «казаться» — *scheinen*, «стучаться» — *anklopfen*, «учиться» — *lernen*. И наоборот, немецкое *sich* часто соответствует русскому глаголу без «-ся»: *sich vorstellen* — представить, *sich merken* — запомнить. Поэтому проверяйте каждый глагол по словарю.
 
 ### Типичные ошибки
 
@@ -951,7 +951,7 @@ Partizip I описывает действие, которое происход�
 - *\*Ich freue mich dich zu sehen* → *Ich freue mich, dich zu sehen.* (запятая) / *Ich freue mich auf dich.*
 - *\*Ich wasche mich die Hände* → *Ich wasche **mir** die Hände.*
 - *\*Ich fühle gut* → *Ich fühle **mich** gut.*
-- *\*Ich habe mich verspätet gefreut* — следите за порядком: *sich* сразу после глагола: *Ich habe mich sehr gefreut.*
+- *\*Ich habe sehr mich gefreut* → *Ich habe mich sehr gefreut.* (*sich* стоит сразу после спрягаемого глагола).
 
 ## 8. Perfekt или Präteritum; haben или sein {#perfekt-präteritum}
 
@@ -971,13 +971,13 @@ Partizip I описывает действие, которое происход�
 |---|---|---|
 | **Устный рассказ в Германии, Австрии, Швейцарии** | **Perfekt** | *Gestern habe ich Peter getroffen. Wir haben einen Kaffee getrunken.* — Вчера я встретил Петера. Мы выпили кофе. |
 | **Письменный рассказ, роман, сказка, новости, история** | **Präteritum** | *Es war einmal ein König …* — Жил-был король… *Die Polizei nahm den Mann fest.* — Полиция задержала мужчину. |
-| **sein, haben, модальные глаголы** (в любой ситуации) | **Präteritum** | *Ich war müde. Ich hatte Hunger. Ich musste arbeiten.* |
+| **sein, haben, модальные глаголы** (в любой ситуации) | **Präteritum** | *Ich war müde. Ich hatte Hunger. Ich musste arbeiten.* — Я устал. Я был голоден. Мне нужно было работать. |
 | **gab, ging, kam, stand, wusste, dachte** (иногда) | Präteritum тоже слышно в речи | *Es gab keine Karten mehr.* — Билетов уже не было. *Wie hieß er noch?* — Как его звали? |
-| **Юг Германии, Австрия, Швейцария** | почти **только Perfekt** (кроме *war, hatte*, модальных) | *Ich bin gestern im Kino gewesen.* |
+| **Юг Германии, Австрия, Швейцария** | почти **только Perfekt** (кроме *war, hatte*, модальных) | *Ich bin gestern im Kino gewesen.* — Вчера я был в кино. |
 
 **Перфект выражает:**
 
-- **результат в настоящем:** *Ich habe meinen Schlüssel verloren.* — Я потерял ключ (и теперь он у меня нет). *Er hat das Buch gelesen.* — Он прочитал книгу.
+- **результат в настоящем:** *Ich habe meinen Schlüssel verloren.* — Я потерял ключ (и теперь его у меня нет). *Er hat das Buch gelesen.* — Он прочитал книгу.
 - **недавнее прошлое, связанное с настоящим:** *Hast du schon gegessen?* — Ты уже поел? *Ich habe heute Morgen Kaffee getrunken.* — Я сегодня утром пил кофе.
 - **устный рассказ о прошлом вообще:** *Letzten Sommer waren wir in Spanien. Wir sind viel gewandert.* — Прошлым летом мы были в Испании. Много ходили в походы.
 
@@ -1005,34 +1005,34 @@ Partizip I описывает действие, которое происход�
 
 1. **перемещение:** *gehen, kommen, fahren, fliegen, laufen, reisen, ziehen (переезжать), steigen, fallen, folgen, begegnen*
    *Ich bin nach Berlin gefahren.* — Я поехал в Берлин. *Sie ist zu Fuß gegangen.* — Она пошла пешком.
-2. **изменение состояния:** *werden, sterben, einschlafen, aufwachen, aufstehen, wachsen, passieren, geschehen, gelingen, verschwinden, erwachen, zunehmen*
+2. **изменение состояния:** *werden, sterben, einschlafen, aufwachen, aufstehen, wachsen, passieren, geschehen, gelingen, verschwinden, erwachen*
    *Er ist eingeschlafen.* — Он заснул. *Das ist mir passiert.* — Это случилось со мной. *Ich bin heute früh aufgestanden.* — Я сегодня рано встал.
-3. ***sein, bleiben, werden*:** *Ich bin gewesen. Er ist geblieben. Es ist kalt geworden.*
+3. ***sein, bleiben, werden*:** *Ich bin gewesen. Er ist geblieben. Es ist kalt geworden.* — Я был. Он остался. Похолодало.
 
 **Во всех остальных случаях — *haben*:**
 
-- переходные глаголы с прямым дополнением (*Akkusativ*): *Ich habe ein Buch gekauft.*
-- непереходные, **не** означающие движение или изменение: *Ich habe geschlafen. Er hat gelacht. Wir haben gearbeitet.*
-- **все возвратные**: *Ich habe mich gefreut.*
-- **модальные**: *Ich habe gewollt.*
+- переходные глаголы с прямым дополнением (*Akkusativ*): *Ich habe ein Buch gekauft.* — Я купил книгу.
+- непереходные, **не** означающие движение или изменение: *Ich habe geschlafen. Er hat gelacht. Wir haben gearbeitet.* — Я спал. Он смеялся. Мы работали.
+- **все возвратные**: *Ich habe mich gefreut.* — Я обрадовался.
+- **модальные**: *Ich habe gewollt.* — Я хотел.
 
 **Глаголы с двумя вариантами (зависит от значения):**
 
 | Глагол | С *sein* — движение | С *haben* — действие / объект |
 |---|---|---|
 | **fahren** | *Ich bin nach Hause gefahren.* — Я поехал домой. | *Ich habe das Auto gefahren.* / *Ich habe ihn nach Hause gefahren.* — Я вёл машину / отвёз его. |
-| **fliegen** | *Wir sind nach Rom geflogen.* | *Er hat das Flugzeug geflogen.* — Он пилотировал. |
+| **fliegen** | *Wir sind nach Rom geflogen.* — Мы полетели в Рим. | *Er hat das Flugzeug geflogen.* — Он пилотировал. |
 | **schwimmen** | *Sie ist über den Fluss geschwommen.* — Она переплыла реку. | *Wir haben stundenlang geschwommen.* — Мы плавали часами. |
-| **laufen** | *Er ist zur Schule gelaufen.* — Он добежал / дошёл до школы. | *Er hat Ski gelaufen.* — Он катался на лыжах (редко). |
+| **laufen** | *Er ist zur Schule gelaufen.* — Он добежал / дошёл до школы. | *Sie hat sich die Füße wund gelaufen.* — Она стёрла ноги (ходьбой). |
 | **ziehen** | *Wir sind nach München gezogen.* — Мы переехали. | *Er hat den Wagen gezogen.* — Он тянул телегу. |
-| **brechen** | *Das Eis ist gebrochen.* — Лёд сломался. | *Er hat den Stock gebrochen.* — Он сломал палку. |
-| **fallen/fällen** | *Er ist gefallen.* | *Er hat den Baum gefällt.* (*fällen* — другой глагол) |
+| **brechen** | *Das Eis ist gebrochen.* — Лёд треснул. | *Er hat den Stock gebrochen.* — Он сломал палку. |
+| **fallen/fällen** | *Er ist gefallen.* — Он упал. | *Er hat den Baum gefällt.* — Он срубил дерево. (*fällen* — другой глагол) |
 
 **Региональное различие.** В Южной Германии, Австрии и Швейцарии *sein* используется и с глаголами положения: *stehen, sitzen, liegen*: *Ich bin gesessen / gestanden / gelegen.* В Северной и общелитературной норме — *Ich habe gesessen / gestanden / gelegen.* Для экзамена и письма берите *haben*.
 
 ### Plusquamperfekt и *hatte / war* {level=B1}
 
-Те же правила: *Er hatte gegessen. Sie war angekommen.* Используется для действия, которое произошло **до** другого прошедшего: *Als ich nach Hause kam, hatte meine Mutter schon gekocht.* — Когда я пришёл домой, мама уже приготовила.
+Те же правила: *Er hatte gegessen. Sie war angekommen.* — Он (уже) поел. Она (уже) приехала. Используется для действия, которое произошло **до** другого прошедшего: *Als ich nach Hause kam, hatte meine Mutter schon gekocht.* — Когда я пришёл домой, мама уже приготовила.
 
 В разговорной речи вместо Plusquamperfekt часто говорят Perfekt: *Nachdem ich gegessen habe, bin ich gegangen.*
 
@@ -1043,7 +1043,7 @@ Partizip I описывает действие, которое происход�
 - *\*Ich bin angerufen* → *Ich habe angerufen.* (*anrufen* — переходный, *haben*).
 - *\*Gestern ging ich zu Fuß in den Park und ich traf meinen Freund* в разговоре звучит как книга; для устной речи — *Gestern bin ich zu Fuß in den Park gegangen und habe meinen Freund getroffen.*
 - *\*Ich war gegangen nach Hause* → *Ich bin nach Hause gegangen.* (причастие в конец).
-- *\*Ich habe es gewusst* — норма. *Ich wusste es* — тоже. Оба варианта верны.
+- *Ich habe es gewusst* и *Ich wusste es* (Я это знал) — оба варианта верны.
 
 ## 9. Пассив и его заменители (Passiv) {#пассив}
 
@@ -1073,7 +1073,7 @@ Partizip I описывает действие, которое происход�
 *Der Mann **liest** das Buch.* → *Das Buch **wird** (von dem Mann) **gelesen**.*
 
 - **Исполнитель** называется предлогом **von + Dativ** (живой деятель): *Das Buch wurde von einem Schüler geschrieben.* — Книга была написана одним школьником.
-- **Причина, средство** — **durch + Akkusativ**: *Das Haus wurde durch ein Feuer zerstört.* — Дом был разрушен пожаром. *Er wurde durch eine Nachricht informiert.*
+- **Причина, средство** — **durch + Akkusativ**: *Das Haus wurde durch ein Feuer zerstört.* — Дом был разрушен пожаром. *Er wurde durch eine Nachricht informiert.* — Его известили сообщением.
 - Если исполнитель не важен или неизвестен — его **не называют**: *Hier wird Deutsch gesprochen.* — Здесь говорят по-немецки. *Mein Fahrrad wurde gestohlen.* — Мой велосипед украли.
 
 ### Безличный Passiv {level=B2}
@@ -1103,7 +1103,7 @@ Passiv возможен и **без** прямого дополнения (с г
 
 *Das Geschäft ist bis 20 Uhr geöffnet.* — Магазин открыт до 20 часов. *Das Zimmer ist reserviert.* — Комната забронирована. *Das ist erledigt.* — Это сделано.
 
-Zustandspassiv используется чаще всего в Präsens и Präteritum. Не путайте с Perfekt глаголов, строящихся с *sein* (*Er ist gefahren*). Проверка: можно ли сказать «кем-то»? *Die Tür ist (von jemandem) geöffnet.*
+Zustandspassiv используется чаще всего в Präsens и Präteritum. Не путайте с Perfekt глаголов, строящихся с *sein* (*Er ist gefahren*). Проверка: к Zustandspassiv можно добавить *worden* и получить Perfekt Passiv: *Die Tür ist geöffnet (worden).* С *Er ist gefahren* так сделать нельзя.
 
 ### Man и другие заменители Passiv {level=B2}
 
@@ -1143,7 +1143,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | Passiv | Aktiv |
 |---|---|
 | исполнитель неизвестен или неважен | исполнитель важен |
-| инструкции и процессы: *Zuerst wird das Gemüse gewaschen.* — Сначала овощи моют. | рассказ о людях: *Peter hat das Gemüse gewaschen.* |
+| инструкции и процессы: *Zuerst wird das Gemüse gewaschen.* — Сначала овощи моют. | рассказ о людях: *Peter hat das Gemüse gewaschen.* — Петер помыл овощи. |
 | наука, новости, документы | разговор, личное сообщение |
 | акцент на объекте | акцент на деятеле |
 
@@ -1153,7 +1153,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - *\*Ich werde geholfen* → *Mir wird geholfen.*
 - *\*Das Auto wird von Mechaniker repariert* → *von dem / vom Mechaniker* (после *von* — Dativ).
 - *\*Das Fenster wurde geöffnet* вместо «открыто»: *ist geöffnet* для состояния.
-- *\*Es wird dem Mann geholfen* — допустимо, но лучше *Dem Mann wird geholfen* (без *es*, если другое слово стоит на первом месте).
+- *Es wird dem Mann geholfen* — допустимо, но лучше *Dem Mann wird geholfen* (без *es*, если другое слово стоит на первом месте).
 
 ## 10. Werden, lassen, sein, haben, es: многозначные слова {#многозначные-глаголы}
 
@@ -1193,20 +1193,20 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Роль | Пример |
 |---|---|
-| **быть (связка)** | *Ich bin müde. Er ist Lehrer. Das Wetter ist schön.* |
-| **вспомогательный глагол (Perfekt)** | *Ich bin gegangen.* |
-| **Zustandspassiv** | *Die Tür ist geöffnet.* |
+| **быть (связка)** | *Ich bin müde. Er ist Lehrer. Das Wetter ist schön.* — Я устал. Он учитель. Погода хорошая. |
+| **вспомогательный глагол (Perfekt)** | *Ich bin gegangen.* — Я ушёл. |
+| **Zustandspassiv** | *Die Tür ist geöffnet.* — Дверь открыта. |
 | **sein + zu + Infinitiv** («можно / нужно») | *Das ist leicht zu verstehen.* — Это легко понять. *Der Antrag ist bis Freitag abzugeben.* — Заявление нужно подать до пятницы. |
-| **Существование** | *Es ist ein Problem.* / *Er ist da.* — Он здесь. |
+| **Находиться, присутствовать** | *Er ist da.* — Он здесь. *Das Buch ist im Regal.* — Книга на полке. |
 
-В русском связка *быть* в настоящем времени опускается (*Он учитель*). **В немецком связка обязательна**: *Er ist Lehrer.* Существительное-профессия здесь **без артикля**: *Er ist Lehrer.* (но *Er ist ein guter Lehrer.*).
+В русском связка *быть* в настоящем времени опускается (*Он учитель*). **В немецком связка обязательна**: *Er ist Lehrer.* Существительное-профессия здесь **без артикля**: *Er ist Lehrer.* (но *Er ist ein guter Lehrer.* — Он хороший учитель.).
 
 ### haben {level=B1}
 
 | Роль | Пример |
 |---|---|
 | **иметь, у меня есть** | *Ich habe einen Bruder.* — У меня есть брат. *Er hat Hunger.* — Он голоден. |
-| **вспомогательный глагол (Perfekt)** | *Ich habe gearbeitet.* |
+| **вспомогательный глагол (Perfekt)** | *Ich habe gearbeitet.* — Я работал. |
 | **haben + zu + Infinitiv** («нужно») | *Ich habe viel zu tun.* — У меня много дел. |
 | **в устойчивых выражениях** | *Angst / Durst / Hunger / Recht / Glück / Lust / Zeit haben* |
 
@@ -1218,14 +1218,13 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|
 | *Hunger / Durst haben* | хотеть есть / пить |
 | *Angst haben (vor + Dat.)* | бояться |
-| *Recht / Unrecht haben* | быть правым / неправым |
+| *recht / unrecht haben* (также *Recht / Unrecht*) | быть правым / неправым |
 | *Glück / Pech haben* | везти / не везти |
 | *Lust haben (auf + Akk. / zu + Inf.)* | иметь желание, хотеться |
 | *Zeit haben* | иметь время |
 | *keine Ahnung haben* | не иметь понятия |
 | *es eilig haben* | торопиться |
 | *Geburtstag haben* | иметь день рождения |
-| *recht haben* | быть правым |
 
 ### es {level=B2}
 
@@ -1245,13 +1244,13 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 *Es gibt* + **Akkusativ** — «есть, имеется, существует» (общий факт, без указания на положение). Глагол стоит в единственном числе: *Es gibt einen Park in der Nähe.* — Поблизости есть парк. *Es gibt viele Möglichkeiten.* — Есть много возможностей. Прошедшее: *Es gab …* *Gestern gab es einen Unfall.* — Вчера произошла авария.
 
-Для «находится, стоит» берут *sein* или *liegen / stehen*: *Der Park ist in der Nähe.* В русском «Здесь есть библиотека» — *Hier gibt es eine Bibliothek.* А «Вот библиотека» — *Das ist die Bibliothek.*
+Для «находится, стоит» берут *sein* или *liegen / stehen*: *Der Park ist in der Nähe.* — Парк находится поблизости. В русском «Здесь есть библиотека» — *Hier gibt es eine Bibliothek.* А «Вот библиотека» — *Das ist die Bibliothek.*
 
 #### Когда *es* пропадает
 
 - Формальное *es* стоит только на **первом месте**. Если на первом месте другое слово, *es* исчезает: *Es kamen viele Gäste.* → *Heute kamen viele Gäste.* (не *\*Heute kamen es viele Gäste*). Так же в безличном Passiv: *Es wird getanzt.* → *Hier wird getanzt.*
 - **Погодное и обязательное *es* никогда не исчезает:** *Heute regnet es.* (не *\*Heute regnet.*).
-- В придаточных *es*-предвосхищение часто заменяют на *da(r)-*: *Ich freue mich darüber, dass du kommst.* — Я рад тому, что ты придёшь (подробнее — [раздел 11](#управление-глаголов)).
+- У глаголов с предлогом вместо предвосхищающего *es* стоит *da(r)-*: *Ich freue mich darüber, dass du kommst.* — Я рад тому, что ты придёшь (подробнее — [раздел 11](#управление-глаголов)).
 
 ### Типичные ошибки
 
@@ -1291,8 +1290,8 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **zuhören** | *Hör mir zu!* | Слушай меня! |
 | **zustimmen** | *Ich stimme dir zu.* | Я с тобой согласен. |
 | **begegnen** | *Ich bin ihr begegnet.* | Я встретился с ней. |
-| **weh tun** | *Der Kopf tut mir weh.* | У меня болит голова. |
-| **leid tun** | *Es tut mir leid.* | Мне жаль. |
+| **wehtun** | *Der Kopf tut mir weh.* | У меня болит голова. |
+| **leidtun** | *Es tut mir leid.* | Мне жаль. |
 
 **Правило:** вопрос — *wem?* (кому?). Приставочные *ab-, an-, auf-, bei-, ein-, entgegen-, nach-, vor-, zu-* часто дают Dativ: *nachlaufen, zusehen, beistehen*.
 
@@ -1321,11 +1320,11 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Глаголы с Akkusativ и Dativ одновременно {level=B1}
 
-*Kosten, geben, schicken, zeigen, schenken, sagen, erklären, erzählen, empfehlen, leihen, verbieten, erlauben*: человек — Dativ, предмет — Akkusativ.
+*Geben, schicken, zeigen, schenken, sagen, erklären, erzählen, empfehlen, leihen, verbieten, erlauben*: человек — Dativ, предмет — Akkusativ.
 
 *Ich gebe **dem Kind** **einen Apfel**.* — Я даю ребёнку яблоко. *Er schenkt **seiner Frau** **Blumen**.* — Он дарит жене цветы.
 
-**Порядок:** если оба — существительные, обычно *Dativ перед Akkusativ*. Если Akk. — местоимение, оно ставится **перед** Dativ-существительным: *Ich gebe **es** dem Kind.* Если оба местоимения — Akk. перед Dat.: *Ich gebe **es ihm**.* См. [раздел 14](#порядок-слов).
+**Порядок:** если оба — существительные, обычно *Dativ перед Akkusativ*. Если Akk. — местоимение, оно ставится **перед** Dativ-существительным: *Ich gebe **es** dem Kind.* — Я даю его ребёнку. Если оба местоимения — Akk. перед Dat.: *Ich gebe **es ihm**.* — Я даю его ему. См. [раздел 14](#порядок-слов).
 
 ### Глаголы с Akkusativ (в отличие от русского) {level=A2}
 
@@ -1398,9 +1397,9 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|
 | *Ich warte auf **ihn**.* — Я жду его. | *Ich warte **darauf**.* — Я жду этого. |
 | *Auf **wen** wartest du?* — Кого ты ждёшь? | ***Worauf** wartest du?* — Чего ты ждёшь? |
-| *Ich denke an **sie**.* | *Ich denke **daran**.* |
-| *An **wen** denkst du?* | ***Woran** denkst du?* |
-| *Ich freue mich über **ihn**.* | *Ich freue mich **darüber**.* |
+| *Ich denke an **sie**.* — Я думаю о ней. | *Ich denke **daran**.* — Я думаю об этом. |
+| *An **wen** denkst du?* — О ком ты думаешь? | ***Woran** denkst du?* — О чём ты думаешь? |
+| *Ich freue mich über **ihn**.* — Я рад ему. | *Ich freue mich **darüber**.* — Я рад этому. |
 
 **Правило:** перед гласной добавляется *-r-*: *da-**r**-auf, da-**r**-an, da-**r**-über, wo-**r**-auf*; перед согласной — без: *da-mit, da-von, da-für, wo-mit, wo-von*.
 
@@ -1452,7 +1451,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - *Das Bild **hängt** an der Wand.* — Картина висит на стене. *Ich **hänge** das Bild an die Wand.* — Я вешаю картину на стену.
 - *Der Schlüssel **steckt** im Schloss.* — Ключ торчит в замке. *Ich **stecke** den Schlüssel ins Schloss.* — Я вставляю ключ в замок.
 
-Сильный глагол (*stehen, liegen, sitzen, hängen*) — **непереходный, состояние**; слабый (*stellen, legen, setzen, hängen*) — **переходный, действие**. Подробно о падежах после *in, an, auf, auf* — [раздел 29](#предлоги).
+Сильный глагол (*stehen, liegen, sitzen, hängen*) — **непереходный, состояние**; слабый (*stellen, legen, setzen, hängen*) — **переходный, действие**. Подробно о падежах после *in, an, auf* — [раздел 29](#предлоги).
 
 **Для русскоязычных:** «положить / поставить / посадить» — всё это ***stellen / legen / setzen***. Выбор по положению предмета: вертикально — *stellen*, горизонтально — *legen*, сидя — *setzen*. Книга на полке корешками вверх — *stehen*; книга на столе — *liegen*. Человек в вертикальном положении — *stehen*; в горизонтальном — *liegen*.
 
@@ -1470,7 +1469,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 **Для русскоязычных, нужно решить:** «идти» или «ехать»? Русский говорит «идти на работу», когда фактически едешь на метро. В немецком — **по способу передвижения**: пешком — *gehen*, транспортом — *fahren*: *Ich **fahre** zur Arbeit.* — Я еду на работу. *Wie komme ich zum Bahnhof?* — Как мне добраться до вокзала?
 
-**Куда:** *nach* + города, страны без артикля: *nach Berlin, nach Deutschland*; *in* + страны с артиклем: *in die Schweiz, in die Türkei*; *zu* + людям и учреждениям: *zum Arzt, zur Bank*; *an / auf / in* + место (Akkusativ): *ins Kino, auf den Markt, an den See*; *nach Hause* — домой, *zu Hause* — дома.
+**Куда:** *nach* + города, страны без артикля: *nach Berlin, nach Deutschland* — в Берлин, в Германию; *in* + страны с артиклем: *in die Schweiz, in die Türkei* — в Швейцарию, в Турцию; *zu* + людям и учреждениям: *zum Arzt, zur Bank*; *an / auf / in* + место (Akkusativ): *ins Kino, auf den Markt, an den See*; *nach Hause* — домой, *zu Hause* — дома.
 
 **her / hin:** *her-* — к говорящему, *hin-* — от говорящего: *Komm her!* — Иди сюда. *Geh hin!* — Иди туда. *Woher kommst du?* — Откуда ты? *Wohin gehst du?* — Куда ты идёшь? См. [раздел 19](#вопросы).
 
@@ -1480,7 +1479,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|---|
 | **bringen** | принести, привести, отвезти — **от говорящего к другому** или **к определённому месту** | *Ich bringe dir das Buch.* — Я принесу тебе книгу. *Kannst du mich zum Bahnhof bringen?* — Можешь отвезти меня на вокзал? |
 | **mitbringen** | принести с собой | *Bring bitte Brot mit.* — Принеси хлеба. |
-| **holen** | сходить за, забрать, принести (то, что где-то лежит) | *Ich hole das Brot aus der Küche.* — Я принесу хлеб из кухни. *Ich hole dich ab.* — Я за тобой заеду. |
+| **holen** | сходить за, забрать, принести (то, что где-то лежит) | *Ich hole das Brot aus der Küche.* — Я принесу хлеб из кухни. *Hol einen Arzt!* — Приведи врача! |
 | **abholen** | забрать, встретить | *Ich hole dich vom Bahnhof ab.* — Я встречу тебя на вокзале. |
 | **nehmen** | взять | *Ich nehme den Bus.* — Я еду на автобусе. *Nimm das Buch!* — Возьми книгу! |
 | **mitnehmen** | взять с собой | *Kann ich dich mitnehmen?* — Подвезти тебя? |
@@ -1493,12 +1492,12 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | Глагол | Значение | Пример |
 |---|---|---|
 | **treffen** | встретить (случайно или по договорённости) | *Ich treffe Anna im Café.* — Я встречаюсь с Анной в кафе. |
-| **sich treffen mit** | встретиться | *Ich treffe mich mit Anna.* |
+| **sich treffen mit** | встретиться | *Ich treffe mich mit Anna.* — Я встречаюсь с Анной. |
 | **kennenlernen** | познакомиться | *Ich habe ihn auf einer Party kennengelernt.* — Я познакомился с ним на вечеринке. |
-| **begegnen** (Dat.) | встретить (случайно) | *Ich bin ihm gestern begegnet.* |
-| **abholen** | заехать за | *Ich hole dich ab.* |
-| **besuchen** | навестить | *Ich besuche meine Eltern.* |
-| **anrufen** | позвонить | *Ich rufe dich an.* |
+| **begegnen** (Dat.) | встретить (случайно) | *Ich bin ihm gestern begegnet.* — Вчера я его случайно встретил. |
+| **abholen** | заехать за | *Ich hole dich ab.* — Я за тобой заеду. |
+| **besuchen** | навестить | *Ich besuche meine Eltern.* — Я навещаю родителей. |
+| **anrufen** | позвонить | *Ich rufe dich an.* — Я тебе позвоню. |
 
 ### Типичные ошибки
 
@@ -1537,7 +1536,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 **Попытка.** *versuchen einzuschlafen* — пытаться уснуть. *die Suppe probieren* — попробовать суп. *sich bemühen, deutlich zu sprechen* — стараться говорить ясно.
 
-**Результат.** *konnte die Tür schließlich öffnen* — удалось открыть дверь. *eine Genehmigung bekommen* — получить разрешение.
+**Результат.** *Ich konnte die Tür schließlich öffnen.* — Мне наконец удалось открыть дверь. *eine Genehmigung bekommen* — получить разрешение.
 
 **Ожидание.** *auf den Bus warten* — ждать автобус. *auf eine Antwort hoffen* — надеяться на ответ. *mit einer Verspätung rechnen* — ожидать задержку.
 
@@ -1565,17 +1564,17 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Глагол | Значение | Пример |
 |---|---|---|
-| **sagen** | сказать, произнести (слова, сообщение) | *Er sagt, dass er kommt.* — Он говорит, что придёт. *Sag mir die Wahrheit!* |
-| **sprechen** | говорить (на языке; в целом); беседовать | *Ich spreche Deutsch.* — Я говорю по-немецки. *Sprechen Sie langsam!* *Ich spreche mit dem Chef.* |
-| **reden** | разговаривать, болтать (менее формально) | *Wir reden viel.* — Мы много разговариваем. *Rede nicht so laut!* |
-| **erzählen** | рассказать (историю) | *Er erzählt eine Geschichte.* — Он рассказывает историю. *Erzähl mir von deiner Reise!* |
+| **sagen** | сказать, произнести (слова, сообщение) | *Er sagt, dass er kommt.* — Он говорит, что придёт. *Sag mir die Wahrheit!* — Скажи мне правду! |
+| **sprechen** | говорить (на языке; в целом); беседовать | *Ich spreche Deutsch.* — Я говорю по-немецки. *Sprechen Sie langsam!* — Говорите медленно! *Ich spreche mit dem Chef.* — Я разговариваю с начальником. |
+| **reden** | разговаривать, болтать (менее формально) | *Wir reden viel.* — Мы много разговариваем. *Rede nicht so laut!* — Не говори так громко! |
+| **erzählen** | рассказать (историю) | *Er erzählt eine Geschichte.* — Он рассказывает историю. *Erzähl mir von deiner Reise!* — Расскажи мне о своей поездке! |
 | **mitteilen** | сообщить (официально) | *Wir teilen Ihnen mit, dass …* — Сообщаем вам, что… |
 | **sich unterhalten** | беседовать (с удовольствием) | *Wir haben uns gut unterhalten.* — Мы хорошо побеседовали. |
-| **diskutieren** | обсуждать, спорить | *Sie diskutieren über Politik.* |
-| **fragen** | спросить | *Ich frage dich etwas.* — Я хочу спросить тебя. |
-| **antworten** | отвечать | *Er antwortet nicht.* |
+| **diskutieren** | обсуждать, спорить | *Sie diskutieren über Politik.* — Они спорят о политике. |
+| **fragen** | спросить | *Ich möchte dich etwas fragen.* — Я хочу тебя кое о чём спросить. |
+| **antworten** | отвечать | *Er antwortet nicht.* — Он не отвечает. |
 
-**Различие:** *sagen* — слова (*Was sagst du?* — Что ты говоришь?); *sprechen* — процесс и язык (*Sie spricht gut Englisch.*); *reden* — непринуждённо, часто «болтать»; *erzählen* — рассказ. Нельзя: *\*Ich sage Deutsch* → *Ich spreche Deutsch.*
+**Различие:** *sagen* — слова (*Was sagst du?* — Что ты говоришь?); *sprechen* — процесс и язык (*Sie spricht gut Englisch.* — Она хорошо говорит по-английски.); *reden* — непринуждённо, часто «болтать»; *erzählen* — рассказ. Нельзя: *\*Ich sage Deutsch* → *Ich spreche Deutsch.*
 
 ### Слушать и слышать: hören, zuhören, anhören {level=B1}
 
@@ -1583,7 +1582,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|---|
 | **hören** | слышать; слушать музыку, радио | *Ich höre ein Geräusch.* — Я слышу шум. *Ich höre gern Musik.* — Я люблю слушать музыку. |
 | **zuhören** (Dat.) | внимательно слушать (кого-то) | *Hör mir zu!* — Слушай меня! |
-| **sich anhören** | выслушать; звучать | *Ich höre mir das Lied an.* *Das hört sich gut an.* — Звучит хорошо. |
+| **sich anhören** | выслушать; звучать | *Ich höre mir das Lied an.* — Я слушаю эту песню. *Das hört sich gut an.* — Звучит хорошо. |
 | **erfahren / hören von** | слышать о | *Ich habe von ihm gehört.* — Я слышал о нём. |
 
 ### Смотреть и видеть: sehen, schauen, gucken, ansehen, zusehen {level=B1}
@@ -1595,7 +1594,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **ansehen / anschauen** | рассматривать, смотреть на | *Ich sehe mir das Bild an.* — Рассматриваю картину. |
 | **zusehen** | наблюдать | *Wir sehen dem Spiel zu.* — Мы смотрим на игру. |
 | **aussehen** | выглядеть | *Du siehst müde aus.* — Ты выглядишь усталым. |
-| **nachsehen / nachschauen** | проверить | *Sieh nach, ob er da ist.* |
+| **nachsehen / nachschauen** | проверить | *Sieh nach, ob er da ist.* — Проверь, здесь ли он. |
 | **fernsehen** | смотреть телевизор | *Ich sehe abends fern.* — Вечером смотрю телевизор. |
 
 ### Учить, учиться, изучать {level=B1}
@@ -1603,15 +1602,15 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | Глагол | Значение | Пример |
 |---|---|---|
 | **lernen** | учить, учиться (общее) | *Ich lerne Deutsch.* — Я учу немецкий. *Er lernt schnell.* — Он быстро учится. |
-| **studieren** | учиться в вузе, изучать (дисциплину) | *Ich studiere Medizin.* — Я учусь на врача. *Sie studiert an der Uni.* |
+| **studieren** | учиться в вузе, изучать (дисциплину) | *Ich studiere Medizin.* — Я учусь на врача. *Sie studiert an der Uni.* — Она учится в университете. |
 | **lehren** | преподавать, учить (других) | *Er lehrt Mathematik.* — Преподаёт математику. |
-| **unterrichten** | вести урок | *Sie unterrichtet Deutsch.* |
+| **unterrichten** | вести урок | *Sie unterrichtet Deutsch.* — Она преподаёт немецкий. |
 | **beibringen** | научить (кого-то чему-то) | *Er bringt mir Gitarre bei.* — Он учит меня играть на гитаре. |
-| **üben** | упражняться | *Ich übe jeden Tag.* |
-| **wiederholen** | повторять | *Wir wiederholen die Vokabeln.* |
-| **auswendig lernen** | учить наизусть | *Ich lerne das Gedicht auswendig.* |
+| **üben** | упражняться | *Ich übe jeden Tag.* — Я упражняюсь каждый день. |
+| **wiederholen** | повторять | *Wir wiederholen die Vokabeln.* — Мы повторяем слова. |
+| **auswendig lernen** | учить наизусть | *Ich lerne das Gedicht auswendig.* — Я учу стихотворение наизусть. |
 
-*Ich lerne an der Uni* звучит как «я учу в университете». Для «учусь в университете» — *Ich studiere.* Для школы: *Ich gehe zur Schule.*
+*Ich lerne an der Uni* звучит как «я учу в университете». Для «учусь в университете» — *Ich studiere.* Для школы: *Ich gehe zur Schule.* — Я хожу в школу.
 
 ### Любить, нравиться, хотеть {level=A2}
 
@@ -1619,7 +1618,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|
 | **gern haben** | *Ich habe dich gern.* — Ты мне симпатичен (мягко). |
 | **mögen** | *Ich mag Kaffee.* — Мне нравится кофе (люблю). |
-| **lieben** | *Ich liebe dich.* — Я люблю тебя (сильно). *Sie liebt Pferde.* |
+| **lieben** | *Ich liebe dich.* — Я люблю тебя (сильно). *Sie liebt Pferde.* — Она обожает лошадей. |
 | **gefallen** | *Das Kleid gefällt mir.* — Платье мне нравится. |
 | **schmecken** | *Das schmeckt mir.* — Мне вкусно. |
 | **gern + Verb** | *Ich lese gern.* — Люблю читать. |
@@ -1628,12 +1627,12 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Глагол | Значение | Пример |
 |---|---|---|
-| **denken** | думать (мыслить); думать о | *Ich denke an dich.* *Ich denke, dass es klappt.* |
+| **denken** | думать (мыслить); думать о | *Ich denke an dich.* — Я думаю о тебе. *Ich denke, dass es klappt.* — Думаю, что получится. |
 | **glauben** | полагать, верить | *Ich glaube, es regnet.* — Мне кажется, идёт дождь. |
 | **meinen** | считать, иметь в виду | *Was meinst du?* — Что ты думаешь? *Das meine ich nicht.* — Я не это имел в виду. |
 | **finden** | находить; считать | *Ich finde das gut.* — Я считаю, это хорошо. |
-| **halten für** | считать кем-то | *Ich halte ihn für klug.* |
-| **nachdenken über** | размышлять | *Ich muss darüber nachdenken.* |
+| **halten für** | считать кем-то | *Ich halte ihn für klug.* — Я считаю его умным. |
+| **nachdenken über** | размышлять | *Ich muss darüber nachdenken.* — Мне надо об этом подумать. |
 | **sich überlegen** | обдумать | *Ich überlege es mir.* — Я подумаю. |
 
 ### Просить, спрашивать, требовать {level=B1}
@@ -1641,22 +1640,22 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | Глагол | Значение | Пример |
 |---|---|---|
 | **bitten um** | просить о | *Ich bitte um Hilfe.* — Прошу о помощи. |
-| **fragen** | спрашивать | *Ich frage ihn.* |
-| **fragen nach** | спрашивать о | *Er fragt nach dem Weg.* |
-| **verlangen** | требовать | *Sie verlangt eine Erklärung.* |
-| **fordern** | требовать (настойчиво) | *Die Arbeiter fordern mehr Lohn.* |
-| **bestellen** | заказывать | *Ich bestelle einen Kaffee.* |
-| **buchen / reservieren** | бронировать | *Ich habe ein Zimmer gebucht.* |
+| **fragen** | спрашивать | *Ich frage ihn.* — Я спрашиваю его. |
+| **fragen nach** | спрашивать о | *Er fragt nach dem Weg.* — Он спрашивает дорогу. |
+| **verlangen** | требовать | *Sie verlangt eine Erklärung.* — Она требует объяснения. |
+| **fordern** | требовать (настойчиво) | *Die Arbeiter fordern mehr Lohn.* — Рабочие требуют повышения зарплаты. |
+| **bestellen** | заказывать | *Ich bestelle einen Kaffee.* — Я заказываю кофе. |
+| **buchen / reservieren** | бронировать | *Ich habe ein Zimmer gebucht.* — Я забронировал номер. |
 
 ### Оставаться, жить, находиться {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
 | **wohnen** | жить (постоянно, в доме) | *Ich wohne in Berlin.* — Я живу в Берлине. |
-| **leben** | жить (быть живым; существовать) | *Er lebt in Berlin.* (более общее) *Sie lebt noch.* — Она ещё жива. |
-| **bleiben** | оставаться | *Ich bleibe zu Hause.* |
-| **sich befinden** | находиться (офиц.) | *Das Büro befindet sich im ersten Stock.* |
-| **übernachten** | ночевать | *Wir übernachten im Hotel.* |
+| **leben** | жить (быть живым; существовать) | *Er lebt in Berlin.* — Он живёт в Берлине. (более общее) *Sie lebt noch.* — Она ещё жива. |
+| **bleiben** | оставаться | *Ich bleibe zu Hause.* — Я остаюсь дома. |
+| **sich befinden** | находиться (офиц.) | *Das Büro befindet sich im ersten Stock.* — Офис находится на втором этаже. |
+| **übernachten** | ночевать | *Wir übernachten im Hotel.* — Мы ночуем в гостинице. |
 
 ### Типичные ошибки
 
@@ -1704,7 +1703,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 **Не считаются «местом» и не влияют на положение глагола:**
 
 - союзы *und, aber, oder, denn, sondern, doch* (после них остаётся обычный порядок): *Ich bin müde, **denn** ich **habe** schlecht geschlafen.* — Я устал, потому что плохо спал.
-- обращения и междометия: *Ja, ich komme. Also, **ich komme** gleich.*
+- обращения и междометия: *Ja, ich komme. Also, **ich komme** gleich.* — Да, я иду. Так, я сейчас приду.
 
 ### Рамка (Satzklammer) {level=A2}
 
@@ -1712,16 +1711,16 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Конструкция | Пример |
 |---|---|
-| Perfekt | *Ich **habe** gestern einen Film **gesehen**.* |
-| Модальный глагол | *Ich **muss** heute früh **aufstehen**.* |
-| Отделяемая приставка | *Der Zug **fährt** um acht Uhr **ab**.* |
-| Futur I | *Er **wird** morgen nach Berlin **fahren**.* |
-| Passiv | *Das Haus **wurde** vor zwei Jahren **gebaut**.* |
-| Двойной модальный | *Ich **will** heute nicht **arbeiten müssen**.* |
+| Perfekt | *Ich **habe** gestern einen Film **gesehen**.* — Вчера я посмотрел фильм. |
+| Модальный глагол | *Ich **muss** heute früh **aufstehen**.* — Сегодня мне нужно рано встать. |
+| Отделяемая приставка | *Der Zug **fährt** um acht Uhr **ab**.* — Поезд отправляется в восемь часов. |
+| Futur I | *Er **wird** morgen nach Berlin **fahren**.* — Завтра он поедет в Берлин. |
+| Passiv | *Das Haus **wurde** vor zwei Jahren **gebaut**.* — Дом построили два года назад. |
+| Двойной модальный | *Ich **will** heute nicht **arbeiten müssen**.* — Не хочу, чтобы мне сегодня пришлось работать. |
 
 Рамка — это **структура ожидания**: пока не прозвучит последний компонент, предложение не завершено. В длинных предложениях слушатель вынужден ждать конца, чтобы понять действие. Для чтения полезно привычка: **в конце ищите глагол**.
 
-Иногда часть содержимого выносится **за рамку** (*Ausklammerung*), особенно в разговорной речи и с придаточными, сравнениями и длинными группами: *Ich habe ihn gesehen **in der Stadt**.* (разг.). *Er ist größer geworden **als ich**.* Строго по норме *in der Stadt* стоит перед причастием, но вынос после — допустим в речи.
+Иногда часть содержимого выносится **за рамку** (*Ausklammerung*), особенно в разговорной речи и с придаточными, сравнениями и длинными группами: *Ich habe ihn gesehen **in der Stadt**.* (разг.). *Er ist größer geworden **als ich**.* — Он стал выше меня. Строго по норме *in der Stadt* стоит перед причастием, но вынос после — допустим в речи.
 
 ### Придаточное: глагол в конце {level=A2}
 
@@ -1735,7 +1734,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | *Ich **habe** ihn **gesehen**.* | *…, dass ich ihn gesehen **habe**.* |
 | *Ich **werde** kommen.* | *…, dass ich kommen **werde**.* |
 
-Отделяемая приставка в придаточном **присоединяется** к глаголу: *…, weil der Zug um acht **abfährt**.* Если придаточное стоит **перед** главным, оно занимает 1-е место, и дальше идёт глагол главного: ***Weil ich müde bin, gehe ich** nach Hause.* Подробнее — [раздел 15](#придаточные-предложения).
+Отделяемая приставка в придаточном **присоединяется** к глаголу: *…, weil der Zug um acht **abfährt**.* — …потому что поезд отправляется в восемь. Если придаточное стоит **перед** главным, оно занимает 1-е место, и дальше идёт глагол главного: ***Weil ich müde bin, gehe ich** nach Hause.* — Так как я устал, я иду домой. Подробнее — [раздел 15](#придаточные-предложения).
 
 ### Порядок в среднем поле (Mittelfeld) {level=B1}
 
@@ -1752,36 +1751,36 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 *Ich bin **gestern** **wegen des Regens** **mit dem Bus** **in die Stadt** gefahren.* — Я вчера из-за дождя ездил на автобусе в город.
 
-Не нужно использовать все четыре, но порядок сохраняется: *Ich fahre **morgen mit dem Zug nach Berlin**.* (Te — Mo — Lo). Это **базовый порядок**, который меняется при смене акцента: то, что важнее, ставят **ближе к концу** или на первое место.
+Не нужно использовать все четыре, но порядок сохраняется: *Ich fahre **morgen mit dem Zug nach Berlin**.* — Завтра я еду на поезде в Берлин. (Te — Mo — Lo). Это **базовый порядок**, который меняется при смене акцента: то, что важнее, ставят **ближе к концу** или на первое место.
 
 **Дополнения.** Общий порядок (если оба существительные): **Dativ перед Akkusativ**, но **местоимения — перед существительными**, а Akkusativ-местоимение — перед Dativ-местоимением:
 
 | Сочетание | Пример |
 |---|---|
-| Dat.-сущ. + Akk.-сущ. | *Ich gebe **dem Kind** **das Buch**.* |
-| Akk.-мест. + Dat.-сущ. | *Ich gebe **es** **dem Kind**.* |
-| Akk.-мест. + Dat.-мест. | *Ich gebe **es ihm**.* |
-| Dat.-мест. + Akk.-сущ. | *Ich gebe **ihm** **das Buch**.* |
+| Dat.-сущ. + Akk.-сущ. | *Ich gebe **dem Kind** **das Buch**.* — Я даю ребёнку книгу. |
+| Akk.-мест. + Dat.-сущ. | *Ich gebe **es** **dem Kind**.* — Я даю её ребёнку. |
+| Akk.-мест. + Dat.-мест. | *Ich gebe **es ihm**.* — Я даю его ему. |
+| Dat.-мест. + Akk.-сущ. | *Ich gebe **ihm** **das Buch**.* — Я даю ему книгу. |
 
 Правило запоминания: **«короткое — перед длинным»**, местоимения — **сразу после глагола**. Другой подход: известное, уже упомянутое слово ставят раньше, новое — ближе к концу.
 
 ### Позиция *nicht* {level=B1}
 
-*Nicht* ставится по правилам, о которых подробнее — в [разделе 18](#отрицание). Кратко: *nicht* ставится **в конец**, если отрицается весь глагол (*Ich schlafe nicht.*), **перед** обстоятельством, предикативом и причастием в рамке (*Ich gehe nicht nach Hause. Er ist nicht müde. Ich habe das nicht gewusst.*), и **перед** тем словом, которое отрицается (*Nicht ich habe es getan, sondern er.*).
+*Nicht* ставится по правилам, о которых подробнее — в [разделе 18](#отрицание). Кратко: *nicht* ставится **в конец**, если отрицается весь глагол (*Ich schlafe nicht.* — Я не сплю.), **перед** обстоятельством, предикативом и причастием в рамке (*Ich gehe nicht nach Hause. Er ist nicht müde. Ich habe das nicht gewusst.* — Я не иду домой. Он не устал. Я этого не знал.), и **перед** тем словом, которое отрицается (*Nicht ich habe es getan, sondern er.* — Это сделал не я, а он.).
 
 ### Порядок слов в вопросах {level=A1}
 
-- **Вопросительное слово** на первом месте, глагол — на втором: *Wann kommst du? Wo wohnst du? Was machst du?*
-- **Да / нет:** глагол на первом: *Kommst du? Hast du Zeit?*
-- **Рамка:** *Hast du schon gegessen? Kannst du mir helfen? Rufst du mich an?* Приставка в конце.
-- **Косвенный вопрос** — придаточное: *Ich weiß nicht, **wann** er **kommt**.*
+- **Вопросительное слово** на первом месте, глагол — на втором: *Wann kommst du? Wo wohnst du? Was machst du?* — Когда ты придёшь? Где ты живёшь? Что ты делаешь?
+- **Да / нет:** глагол на первом: *Kommst du? Hast du Zeit?* — Ты придёшь? У тебя есть время?
+- **Рамка:** *Hast du schon gegessen? Kannst du mir helfen? Rufst du mich an?* — Ты уже поел? Можешь мне помочь? Ты мне позвонишь? Приставка в конце.
+- **Косвенный вопрос** — придаточное: *Ich weiß nicht, **wann** er **kommt**.* — Я не знаю, когда он придёт.
 
 ### Порядок слов в сложносочинённом предложении {level=A2}
 
 | Союз | Порядок |
 |---|---|
 | *und, aber, oder, denn, sondern, doch* | не влияют: оба предложения с порядком V2 |
-| *deshalb, deswegen, darum, trotzdem, außerdem, dann, also, sonst, daher* | **занимают первое место**, глагол **сразу после**: *Ich bin krank, **deshalb bleibe ich** zu Hause.* |
+| *deshalb, deswegen, darum, trotzdem, außerdem, dann, also, sonst, daher* | **занимают первое место**, глагол **сразу после**: *Ich bin krank, **deshalb bleibe ich** zu Hause.* — Я болен, поэтому остаюсь дома. |
 
 После наречий-связок (*deshalb, trotzdem, dann*) **инверсия**: глагол идёт за ними, подлежащее — после глагола. Это значит, что это **не союз**, а наречие, и оно занимает первое место. *Ich bin müde. **Trotzdem muss ich** noch arbeiten.* — Я устал. Всё равно мне надо ещё работать.
 
@@ -1789,7 +1788,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 - **Прямая речь:** *„Ich komme“, sagte er.* / *Er sagte: „Ich komme.“* — после цитаты глагол *sagen* стоит перед подлежащим.
 - **Условное без *wenn*:** *Hätte ich Zeit, würde ich kommen.* — Если бы у меня было время, я бы пришёл. (глагол на первом месте вместо *wenn*).
-- **Вводные слова** (*also, nun, ja, nein, na ja*): не влияют на порядок: *Also, ich komme jetzt.*
+- **Вводные слова** (*also, nun, ja, nein, na ja*): не влияют на порядок: *Also, ich komme jetzt.* — Ну, я сейчас приду.
 - **Акцент:** *Das habe ich nicht gesagt!* — Этого я не говорил! (дополнение на первом месте для акцента).
 
 ### Выделение: первое место, es war … der, was … ist {level=B2}
@@ -1805,7 +1804,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **Der / die / das + указание** | *Den kenne ich!* [разг.] — Его-то я знаю! *Das habe ich nicht gewusst.* — Этого я не знал. |
 | **Частицы** | *Gerade das ist das Problem.* — Именно в этом проблема. *Ausgerechnet heute!* — И как назло именно сегодня! *Sogar Max kommt.* — Даже Макс придёт. |
 
-**Конструкция с *es war … der* встречается реже, чем в английском.** Немецкий обычно обходится порядком слов и ударением: *Anna hat angerufen* с ударением на *Anna* — «Звонила Анна». Поэтому начинайте с перестановки, а не с *es war*.
+**Конструкция с *es war … der* встречается реже, чем в английском.** Немецкий обычно обходится порядком слов и ударением: *Anna hat angerufen* — Анна позвонила с ударением на *Anna* — «Звонила Анна». Поэтому начинайте с перестановки, а не с *es war*.
 
 **Ловушка:** после вынесенного вперёд элемента глагол по-прежнему второй: ❌ *Den Film ich habe gesehen* — ✔ *Den Film habe ich gesehen.*
 
@@ -1830,9 +1829,9 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Группа | Союзы | Порядок слов после союза |
 |---|---|---|
-| **Сочинительные (Hauptsatzkonjunktionen)** | *und, aber, oder, denn, sondern, doch, jedoch, sowohl … als auch, entweder … oder, weder … noch* | как в простом предложении (V2) |
+| **Сочинительные (Hauptsatzkonjunktionen)** | *und, aber, oder, denn, sondern, doch* | как в простом предложении (V2) |
 | **Подчинительные (Subjunktionen)** | *dass, weil, wenn, als, ob, obwohl, damit, bevor, nachdem, während, bis, seit, falls, sodass, indem, sobald, solange, ehe, obgleich, sofern, wie, als ob* | **глагол в конце** |
-| **Наречные связки (Konjunktionaladverbien)** | *deshalb, deswegen, daher, darum, trotzdem, außerdem, dann, danach, sonst, also, folglich, allerdings* | **инверсия** (глагол сразу после них) |
+| **Наречные связки (Konjunktionaladverbien)** | *deshalb, deswegen, daher, darum, trotzdem, außerdem, dann, danach, sonst, also, folglich, allerdings, jedoch* | **инверсия** (глагол сразу после них) |
 
 ### Основные подчинительные союзы {level=B1}
 
@@ -1842,27 +1841,27 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **weil** | потому что | *Ich bleibe zu Hause, weil ich krank bin.* — Я остаюсь дома, потому что болен. |
 | **da** | так как (причина известна) | *Da es regnet, bleiben wir hier.* — Так как идёт дождь, остаёмся тут. |
 | **wenn** | если; когда (повтор) | *Wenn ich Zeit habe, rufe ich an.* — Когда / если у меня будет время, позвоню. |
-| **als** | когда (однократно в прошлом) | *Als ich klein war, wohnte ich in Wien.* — Когда я был маленьким… |
+| **als** | когда (однократно в прошлом) | *Als ich klein war, wohnte ich in Wien.* — Когда я был маленьким, я жил в Вене. |
 | **ob** | ли (в косвенном вопросе) | *Ich weiß nicht, ob er kommt.* — Не знаю, придёт ли он. |
 | **obwohl** | хотя | *Obwohl es regnet, gehen wir spazieren.* — Хотя идёт дождь, мы идём гулять. |
-| **damit** | чтобы (разные подлежащие) | *Ich erkläre es, damit du es verstehst.* |
-| **um … zu** | чтобы (одно подлежащее) | *Ich lerne, um besser zu verstehen.* |
-| **bevor / ehe** | прежде чем | *Bevor ich gehe, rufe ich an.* |
-| **nachdem** | после того как | *Nachdem ich gegessen hatte, ging ich spazieren.* |
-| **während** | в то время как | *Während ich arbeite, hört er Musik.* |
-| **bis** | пока не | *Ich warte, bis du kommst.* |
-| **seit(dem)** | с тех пор как | *Seit ich hier bin, lerne ich Deutsch.* |
-| **falls** | в случае, если | *Falls du kommst, ruf an.* |
-| **sobald** | как только | *Sobald er kommt, fangen wir an.* |
+| **damit** | чтобы (разные подлежащие) | *Ich erkläre es, damit du es verstehst.* — Я объясняю, чтобы ты это понял. |
+| **um … zu** | чтобы (одно подлежащее) | *Ich lerne, um besser zu verstehen.* — Я учусь, чтобы лучше понимать. |
+| **bevor / ehe** | прежде чем | *Bevor ich gehe, rufe ich an.* — Прежде чем уйти, я позвоню. |
+| **nachdem** | после того как | *Nachdem ich gegessen hatte, ging ich spazieren.* — Поев, я пошёл гулять. |
+| **während** | в то время как | *Während ich arbeite, hört er Musik.* — Пока я работаю, он слушает музыку. |
+| **bis** | пока не | *Ich warte, bis du kommst.* — Я подожду, пока ты не придёшь. |
+| **seit(dem)** | с тех пор как | *Seit ich hier bin, lerne ich Deutsch.* — С тех пор как я здесь, я учу немецкий. |
+| **falls** | в случае, если | *Falls du kommst, ruf an.* — Если придёшь, позвони. |
+| **sobald** | как только | *Sobald er kommt, fangen wir an.* — Как только он придёт, мы начнём. |
 | **indem** | тем, что (способ) | *Er lernt, indem er viel liest.* — Он учится, много читая. |
-| **sodass / so … dass** | так что; настолько, что | *Er war so müde, dass er sofort einschlief.* |
-| **als ob** | как будто | *Er tut, als ob er schliefe.* |
+| **sodass / so … dass** | так что; настолько, что | *Er war so müde, dass er sofort einschlief.* — Он так устал, что сразу уснул. |
+| **als ob** | как будто | *Er tut, als ob er schliefe.* — Он делает вид, что спит. |
 
 ### dass или das {level=B1}
 
 Самая частая ошибка письма — **dass** (союз) и **das** (артикль, местоимение):
 
-- ***dass*** — союз, **можно заменить на «что»**; после него — полное придаточное: *Ich weiß, **dass** er kommt.*
+- ***dass*** — союз, **можно заменить на «что»**; после него — полное придаточное: *Ich weiß, **dass** er kommt.* — Я знаю, что он придёт.
 - ***das*** — артикль («это / то / которое»), **можно заменить на «этот / какой»**: *Das Buch, **das** ich lese, ist gut.* — Книга, которую я читаю, хорошая. *Das ist mein Auto.* — Это моя машина.
 
 Проверка: замените на *dieses / welches* — если подходит, пишите *das*; если нет — *dass*.
@@ -1871,9 +1870,9 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Союз | Порядок | Особенность |
 |---|---|---|
-| **weil** | глагол в конце | основной союз; новая информация: *Ich komme nicht, **weil** ich krank bin.* |
-| **da** | глагол в конце | причина уже известна, чаще в начале предложения, письменно: *Da du krank bist, bleibst du zu Hause.* |
-| **denn** | V2 (сочинительный) | разг. и книжно, нельзя в начале: *Ich bleibe, **denn** ich bin krank.* |
+| **weil** | глагол в конце | основной союз; новая информация: *Ich komme nicht, **weil** ich krank bin.* — Я не приду, потому что болен. |
+| **da** | глагол в конце | причина уже известна, чаще в начале предложения, письменно: *Da du krank bist, bleibst du zu Hause.* — Раз ты болен, ты остаёшься дома. |
+| **denn** | V2 (сочинительный) | разг. и книжно, нельзя в начале: *Ich bleibe, **denn** ich bin krank.* — Я остаюсь, так как болен. |
 
 В живой речи нередко звучит **weil + V2** (*Ich komme nicht, weil ich bin krank*) — это распространённая разговорная вольность, но не норма письма: на экзамене и в письме используйте глагол в конце.
 
@@ -1883,32 +1882,32 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|---|
 | **als** | **однократное** событие в прошлом | *Als ich in Berlin war, besuchte ich das Museum.* — Когда я был в Берлине, я посетил музей. |
 | **wenn** | повторяющееся (прошлое / настоящее / будущее) или условие | *Immer wenn er kam, brachte er Blumen.* — Каждый раз, когда он приходил, приносил цветы. *Wenn ich Zeit habe …* — Когда / Если у меня будет время… |
-| **wann** | вопрос «когда?» (прямой / косвенный) | *Wann kommst du?* *Ich weiß nicht, wann er kommt.* |
+| **wann** | вопрос «когда?» (прямой / косвенный) | *Wann kommst du?* — Когда ты придёшь? *Ich weiß nicht, wann er kommt.* — Я не знаю, когда он придёт. |
 
 Русское «когда» — три слова! *Als* — прошлое один раз; *wenn* — повтор, будущее и «если»; *wann* — вопрос. Нельзя: *\*Wenn ich 10 war* → *Als ich 10 war.*
 
 ### Порядок придаточных и главного {level=B1}
 
-Придаточное может стоять **после** главного (*Ich weiß, dass er kommt.*) или **до** него (*Dass er kommt, weiß ich.*). Если придаточное — на первом месте, оно занимает весь «первый» слот, а **глагол главного** идёт сразу за запятой:
+Придаточное может стоять **после** главного (*Ich weiß, dass er kommt.* — Я знаю, что он придёт.) или **до** него (*Dass er kommt, weiß ich.* — Что он придёт, я знаю.). Если придаточное — на первом месте, оно занимает весь «первый» слот, а **глагол главного** идёт сразу за запятой:
 
-*Weil ich krank war, **bin** ich zu Hause geblieben.* — Потому что болел, остался дома.
+*Weil ich krank war, **bin** ich zu Hause geblieben.* — Так как я болел, я остался дома.
 *Wenn du willst, **kannst** du mitkommen.* — Если хочешь, можешь пойти с нами.
 
 ### Придаточные с двумя глаголами в конце {level=B2}
 
-*…, dass er gestern nicht **gekommen ist**.* *…, weil ich ihn nicht **habe** anrufen **können**.* (двойной инфинитив: вспомогательный **перед** инфинитивами). *…, ob sie das Buch gelesen **haben wird**.*
+*…, dass er gestern nicht **gekommen ist**.* — …что он вчера не пришёл. *…, weil ich ihn nicht **habe** anrufen **können**.* — …потому что я не смог ему позвонить. (двойной инфинитив: вспомогательный **перед** инфинитивами). *…, ob sie das Buch gelesen **haben wird**.* — …прочитает ли она книгу (к тому времени).
 
 ### Союзные пары {level=B2}
 
 | Пара | Значение | Пример |
 |---|---|---|
-| **sowohl … als auch** | как … так и | *Sowohl er als auch sie kommen.* |
-| **entweder … oder** | либо … либо | *Entweder wir gehen oder wir bleiben.* |
-| **weder … noch** | ни … ни | *Er hat weder Zeit noch Geld.* |
-| **nicht nur … sondern auch** | не только … но и | *Nicht nur er, sondern auch sie kommt.* |
-| **je … desto / umso** | чем … тем | *Je mehr ich lerne, desto besser verstehe ich.* |
-| **zwar … aber** | хотя … но | *Es ist zwar teuer, aber gut.* |
-| **einerseits … andererseits** | с одной стороны … с другой | *Einerseits ist es gut, andererseits teuer.* |
+| **sowohl … als auch** | как … так и | *Sowohl er als auch sie kommen.* — Придут и он, и она. |
+| **entweder … oder** | либо … либо | *Entweder wir gehen oder wir bleiben.* — Либо мы идём, либо остаёмся. |
+| **weder … noch** | ни … ни | *Er hat weder Zeit noch Geld.* — У него нет ни времени, ни денег. |
+| **nicht nur … sondern auch** | не только … но и | *Nicht nur er, sondern auch sie kommt.* — Придёт не только он, но и она. |
+| **je … desto / umso** | чем … тем | *Je mehr ich lerne, desto besser verstehe ich.* — Чем больше я учусь, тем лучше понимаю. |
+| **zwar … aber** | хотя … но | *Es ist zwar teuer, aber gut.* — Это хоть и дорого, но хорошо. |
+| **einerseits … andererseits** | с одной стороны … с другой | *Einerseits ist es gut, andererseits teuer.* — С одной стороны, это хорошо, с другой — дорого. |
 
 ### Сочинительные: aber, sondern, doch {level=A2}
 
@@ -1921,7 +1920,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - *\*Ich glaube, dass er kommt nicht* → *…, dass er **nicht kommt**.*
 - *\*Ich bleibe zu Hause, weil ich bin krank* → *…, weil ich krank **bin**.*
 - *\*Wenn ich war in Berlin …* → *Als ich in Berlin **war** …* (прошедшее — *als*).
-- *\*Ich weiß nicht, ob er kommt oder nicht kommt* → *…, ob er kommt oder nicht.*
+- *\*Ich weiß nicht, wenn er kommt* → *Ich weiß nicht, ob er kommt.* (придёт ли) / *…, wann er kommt.* (когда придёт).
 - *\*Ich bin müde, deshalb ich gehe* → *…, deshalb **gehe ich** nach Hause.*
 
 ## 16. Условные предложения: реальные, нереальные и «если бы» {#условные-предложения}
@@ -1930,7 +1929,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 **Потренироваться:** реальные и нереальные условия: wenn ich Zeit hätte… — [drills.f-y.name/de/konjunktiv](https://drills.f-y.name/de/konjunktiv).
 :::
 
-Условные предложения в немецком строятся так же, как в русском, но с важными отличиями: **в русском «если» и «когда» разделены, а в немецком обе функции у *wenn***; нереальное условие требует конъюнктива в **обеих** частях (по-русски — только *бы*).
+Условные предложения в немецком строятся так же, как в русском, но с важными отличиями: **в русском «если» и «когда» разделены, а в немецком обе функции у *wenn***; нереальное условие требует конъюнктива в **обеих** частях (по-русски — частица *бы* с прошедшим временем).
 
 ### Три типа условий {level=B1}
 
@@ -1946,11 +1945,11 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 Другие способы:
 
-- **без союза** (глагол на первое место): *Regnet es, bleibe ich zu Hause.* (книжно)
-- **falls** — «в случае, если»: *Falls du Hilfe brauchst, ruf mich an.*
-- **wenn … nicht**: *Wenn du nicht kommst, bin ich traurig.*
+- **без союза** (глагол на первое место): *Regnet es, bleibe ich zu Hause.* — Если пойдёт дождь, я останусь дома. (книжно)
+- **falls** — «в случае, если»: *Falls du Hilfe brauchst, ruf mich an.* — Если понадобится помощь, позвони мне.
+- **wenn … nicht**: *Wenn du nicht kommst, bin ich traurig.* — Если ты не придёшь, я расстроюсь.
 - **sonst, andernfalls**: *Beeil dich, sonst verpasst du den Zug!* — Поторопись, иначе опоздаешь на поезд.
-- **es sei denn, (dass)** — «разве что»: *Ich komme, es sei denn, ich werde krank.*
+- **es sei denn, (dass)** — «разве что»: *Ich komme, es sei denn, ich werde krank.* — Я приду, разве что заболею.
 
 ### Нереальное условие: настоящее и будущее {level=B1}
 
@@ -2023,9 +2022,9 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|---|
 | **Прямая речь** | *Er sagt: „Ich komme morgen.“* — Он говорит: «Я приду завтра». | цитаты, литература |
 | **Indikativ + dass** | *Er sagt, dass er morgen kommt.* — Он говорит, что придёт завтра. | разговор |
-| **Konjunktiv I** | *Er sagt, er komme morgen.* | пресса, официальный стиль, литература |
+| **Konjunktiv I** | *Er sagt, er komme morgen.* — Он говорит, что придёт завтра. | пресса, официальный стиль, литература |
 
-**Для разговорной речи достаточно Indikativ**, ничего не меняя, кроме лиц и местоимений: *Er hat gesagt, er kommt morgen.* (глагол во втором положении, без *dass*) или *Er hat gesagt, dass er morgen kommt.* (глагол в конце).
+**Для разговорной речи достаточно Indikativ**, ничего не меняя, кроме лиц и местоимений: *Er hat gesagt, er kommt morgen.* — Он сказал, что придёт завтра. (глагол во втором положении, без *dass*) или *Er hat gesagt, dass er morgen kommt.* — Он сказал, что придёт завтра. (глагол в конце).
 
 ### Конъюнктив I: времена {level=B2}
 
@@ -2046,10 +2045,10 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Прямая речь | Косвенная |
 |---|---|
-| *„Sie haben Zeit.“* | *Er sagt, sie **hätten** Zeit.* (не *haben* — совпало бы) |
-| *„Ich komme.“* | *Er sagt, er **komme**.* (форма 3-го лица различается) |
-| *„Wir kommen.“* | *Sie sagten, sie **kämen**.* (не *kommen*) |
-| *„Ich habe keine Zeit.“* | *Sie sagte, sie **habe** keine Zeit.* (3-е лицо — Konj. I) |
+| *„Sie haben Zeit.“* | *Er sagt, sie **hätten** Zeit.* — Он говорит, что у них есть время. (не *haben* — совпало бы) |
+| *„Ich komme.“* | *Er sagt, er **komme**.* — Он говорит, что придёт. (форма 3-го лица различается) |
+| *„Wir kommen.“* | *Sie sagten, sie **kämen**.* — Они сказали, что придут. (не *kommen*) |
+| *„Ich habe keine Zeit.“* | *Sie sagte, sie **habe** keine Zeit.* — Она сказала, что у неё нет времени. (3-е лицо — Konj. I) |
 
 ### Изменения при переходе {level=B1}
 
@@ -2093,14 +2092,14 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 **Потренироваться:** nicht или kein, nichts, niemand, doch — [drills.f-y.name/de/nicht-kein](https://drills.f-y.name/de/nicht-kein).
 :::
 
-В русском отрицание одно — *не* (и *ни-* в «никто, ничего»). Русский допускает **двойное отрицание**: *Я никого не вижу.* В немецком **двойного отрицания нет**: *Ich sehe niemanden.* (одно отрицание на предложение). Остальные трудности — выбор между ***nicht*** и ***kein*** и положение *nicht*.
+В русском отрицание одно — *не* (и *ни-* в «никто, ничего»). Русский допускает **двойное отрицание**: *Я никого не вижу.* В немецком **двойного отрицания нет**: *Ich sehe niemanden.* — Я никого не вижу. (одно отрицание на предложение). Остальные трудности — выбор между ***nicht*** и ***kein*** и положение *nicht*.
 
 ### Nicht или kein {level=A2}
 
 | | Что отрицаем | Пример |
 |---|---|---|
 | **kein** | существительное с **неопределённым артиклем или без артикля** | *Ich habe **einen** Hund.* → *Ich habe **keinen** Hund.* — У меня нет собаки. *Ich habe Zeit.* → *Ich habe **keine** Zeit.* — У меня нет времени. |
-| **nicht** | глагол, прилагательное, наречие, существительное с определённым артиклем / притяжательным | *Ich schlafe **nicht**.* *Er ist **nicht** müde.* *Ich kenne **den** Mann **nicht**.* *Das ist **nicht** mein Auto.* |
+| **nicht** | глагол, прилагательное, наречие, существительное с определённым артиклем / притяжательным | *Ich schlafe **nicht**.* — Я не сплю. *Er ist **nicht** müde.* — Он не устал. *Ich kenne **den** Mann **nicht**.* — Я не знаю этого мужчину. *Das ist **nicht** mein Auto.* — Это не моя машина. |
 
 **Кратко:** *kein* = *nicht + ein* (то есть где мог стоять *ein* или никакого артикля). Если в утвердительном предложении есть *der / mein / dieser* — отрицаем через *nicht*.
 
@@ -2117,12 +2116,12 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Что отрицается | Положение *nicht* | Пример |
 |---|---|---|
-| **весь глагол / предложение** | в **конце** (перед частью рамки) | *Ich schlafe **nicht**.* — Я не сплю. *Er kommt **nicht**.* *Ich verstehe das **nicht**.* |
-| **Глагол с рамкой** | **перед** второй частью рамки | *Ich habe das **nicht** gewusst.* *Er will **nicht** kommen.* *Ich rufe ihn **nicht** an.* *Sie ist **nicht** abgereist.* |
-| **Прилагательное / наречие** | **перед** ним | *Er ist **nicht** müde.* *Das Wetter ist **nicht** schön.* *Sie spricht **nicht** laut.* |
-| **Обстоятельство места, направления** | **перед** ним | *Ich gehe **nicht** nach Hause.* *Er wohnt **nicht** in Berlin.* |
+| **весь глагол / предложение** | в **конце** (перед частью рамки) | *Ich schlafe **nicht**.* — Я не сплю. *Er kommt **nicht**.* — Он не придёт. *Ich verstehe das **nicht**.* — Я этого не понимаю. |
+| **Глагол с рамкой** | **перед** второй частью рамки | *Ich habe das **nicht** gewusst.* — Я этого не знал. *Er will **nicht** kommen.* — Он не хочет приходить. *Ich rufe ihn **nicht** an.* — Я ему не позвоню. *Sie ist **nicht** abgereist.* — Она не уехала. |
+| **Прилагательное / наречие** | **перед** ним | *Er ist **nicht** müde.* — Он не устал. *Das Wetter ist **nicht** schön.* — Погода нехорошая. *Sie spricht **nicht** laut.* — Она говорит негромко. |
+| **Обстоятельство места, направления** | **перед** ним | *Ich gehe **nicht** nach Hause.* — Я не иду домой. *Er wohnt **nicht** in Berlin.* — Он живёт не в Берлине. |
 | **Конкретное слово (для акцента)** | **перед** ним | ***Nicht** ich habe es getan, sondern er.* — Не я это сделал, а он. |
-| **Определённое существительное** | **после** (в конце) | *Ich sehe den Mann **nicht**.* *Er kennt das Wort **nicht**.* |
+| **Определённое существительное** | **после** (в конце) | *Ich sehe den Mann **nicht**.* — Я не вижу этого мужчину. *Er kennt das Wort **nicht**.* — Он не знает этого слова. |
 
 **Итог:** в простом предложении без рамки *nicht* стоит **в конце**; в предложении с рамкой — **перед второй частью рамки** (причастием, инфинитивом, приставкой); перед прилагательным, наречием и обстоятельством места — **перед ним**.
 
@@ -2130,15 +2129,15 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **nie / niemals** | никогда | *Ich war noch nie in Wien.* — Я никогда не был в Вене. *Er kommt nie pünktlich.* |
-| **niemand** | никто | *Niemand ist gekommen.* — Никто не пришёл. *Ich sehe niemanden.* |
-| **nichts** | ничего | *Ich weiß nichts.* — Я ничего не знаю. *Nichts ist passiert.* |
+| **nie / niemals** | никогда | *Ich war noch nie in Wien.* — Я никогда не был в Вене. *Er kommt nie pünktlich.* — Он никогда не приходит вовремя. |
+| **niemand** | никто | *Niemand ist gekommen.* — Никто не пришёл. *Ich sehe niemanden.* — Я никого не вижу. |
+| **nichts** | ничего | *Ich weiß nichts.* — Я ничего не знаю. *Nichts ist passiert.* — Ничего не случилось. |
 | **nirgends / nirgendwo** | нигде | *Ich finde ihn nirgends.* — Нигде не могу его найти. |
 | **nirgendwohin** | никуда | *Ich gehe nirgendwohin.* — Я никуда не иду. |
 | **keiner / keine / keines** | никто (из группы), ни один | *Keiner von uns weiß das.* — Никто из нас этого не знает. |
 | **weder … noch** | ни … ни | *Er hat weder Zeit noch Lust.* — У него нет ни времени, ни охоты. |
 | **kaum** | едва, почти не | *Ich habe kaum Zeit.* — У меня почти нет времени. |
-| **ohne** | без | *Ich trinke Kaffee ohne Milch.* |
+| **ohne** | без | *Ich trinke Kaffee ohne Milch.* — Я пью кофе без молока. |
 | **gar nicht / überhaupt nicht** | совсем не | *Das ist gar nicht schlecht.* — Это совсем неплохо. |
 | **nicht mehr** | уже не | *Er wohnt nicht mehr hier.* — Он здесь уже не живёт. |
 | **noch nicht** | ещё не | *Ich habe noch nicht gegessen.* — Я ещё не ел. |
@@ -2206,14 +2205,14 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **warum / wieso / weshalb / wozu** | почему / зачем | *Warum bist du hier?* — Почему ты здесь? *Wozu brauchst du das?* — Зачем тебе это? |
 | **wie viel / wie viele** | сколько | *Wie viel kostet das?* — Сколько это стоит? *Wie viele Kinder hast du?* — Сколько у тебя детей? |
 | **wie lange** | как долго | *Wie lange bleibst du?* — Как долго ты останешься? |
-| **wie oft** | как часто | *Wie oft gehst du schwimmen?* |
+| **wie oft** | как часто | *Wie oft gehst du schwimmen?* — Как часто ты ходишь плавать? |
 | **wie spät** | который час | *Wie spät ist es?* — Который час? |
 | **welcher / welche / welches** | какой (из группы) | *Welches Buch liest du?* — Какую книгу ты читаешь? |
 | **was für ein** | что за, какой (по виду) | *Was für ein Auto hast du?* — Какая у тебя машина? |
 
 ### wo / wohin / woher: три вопроса вместо одного {level=A2}
 
-Русское «где?» и «куда?» разделены, но «откуда» совпадает с немецким. В немецком **три разных слова**, и ответ меняет предлог и падеж:
+Как и в русском, это **три разных слова** («где», «куда», «откуда»), и от вопроса зависят предлог и падеж в ответе:
 
 | Вопрос | Ответ | Пример |
 |---|---|---|
@@ -2221,7 +2220,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **Wohin?** (куда? — движение) | *in + Akk., nach, zu* | *Wohin gehst du? — In die Küche. / Nach Hause.* — Куда идёшь? — На кухню. / Домой. |
 | **Woher?** (откуда?) | *aus, von* | *Woher kommst du? — Aus Berlin.* — Откуда ты? — Из Берлина. |
 
-Часто *wohin* и *woher* разделяются: *Wohin gehst du denn?* — Куда это ты идёшь? *Wo gehst du hin?* — разг.: *Wo kommst du her?* Результат тот же.
+Часто *wohin* и *woher* разделяются: *Wohin gehst du denn?* — Куда это ты идёшь? *Wo gehst du hin?* — разг.: *Wo kommst du her?* — Откуда ты? Результат тот же.
 
 ### Welcher, was für ein {level=A2}
 
@@ -2233,7 +2232,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Вопросы «да / нет» {level=A1}
 
-Глагол на первом месте: *Kommst du? Hast du Zeit? Bist du müde? Kannst du Deutsch?* Ответы: *Ja* / *Nein* / *Doch* (на отрицательный вопрос).
+Глагол на первом месте: *Kommst du? Hast du Zeit? Bist du müde? Kannst du Deutsch?* — Ты придёшь? У тебя есть время? Ты устал? Ты знаешь немецкий? Ответы: *Ja* / *Nein* / *Doch* (на отрицательный вопрос).
 
 **Вежливые вопросы** с конъюнктивом: *Könnten Sie mir bitte helfen?* — Не могли бы вы мне помочь?
 
@@ -2247,7 +2246,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 Предлог **не переносится в конец** (как в английском *Who did you speak to?*), а стоит перед вопросительным словом: ***Mit wem** sprichst du?* — С кем ты говоришь? ***Auf wen** wartest du?* — Кого ты ждёшь? ***Für wen** ist das?* — Для кого это? ***Von wem** hast du das?* — От кого это у тебя?
 
-Для вещей вместо *предлог + was* ставят ***wo(r)-* + предлог**: ***Womit** schreibst du?* — Чем ты пишешь? ***Worauf** wartest du?* — Чего ты ждёшь? ***Woran** denkst du?* — О чём ты думаешь? См. [раздел 11](#управление-глаголов). В Ю. Германии разговорно: *Wo wartest du drauf?* — Чего ты ждёшь?
+Для вещей вместо *предлог + was* ставят ***wo(r)-* + предлог**: ***Womit** schreibst du?* — Чем ты пишешь? ***Worauf** wartest du?* — Чего ты ждёшь? ***Woran** denkst du?* — О чём ты думаешь? См. [раздел 11](#управление-глаголов). В разговорной речи, особенно на севере, слово разрывают: *Wo wartest du drauf?* — Чего ты ждёшь?
 
 ### Восклицания {level=B1}
 
@@ -2266,7 +2265,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - *\*Was für Auto hast du?* → *Was für **ein** Auto hast du?*
 - *\*Wo gehst du?* → *Wohin gehst du?*
 - *\*Wer ist das Buch?* → *Wessen Buch ist das?* / *Wem gehört das Buch?*
-- *\*Was ist dein Name?* — допустимо, но обычно *Wie heißt du?* / *Wie ist dein Name?*
+- *Was ist dein Name?* — калька с английского; обычно говорят *Wie heißt du?* / *Wie ist dein Name?* — Как тебя зовут?
 - *\*Wie viel Kinder?* → *Wie **viele** Kinder?* (исчисляемые — *viele*, неисчисляемые — *viel*).
 - *\*Was denkst du über?* → *Woran / Worüber denkst du?*
 
@@ -2322,9 +2321,9 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | *berücksichtigen* | *in Betracht ziehen* | принять во внимание |
 | *helfen* | *Hilfe leisten* | оказать помощь |
 | *fragen* | *eine Frage stellen* | задать вопрос |
-| *beginnen* | *in Gang setzen / zum Beginn kommen* | начать |
-| *bezahlen* | *die Zahlung leisten* | произвести оплату |
-| *verwenden* | *Verwendung finden / in Anwendung kommen* | находить применение |
+| *beginnen* | *in Angriff nehmen* | приступить к делу |
+| *bezahlen* | *eine Zahlung leisten* | произвести оплату |
+| *verwenden* | *Verwendung finden / zur Anwendung kommen* | находить применение |
 
 **Составные существительные на *-ung*, *-keit*, *-heit*** (*die Entscheidung, die Möglichkeit, die Gesundheit*) заменяют целые придаточные: *Nach der Einführung der Regelung …* — После введения правила… (вместо *Nachdem man die Regelung eingeführt hat …*). Подробнее о словообразовании — [раздел 35](#словообразование).
 
@@ -2396,12 +2395,12 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Окончание | Примеры |
 |---|---|
-| **-er** (деятель) | *der Lehrer, der Fahrer, der Computer, der Zähler* |
+| **-er** (деятель, прибор) | *der Lehrer, der Fahrer, der Computer, der Zähler* |
 | **-ismus** | *der Realismus, der Tourismus* |
 | **-ling** | *der Frühling, der Lehrling, der Liebling* |
 | **-ig, -ich** | *der Honig, der Teppich* |
 | **-ant, -ent, -ist, -or** | *der Student, der Tourist, der Motor* |
-| **-eur / -ier** | *der Ingenieur, der Frisör* |
+| **-eur / -ör** | *der Ingenieur, der Friseur* (*Frisör*) |
 
 **die (ж.):**
 
@@ -2424,7 +2423,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **-ment** | *das Instrument, das Dokument* |
 | **-tum** | *das Eigentum, das Christentum* (но *der Reichtum, der Irrtum*) |
 | **-um** (греч., лат.) | *das Datum, das Zentrum, das Museum* |
-| **-ma** | *das Thema, das Drama* |
+| **-ma** | *das Thema, das Drama* (но *die Firma*) |
 | **-o** | *das Auto, das Foto, das Büro* |
 | **Ge-** | *das Gemüse, das Gebäude* |
 
@@ -2455,7 +2454,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - Слова на **-ment, -um, -ma** — часто *das*.
 - Слова на **-ion, -tät, -ik, -ur, -age** — *die*.
 - Слова на **-ismus, -ist, -ant, -or** — *der*.
-- Английские слова: род зависит от немецкого эквивалента: *die Mail* (*die E-Mail*), *das Internet*, *das Handy*, *der Computer*, *der Laptop*, *die E-Mail*, *der Job*, *das Team*, *der Chef*.
+- Английские слова: род зависит от немецкого эквивалента: *die E-Mail* (*die Mail*), *das Internet*, *das Handy*, *der Computer*, *der Laptop*, *der Job*, *das Team*, *der Chef*.
 
 ### Профессии и женские формы {level=A2}
 
@@ -2512,18 +2511,18 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Умлаут при множественном числе {level=A2}
 
-Умлаут (*ä, ö, ü*) ставится у **многих** слов, но не у всех. Нельзя предсказать: *der Baum → die Bäume*, но *der Traum → die Träume*, но *der Schuh → die Schuhe* (без умлаута), *der Tag → die Tage*. Учите вместе со словом.
+Умлаут (*ä, ö, ü*) ставится у **многих** слов, но не у всех. Нельзя предсказать: *der Baum → die Bäume*, *der Traum → die Träume*, но *der Schuh → die Schuhe*, *der Tag → die Tage* (без умлаута). Учите вместе со словом.
 
 **Словарные обозначения:** *Haus, das; -es, Häuser* — множественное число *Häuser*; *Tisch, der; -(e)s, -e* — *Tische*; *Frau, die; -, -en* — *Frauen*; *Lehrer, der; -s, -* — *Lehrer* (без изменений).
 
 ### Слова только в единственном или только во множественном числе {level=A2}
 
 - **Только единственное:** названия веществ, абстрактные понятия: *das Gold, das Wetter, die Liebe, das Glück, die Milch, das Obst, das Gemüse, das Geld*. *Das Gemüse* — «овощи» (собирательное). Для разных видов: *die Gemüsesorten*.
-- **Только множественное:** *die Eltern* (родители), *die Leute* (люди), *die Ferien* (каникулы), *die Kosten* (расходы), *die Geschwister* (братья и сёстры), *die Möbel* (мебель), *die Lebensmittel* (продукты), *die Schulden* (долги), *die Ferien* (каникулы), *die Daten* (данные), *die Zwillinge* (близнецы).
+- **Только множественное:** *die Eltern* (родители), *die Leute* (люди), *die Ferien* (каникулы), *die Kosten* (расходы), *die Geschwister* (братья и сёстры), *die Möbel* (мебель), *die Lebensmittel* (продукты), *die Schulden* (долги), *die Daten* (данные).
 
 ### Различие в русском и немецком {level=B1}
 
-| Русский (един.) | Немецкий | Русский (мн.) | Немецкий |
+| Русский | Немецкий | Русский | Немецкий |
 |---|---|---|---|
 | *мебель* | *die Möbel* (мн.) | *деньги* | *das Geld* (ед.) |
 | *информация* | *die Information* (ед.) | *новости* | *die Nachrichten* (мн.) |
@@ -2556,7 +2555,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 - на **-e** (мужского рода, живые существа): *der Junge, der Kollege, der Kunde, der Neffe, der Löwe, der Rabe, der Franzose, der Russe, der Ire, der Zeuge*.
 - на **-ant, -ent, -ist, -graf, -log, -soph**: *der Student, der Assistent, der Tourist, der Fotograf, der Biologe, der Philosoph, der Polizist, der Journalist*.
-- немногие односложные: *der Mensch, der Herr, der Bär, der Held, der Narr, der Prinz, der Nachbar, der Bauer, der Graf, der Christ*.
+- немногие слова без *-e*: *der Mensch, der Herr, der Bär, der Held, der Narr, der Prinz, der Nachbar, der Bauer, der Graf, der Christ*.
 - с **-ens / -ns** в Gen.: *der Name → des Namens, der Wille → des Willens, der Gedanke → des Gedankens, das Herz → des Herzens* (смешанное склонение).
 
 ### Типичные ошибки
@@ -2613,14 +2612,14 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Nominativ {level=A1}
 
-Подлежащее и именная часть сказуемого после *sein, werden, bleiben, heißen*: *Der Mann ist Lehrer.* *Er wird Arzt.* *Das ist mein Bruder.*
+Подлежащее и именная часть сказуемого после *sein, werden, bleiben, heißen*: *Der Mann ist Lehrer.* — Этот мужчина — учитель. *Er wird Arzt.* — Он станет врачом. *Das ist mein Bruder.* — Это мой брат.
 
 ### Akkusativ {level=A1}
 
-- **Прямое дополнение** (кого? что?): *Ich lese **das Buch**.* *Er kauft **einen Apfel**.*
+- **Прямое дополнение** (кого? что?): *Ich lese **das Buch**.* — Я читаю книгу. *Er kauft **einen Apfel**.* — Он покупает яблоко.
 - **Направление** (*wohin?*) после предлогов, которые принимают Akk. (*in, auf, an, über, unter, vor, hinter, neben, zwischen*): *Ich gehe **in die Stadt**.* — Я иду в город.
 - **Время** без предлога (когда? как долго?): *Ich bleibe **einen Tag**.* — Я остаюсь на день. *Jeden Tag lerne ich.* — Каждый день я учусь. *Letzten Montag …* — В прошлый понедельник.
-- **Меры, цены, размеры:** *Das kostet **einen Euro**.* *Der Tisch ist **einen Meter** lang.*
+- **Меры, цены, размеры:** *Das kostet **einen Euro**.* — Это стоит один евро. *Der Tisch ist **einen Meter** lang.* — Стол длиной один метр.
 - **Предлоги с Akk.:** *durch, für, gegen, ohne, um, bis, entlang*.
 
 ### Dativ {level=A2}
@@ -2629,7 +2628,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - **Глаголы с Dativ:** *helfen, danken, gefallen, gehören, antworten, folgen, glauben, passen, schmecken, fehlen* (см. [раздел 11](#управление-глаголов)).
 - **Местоположение** (*wo?*) после *in, an, auf, vor, hinter, neben, über, unter, zwischen*: *Ich bin **in der Stadt**.* — Я в городе.
 - **Предлоги с Dat.:** *aus, bei, mit, nach, seit, von, zu, gegenüber, ab, außer, entgegen*.
-- **Прилагательные с Dativ:** *Das ist mir wichtig. Es ist mir kalt. Sie ist ihm ähnlich.*
+- **Прилагательные с Dativ:** *Das ist mir wichtig. Es ist mir kalt. Sie ist ihm ähnlich.* — Мне это важно. Мне холодно. Она на него похожа.
 - **Притяжательный Dativ** (разговорно): *Dem Mann sein Hut* (вместо *der Hut des Mannes*) — нелитературно.
 - **«Dativ интереса»:** *Er hat mir das Buch gekauft.* — Он купил мне книгу. *Mach mir bitte die Tür auf!* — Открой, пожалуйста, дверь (для меня).
 
@@ -2641,8 +2640,8 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 - **Положение:** после существительного (*das Auto **des Lehrers***), перед именем собственным (*Annas Auto*, *Peters Buch* — **-s** без апострофа).
 - **Предлоги с Gen.:** *wegen, trotz, während, statt / anstatt, innerhalb, außerhalb, aufgrund, oberhalb, unterhalb, diesseits, jenseits*.
-- **Глаголы с Gen.** (книжно): *sich erinnern (+ Gen.) — gedenken; bedürfen; sich bedienen* — на практике заменяются предложным управлением: *sich erinnern an + Akk.*
-- **Именное Genitivus:** *der Preis der Freiheit*, *die Frau des Chefs*.
+- **Глаголы с Gen.** (книжно): *gedenken* — чтить память, *bedürfen* — нуждаться, *sich bedienen* — пользоваться. *Sich erinnern* сегодня употребляют с предлогом: *sich erinnern an + Akk.* — помнить.
+- **При существительном:** *der Preis der Freiheit* — цена свободы, *die Frau des Chefs* — жена начальника.
 
 **Genitiv в разговоре.** В живой речи Genitiv вытесняется конструкцией ***von + Dativ***: *das Haus von meinem Vater* вместо *das Haus meines Vaters*; *wegen dem Regen* вместо *wegen des Regens*. Для экзамена и письма — Genitiv; для разговора — *von*. Крылатая фраза: «Der Dativ ist dem Genitiv sein Tod» (Dativ — смерть Genitiv).
 
@@ -2650,7 +2649,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Род | Окончание | Пример |
 |---|---|---|
-| **Мужской** (односложные, ударные) | **-es** | *des Mannes, des Tages, des Hauses* |
+| **Мужской** (односложные, ударные) | **-es** | *des Mannes, des Tages, des Kopfes* |
 | **Мужской** (многосложные, на -er / -el / -en) | **-s** | *des Lehrers, des Wagens* |
 | **Средний** | **-s / -es** | *des Kindes, des Buches, des Autos* |
 | **Женский** | нет | *der Frau, der Lampe* |
@@ -2665,8 +2664,8 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **Akk.** | *sehen, hören, lesen, kaufen, machen, haben, brauchen, essen, trinken, kennen, lieben, fragen, besuchen* |
 | **Dat.** | *helfen, danken, gefallen, gehören, antworten, glauben (+Pers.), folgen, passen, schmecken, fehlen, gratulieren, zuhören, zustimmen, begegnen* |
 | **Akk. + Dat.** | *geben, zeigen, schenken, erklären, erzählen, schicken, kaufen, bringen, leihen, sagen, empfehlen* |
-| **Nom. + Nom.** | *sein, werden, bleiben, heißen, scheinen* |
-| **Akk. + Akk.** | *kosten, lehren, nennen* (*Es kostet mich einen Euro.* — *Er nennt mich einen Freund.*) |
+| **Nom. + Nom.** | *sein, werden, bleiben, heißen* |
+| **Akk. + Akk.** | *kosten, lehren, nennen* (*Es kostet mich einen Euro.* — *Er nennt mich einen Freund.* — Он называет меня другом.) |
 
 ### Как не ошибаться в падежах
 
@@ -2698,7 +2697,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 |---|---|---|
 | **Значение** | предмет **известен** говорящему и слушающему | предмет **упоминается впервые**, «какой-то», «один» |
 | **Пример** | *Ich sehe **den** Mann.* — Я вижу (того самого) мужчину. | *Ich sehe **einen** Mann.* — Я вижу (какого-то) мужчину. |
-| **Во мн. числе** | *die Männer* | **без артикля**: *Männer* (нет *einige*, *viele*) |
+| **Во мн. числе** | *die Männer* | **без артикля**: *Männer* (или с количественным словом: *einige*, *viele Männer*) |
 
 **Первое упоминание — *ein*, повторное — *der*:** *Ich habe **ein** Buch gekauft. **Das** Buch ist sehr interessant.* — Я купил книгу. Эта книга очень интересная.
 
@@ -2709,7 +2708,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - **превосходная степень**: *der größte Berg, das beste Auto*.
 - **порядковые числительные**: *der erste Tag, die dritte Straße*.
 - **дни недели, месяцы, времена года** с предлогами *am / im*: *am Montag, im Mai, im Sommer*.
-- **собирательные понятия и обобщения** (иногда): *Die Menschen sind sterblich.* (но чаще без артикля во мн. ч.: *Menschen sind sterblich.*).
+- **собирательные понятия и обобщения** (иногда): *Die Menschen sind sterblich.* — Люди смертны. (но чаще без артикля во мн. ч.: *Menschen sind sterblich.*).
 - **названия гор, рек, морей, озёр**: *der Rhein, die Alpen, die Nordsee, der Bodensee*.
 - **названия стран мужского / женского рода и во мн. ч.**: *die Schweiz, die Türkei, der Iran, die USA, die Niederlande*.
 - **названия улиц с *die*** (*die Hauptstraße*), **учреждений** (*die Bank, das Rathaus*), **институтов** (*die Universität*) в разговоре о конкретном месте.
@@ -2719,22 +2718,22 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 - **первое упоминание**: *Da ist **ein** Hund.* — Там собака.
 - **«какой-то», «один из»**: *Ich brauche **einen** Stift.* — Мне нужна ручка (любая).
 - **профессия с прилагательным**: *Er ist **ein** guter Arzt.* (но *Er ist Arzt.* — без артикля).
-- **после *es gibt***: *Es gibt **einen** Park.*
+- **после *es gibt***: *Es gibt **einen** Park.* — Здесь есть парк.
 
 ### Когда артикля **нет** (Nullartikel) {level=A2}
 
 | Случай | Пример |
 |---|---|
-| **Множественное число**, неопределённое | *Ich sehe Männer.* — Я вижу мужчин. *Es gibt Kinder im Park.* |
-| **Неисчисляемые существительные** (вещества, абстракции), общее | *Ich trinke Kaffee.* *Das ist Liebe.* *Wir haben Zeit.* *Er hat Hunger.* |
-| **Профессия, национальность, религия** после *sein, werden* | *Er ist Lehrer. Sie wird Ärztin. Er ist Russe. Sie ist Christin.* |
-| **Названия городов и большинства стран** | *Ich wohne in Berlin. Er fährt nach Deutschland. Sie kommt aus Russland.* |
-| **Имена, титулы без *der*** | *Peter kommt. Herr Müller ist da. Frau Doktor Schmidt.* |
-| **Материалы, цвета в общем** | *Das Haus ist aus Holz. Rot ist meine Lieblingsfarbe.* |
+| **Множественное число**, неопределённое | *Ich sehe Männer.* — Я вижу мужчин. *Es gibt Kinder im Park.* — В парке есть дети. |
+| **Неисчисляемые существительные** (вещества, абстракции), общее | *Ich trinke Kaffee.* — Я пью кофе. *Das ist Liebe.* — Это любовь. *Wir haben Zeit.* — У нас есть время. *Er hat Hunger.* — Он голоден. |
+| **Профессия, национальность, религия** после *sein, werden* | *Er ist Lehrer. Sie wird Ärztin. Er ist Russe. Sie ist Christin.* — Он учитель. Она станет врачом. Он русский. Она христианка. |
+| **Названия городов и большинства стран** | *Ich wohne in Berlin. Er fährt nach Deutschland. Sie kommt aus Russland.* — Я живу в Берлине. Он едет в Германию. Она из России. |
+| **Имена, титулы без *der*** | *Peter kommt. Herr Müller ist da. Frau Doktor Schmidt.* — Петер придёт. Господин Мюллер здесь. Госпожа доктор Шмидт. |
+| **Материалы, цвета в общем** | *Das Haus ist aus Holz. Rot ist meine Lieblingsfarbe.* — Дом из дерева. Красный — мой любимый цвет. |
 | **Выражения со *haben*** | *Hunger haben, Angst haben, Zeit haben, Glück haben, Recht haben* |
 | **Выражения с предлогом** | *zu Fuß, mit Hilfe, in Eile, ohne Zweifel, bei Tag, mit Freunden, aus Spaß* |
-| **Телеграфный, газетный стиль** | *Regierung beschließt Steuersenkung.* |
-| **Названия еды, питья, спорта как общее** | *Ich spiele Fußball. Ich esse Brot.* |
+| **Телеграфный, газетный стиль** | *Regierung beschließt Steuersenkung.* — Правительство решило снизить налоги. |
+| **Названия еды, питья, спорта как общее** | *Ich spiele Fußball. Ich esse Brot.* — Я играю в футбол. Я ем хлеб. |
 
 **Сравните:** *Ich habe **ein** Auto.* — У меня есть машина. *Ich habe **kein** Auto.* — У меня нет машины. *Ich habe Hunger.* — Я голоден. *Ich habe **einen** Hunger!* (разг.) — У меня такой голод! (усиление).
 
@@ -2748,7 +2747,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 - города и страны **без артикля**: *Berlin, Wien, Deutschland, Russland, Italien, Spanien, Frankreich, Polen*.
 - страны **с артиклем**: *die Schweiz, die Türkei, die Ukraine, die USA, die Niederlande, der Iran, der Irak, der Libanon*.
-- **Куда?** — *nach* + страна без артикля (*nach Deutschland*), *in + Akk.* + страна с артиклем (*in die Schweiz, in die Türkei*).
+- **Куда?** — *nach* + страна без артикля (*nach Deutschland*), *in + Akk.* + страна с артиклем (*in die Schweiz, in die Türkei* — в Швейцарию, в Турцию).
 - **Где?** — *in* + Dat.: *in Deutschland, in der Schweiz*.
 - **Откуда?** — *aus* + Dat.: *aus Deutschland, aus der Schweiz*.
 
@@ -2761,7 +2760,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | *am = an dem* | *am Montag, am Tisch* |
 | *im = in dem* | *im Haus, im Mai* |
 | *beim = bei dem* | *beim Arzt* |
-| *vom = von dem* | *vom Bahnhof* |
+| *vom = von dem* | *vom Bahnhof* — от вокзала |
 | *zum = zu dem* | *zum Arzt* |
 | *zur = zu der* | *zur Schule* |
 | *ins = in das* | *ins Kino* |
@@ -2811,7 +2810,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Когда прилагательное не склоняется {level=A2}
 
-- **Предикативное** (после *sein, werden, bleiben*): *Das Haus ist **groß**.* *Er wird **alt**.* — без окончания.
+- **Предикативное** (после *sein, werden, bleiben*): *Das Haus ist **groß**.* — Дом большой. *Er wird **alt**.* — без окончания.
 - **Наречное**: *Sie singt **schön**.* — Она красиво поёт.
 
 Склоняется только **атрибутивное** (определение перед существительным): *das **große** Haus*.
@@ -2881,7 +2880,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Особенности {level=B1}
 
-- **Прилагательные на *-el, -er, -en* теряют *-e-*:** *dunkel → ein dunkles Zimmer, eine dunkle Nacht* (не *\*dunkeles*); *teuer → ein teures Auto*; *offen → ein offenes Fenster*.
+- **Прилагательные на *-el* и на *-er* после дифтонга теряют *-e-*:** *dunkel → ein dunkles Zimmer, eine dunkle Nacht* (не *\*dunkeles*); *teuer → ein teures Auto*; *sauer → saure Milch*. Остальные *-e-* сохраняют: *offen → ein offenes Fenster*, *sauber → ein sauberes Hemd*.
 - ***hoch*** в атрибутивной форме теряет *-c-*: *ein hoher Berg, das hohe Haus* (но *Der Berg ist hoch*).
 - ***viel, wenig*** не склоняются в ед.: *viel Zeit, wenig Geld*; во мн. — склоняются: *viele Leute, wenige Menschen*.
 - **Не склоняются:** *rosa, lila, beige, orange, prima, klasse* (*ein rosa Kleid*), названия городов на *-er* (*Berliner Luft, Kölner Dom*).
@@ -2922,7 +2921,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 | **Komparativ** | + **-er** (± умлаут) | *schneller* — быстрее |
 | **Superlativ** | **am** + **-(e)sten** (предикат); **der / die / das** + **-ste** (определение) | *am schnellsten* — быстрее всех; *der schnellste Zug* — самый быстрый поезд |
 
-Образование: **-er** и **-(e)st**; у односложных с *a, o, u* — **умлаут**; у оканчивающихся на *-d, -t, -s, -ß, -x, -z, -sch* — **-est**.
+Образование: **-er** и **-(e)st**; у многих односложных с *a, o, u* — **умлаут**; у оканчивающихся на *-d, -t, -s, -ß, -x, -z, -sch* — **-est**.
 
 | Positiv | Komparativ | Superlativ |
 |---|---|---|
@@ -2955,11 +2954,11 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 | Конструкция | Значение | Пример |
 |---|---|---|
-| **Komparativ + als** | чем | *Er ist größer **als** ich.* — Он выше, чем я. *Berlin ist größer **als** Hamburg.* |
+| **Komparativ + als** | чем | *Er ist größer **als** ich.* — Он выше, чем я. *Berlin ist größer **als** Hamburg.* — Берлин больше Гамбурга. |
 | **so + Positiv + wie** | такой же … как | *Er ist **so groß wie** ich.* — Он такой же высокий, как я. |
 | **nicht so … wie** | не такой … как | *Er ist **nicht so alt wie** sie.* — Он не такой старый, как она. |
-| **genauso / ebenso … wie** | точно так же | *Sie ist genauso klug wie er.* |
-| **doppelt so … wie** | вдвое … чем | *Er ist doppelt so alt wie ich.* |
+| **genauso / ebenso … wie** | точно так же | *Sie ist genauso klug wie er.* — Она такая же умная, как он. |
+| **doppelt so … wie** | вдвое … чем | *Er ist doppelt so alt wie ich.* — Он вдвое старше меня. |
 | **je … desto / umso** | чем … тем | *Je älter, desto klüger.* — Чем старше, тем умнее. |
 | **immer + Komparativ** | всё более | *Es wird immer kälter.* — Становится всё холоднее. |
 
@@ -2967,7 +2966,7 @@ Zustandspassiv используется чаще всего в Präsens и Prät
 
 ### Superlativ {level=A2}
 
-- **Предикатив:** *am + -sten*: *Er ist **am größten**.* — Он выше всех. *Dieser Zug fährt **am schnellsten**.*
+- **Предикатив:** *am + -sten*: *Er ist **am größten**.* — Он выше всех. *Dieser Zug fährt **am schnellsten**.* — Этот поезд едет быстрее всех.
 - **Атрибут:** *der / die / das + -ste* + существительное: *der **größte** Mann, die **schönste** Stadt, das **beste** Buch*. Прилагательное склоняется (*mit dem **schönsten** Kleid*).
 - **В общем сравнении:** *Das ist **das Beste**, was ich gesehen habe.* — Это лучшее, что я видел.
 - **Относительный:** *Von allen ist er **der Größte**.* — Из всех он самый высокий.
@@ -3029,15 +3028,15 @@ Komparativ склоняется как прилагательное: *ein **grö
 | ihr | **ihr** | **euch** | **euch** |
 | sie / Sie | **sie / Sie** | **sie / Sie** | **ihnen / Ihnen** |
 
-Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляется: *Wir gedenken seiner.* — Мы вспоминаем его.
+Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляется: *Wir gedenken seiner.* — Мы чтим его память.
 
-**Особенности русскоязычному:**
+**Особенности для русскоязычных:**
 
 - **Вы** = *du* (ты, один человек, близкий), *ihr* (вы, несколько близких), **Sie** (вы, вежливо, один или несколько). Подробнее — в [разделе 37](#вежливость).
-- **er / sie / es** — по **роду существительного**, а не по полу: *Wo ist der Tisch? — **Er** ist dort.* — Где стол? — Он там. *Wo ist die Lampe? — **Sie** ist dort.* *Wo ist das Buch? — **Es** liegt hier.* Нельзя заменить *der Tisch* на *es*: по-немецки *das Buch* — *es*, *der Tisch* — *er*.
-- **Das** вместо личного: *Was ist das? — Das ist ein Tisch.* (указательное, любой род).
-- **Порядок** (дополнения): местоимения идут **перед** существительными, Akk. перед Dat.: *Ich gebe **es ihm**.* *Ich zeige **dir** das Bild.* Подробнее — [раздел 14](#порядок-слов).
-- **Dativ после глаголов** (*helfen, gefallen, gehören*) — не винительный: *Ich helfe **ihm**.*
+- **er / sie / es** — по **роду существительного**, а не по полу: *Wo ist der Tisch? — **Er** ist dort.* — Где стол? — Он там. *Wo ist die Lampe? — **Sie** ist dort.* — Где лампа? — Она там. *Wo ist das Buch? — **Es** liegt hier.* — Где книга? — Она лежит здесь. Нельзя заменить *der Tisch* на *es*: по-немецки *das Buch* — *es*, *der Tisch* — *er*.
+- **Das** вместо личного: *Was ist das? — Das ist ein Tisch.* — Что это? — Это стол. (указательное, любой род).
+- **Порядок** (дополнения): местоимения идут **перед** существительными, Akk. перед Dat.: *Ich gebe **es ihm**.* — Я даю его ему. *Ich zeige **dir** das Bild.* — Я показываю тебе картину. Подробнее — [раздел 14](#порядок-слов).
+- **Dativ после глаголов** (*helfen, gefallen, gehören*) — не винительный: *Ich helfe **ihm**.* — Я помогаю ему.
 
 ### Притяжательные местоимения {level=A2}
 
@@ -3056,7 +3055,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | Русский | Немецкий |
 |---|---|
 | *Он любит **свою** жену.* | *Er liebt **seine** Frau.* |
-| *Он любит **его** жену* (чужую). | *Er liebt **seine** Frau.* (то же слово) — понятно из контекста; для ясности: *die Frau von ihm* |
+| *Он любит **его** жену* (чужую). | *Er liebt **seine** Frau.* (то же слово) — понятно из контекста; для ясности: *dessen Frau* |
 | *Она любит **свою** сестру.* | *Sie liebt **ihre** Schwester.* |
 | *Мы любим **наш** дом.* | *Wir lieben **unser** Haus.* |
 
@@ -3069,15 +3068,15 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | Слово | Значение | Склонение | Пример |
 |---|---|---|---|
 | **dieser, diese, dieses** | этот | как *der* | *Dieses Buch ist gut.* — Эта книга хорошая. |
-| **jener, jene, jenes** | тот (книжно) | как *der* | *Jene Zeit war schwer.* |
+| **jener, jene, jenes** | тот (книжно) | как *der* | *Jene Zeit war schwer.* — То время было трудным. |
 | **der, die, das** (ударное) | тот, этот | особая форма: *den, dem, deren, dessen* | *Den kenne ich nicht.* — Его я не знаю. |
 | **derselbe, dieselbe** | тот же самый | | *Wir wohnen im selben Haus.* — Мы живём в одном и том же доме. |
 | **solcher** | такой | | *solche Fehler* — такие ошибки |
 | **so ein / solch ein** | такой, вот такой | | *So ein Pech!* — Вот не повезло! |
-| **dies / das** | это | | *Dies ist mein Bruder.* |
-| **hier, da, dort** | здесь, там | | *Das Auto da gehört mir.* |
+| **dies / das** | это | | *Dies ist mein Bruder.* — Это мой брат. |
+| **hier, da, dort** | здесь, там | | *Das Auto da gehört mir.* — Та машина — моя. |
 
-*Dieser* — для ближнего; *jener* — для дальнего (в речи почти не используется, вместо него — *der da / dort*): *Ich nehme diesen Wagen, nicht den dort.* **Das** — самое частое, не изменяется по роду и числу: *Das ist ein Tisch. Das sind Tische.*
+*Dieser* — для ближнего; *jener* — для дальнего (в речи почти не используется, вместо него — *der da / dort*): *Ich nehme diesen Wagen, nicht den dort.* — Я возьму эту машину, а не ту. **Das** — самое частое, не изменяется по роду и числу: *Das ist ein Tisch. Das sind Tische.* — Это стол. Это столы.
 
 ### Неопределённые и отрицательные местоимения {level=B1}
 
@@ -3085,18 +3084,18 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 |---|---|---|
 | **man** | **общее лицо**: «говорят, можно, надо» | *Man spricht hier Deutsch.* — Здесь говорят по-немецки. *Wie schreibt man das?* — Как это пишется? |
 | **jemand** | кто-то | *Ist jemand da?* — Кто-нибудь есть? |
-| **niemand** | никто | *Niemand weiß es.* |
-| **etwas / was** | что-то | *Ich brauche etwas.* *Möchtest du was trinken?* (разг.) |
-| **nichts** | ничего | *Ich weiß nichts.* |
-| **alles** | всё | *Alles ist gut.* |
-| **alle** | все | *Alle sind da.* |
-| **jeder** | каждый | *Jeder weiß das.* |
-| **einer / eine / eins** | один (из) | *Einer von uns muss gehen.* |
-| **keiner / keine / keins** | ни один | *Keiner ist gekommen.* |
+| **niemand** | никто | *Niemand weiß es.* — Никто этого не знает. |
+| **etwas / was** | что-то | *Ich brauche etwas.* — Мне кое-что нужно. *Möchtest du was trinken?* — Хочешь чего-нибудь выпить? (разг.) |
+| **nichts** | ничего | *Ich weiß nichts.* — Я ничего не знаю. |
+| **alles** | всё | *Alles ist gut.* — Всё хорошо. |
+| **alle** | все | *Alle sind da.* — Все здесь. |
+| **jeder** | каждый | *Jeder weiß das.* — Это знает каждый. |
+| **einer / eine / eins** | один (из) | *Einer von uns muss gehen.* — Один из нас должен уйти. |
+| **keiner / keine / keins** | ни один | *Keiner ist gekommen.* — Никто не пришёл. |
 | **manche / einige / mehrere / viele / wenige** | некоторые, несколько, многие, немногие | *Einige sind gekommen.* — Некоторые пришли. |
-| **irgendwer / irgendwas / irgendwo** | кто-нибудь, что-нибудь, где-нибудь | *Ich suche irgendwas.* |
-| **beide** | оба | *Beide sind müde.* |
-| **etwas anderes** | что-то другое | *Ich möchte etwas anderes.* |
+| **irgendwer / irgendwas / irgendwo** | кто-нибудь, что-нибудь, где-нибудь | *Ich suche irgendwas.* — Я что-то ищу. |
+| **beide** | оба | *Beide sind müde.* — Оба устали. |
+| **etwas anderes** | что-то другое | *Ich möchte etwas anderes.* — Я хочу что-нибудь другое. |
 
 #### man — важнейшее местоимение
 
@@ -3107,7 +3106,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 - *Wie kommt man zum Bahnhof?* — Как пройти на вокзал?
 - *Man sagt, er sei reich.* — Говорят, он богат.
 
-**Нельзя заменить на *er*, *sie*, *du*** (в разговоре *du* иногда обобщающее: *Da kannst du nichts machen.* — Тут ничего не поделаешь.). *Man* — **не** «человек»: *der Mensch*. Формы: *man* (Nom.), *einen* (Akk.), *einem* (Dat.), *sein* (притяжат.): *Man muss seine Pflicht tun.* *Das macht einen müde.* — Это утомляет.
+**Нельзя заменить на *er*, *sie*, *du*** (в разговоре *du* иногда обобщающее: *Da kannst du nichts machen.* — Тут ничего не поделаешь.). *Man* — **не** «человек»: *der Mensch*. Формы: *man* (Nom.), *einen* (Akk.), *einem* (Dat.), *sein* (притяжат.): *Man muss seine Pflicht tun.* — Надо выполнять свой долг. *Das macht einen müde.* — Это утомляет.
 
 ### Es как подлежащее {level=B1}
 
@@ -3141,7 +3140,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 **Потренироваться:** der, den, dem, denen, dessen, deren, was и wo — [drills.f-y.name/de/relativ](https://drills.f-y.name/de/relativ).
 :::
 
-Относительное придаточное — это придаточное, начинающееся со слова «который, что, где» и относящееся к существительному. Русское «который» согласуется по роду и числу с существительным, но падеж определяется **внутри придаточного**. В немецком то же самое, но **относительное местоимение** (*der, die, das*) **выглядит как определённый артикль**, и родовая форма определяет его падеж по внутренней функции.
+Относительное придаточное — это придаточное, начинающееся со слова «который, что, где» и относящееся к существительному. Русское «который» согласуется по роду и числу с существительным, но падеж определяется **внутри придаточного**. В немецком то же самое, но **относительное местоимение** (*der, die, das*) **выглядит как определённый артикль**: род и число оно берёт от существительного, а падеж — от своей роли внутри придаточного.
 
 ### Относительные местоимения: форма {level=B1}
 
@@ -3183,7 +3182,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 *Die Frau, **auf die** ich warte, kommt nicht.* — Женщина, которую я жду, не приходит. (*warten auf* + Akk.)
 *Das sind die Freunde, **von denen** ich erzählt habe.* — Это друзья, о которых я рассказывал.
 
-**Порядок:** главное предложение + запятая + придаточное с глаголом в конце + запятая: *Das Buch, **das** ich gestern gekauft **habe**, ist spannend.*
+**Порядок:** главное предложение + запятая + придаточное с глаголом в конце + запятая: *Das Buch, **das** ich gestern gekauft **habe**, ist spannend.* — Книга, которую я вчера купил, увлекательная.
 
 ### «Что», «где», «когда»: *was, wo, wie* {level=B2}
 
@@ -3214,8 +3213,8 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 ### Типичные трудности русскоязычных
 
-- **Запятая обязательна и перед, и после** (если придаточное внутри главного): *Der Mann, der dort steht, ist mein Vater.* (две запятые).
-- **Глагол в конце** придаточного — иногда с рамкой: *Das Auto, das er **gekauft hat**, ist rot.*
+- **Запятая обязательна и перед, и после** (если придаточное внутри главного): *Der Mann, der dort steht, ist mein Vater.* — Мужчина, который там стоит, — мой отец. (две запятые).
+- **Глагол в конце** придаточного — иногда с рамкой: *Das Auto, das er **gekauft hat**, ist rot.* — Машина, которую он купил, красная.
 - **Падеж** определяется внутри придаточного, а не по существительному: *die Frau, **der** ich helfe* (не *\*die*, хотя *die Frau*), потому что *helfen* требует Dativ.
 - **Предлог** стоит **перед** местоимением (как *с которым*, а не *which … with*): ***mit dem***, а не *\*dem mit*.
 - **Genitiv** (*dessen, deren*) заменяет «чей / которого»: *der Mann, **dessen** Frau Ärztin ist* — мужчина, жена которого — врач. *Die Frau, **deren** Kinder in Berlin leben …* — Женщина, дети которой живут в Берлине. Артикль после *dessen / deren* не ставится: *dessen Auto* (не *\*dessen das Auto*).
@@ -3265,7 +3264,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **von** | от, из; о; (Genitiv-замена) | *von dir* — от тебя. *ein Freund von mir* — мой друг. *von Montag bis Freitag* — с понедельника по пятницу. |
 | **zu** | к (людям, учреждениям), на (событие) | *zum Arzt* — к врачу. *zu Hause* — дома. *zu Weihnachten* — на Рождество. |
 | **ab** | с (какого момента) | *ab Montag* — с понедельника. |
-| **außer** | кроме | *Alle außer mir kommen.* |
+| **außer** | кроме | *Alle außer mir kommen.* — Придут все, кроме меня. |
 | **gegenüber** | напротив | *gegenüber dem Bahnhof* — напротив вокзала. |
 
 ### Предлоги с Akkusativ **или** Dativ (Wechselpräpositionen) {level=A2}
@@ -3281,13 +3280,13 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 |---|---|---|---|
 | **an** | на (вертикальной поверхности), у, к | *Das Bild hängt an der Wand.* — Картина висит на стене. | *Ich hänge das Bild an die Wand.* — Вешаю картину на стену. |
 | **auf** | на (горизонтальной поверхности) | *Das Buch liegt auf dem Tisch.* — Книга лежит на столе. | *Ich lege das Buch auf den Tisch.* — Кладу книгу на стол. |
-| **hinter** | за, позади | *Er steht hinter dem Haus.* | *Er geht hinter das Haus.* |
+| **hinter** | за, позади | *Er steht hinter dem Haus.* — Он стоит за домом. | *Er geht hinter das Haus.* — Он идёт за дом. |
 | **in** | в | *Ich bin im Kino (in dem).* — Я в кино. | *Ich gehe ins Kino (in das).* — Иду в кино. |
 | **neben** | рядом с | *Er sitzt neben mir.* — Сидит рядом со мной. | *Er setzt sich neben mich.* — Садится рядом со мной. |
-| **über** | над, через; о | *Die Lampe hängt über dem Tisch.* — Лампа висит над столом. | *Ich hänge die Lampe über den Tisch.* |
-| **unter** | под | *Die Katze liegt unter dem Tisch.* | *Die Katze kriecht unter den Tisch.* |
-| **vor** | перед | *Das Auto steht vor dem Haus.* | *Ich stelle das Auto vor das Haus.* |
-| **zwischen** | между | *Er sitzt zwischen den Kindern.* | *Er setzt sich zwischen die Kinder.* |
+| **über** | над, через; о | *Die Lampe hängt über dem Tisch.* — Лампа висит над столом. | *Ich hänge die Lampe über den Tisch.* — Вешаю лампу над столом. |
+| **unter** | под | *Die Katze liegt unter dem Tisch.* — Кошка лежит под столом. | *Die Katze kriecht unter den Tisch.* — Кошка лезет под стол. |
+| **vor** | перед | *Das Auto steht vor dem Haus.* — Машина стоит перед домом. | *Ich stelle das Auto vor das Haus.* — Ставлю машину перед домом. |
+| **zwischen** | между | *Er sitzt zwischen den Kindern.* — Он сидит между детьми. | *Er setzt sich zwischen die Kinder.* — Он садится между детьми. |
 
 **Если действие приводит к смене места — Akkusativ; если действие происходит в одном месте — Dativ.** Подсказка: глаголы *stellen, legen, setzen, hängen* (слабые) — **Akkusativ**; *stehen, liegen, sitzen, hängen* (сильные) — **Dativ** (см. [раздел 12](#похожие-глаголы)).
 
@@ -3314,7 +3313,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **innerhalb / außerhalb** | в пределах / вне | *innerhalb der Stadt* — в пределах города. |
 | **aufgrund** | на основании, из-за | *aufgrund der Umstände* — по обстоятельствам. |
 
-В разговорной речи *wegen, trotz, während* часто с **Dativ**: *wegen dem Regen, trotz dem Wetter*. В письменной — Genitiv. Рекомендуется для письма: Genitiv. Слитное *wegen dir* — норма (с личными местоимениями).
+В разговорной речи *wegen, trotz, während* часто с **Dativ**: *wegen dem Regen, trotz dem Wetter*. В письме нужен Genitiv. С личными местоимениями Dativ — норма: *wegen dir* — из-за тебя.
 
 ### Пересечения со значением: время, место, причина {level=B1}
 
@@ -3322,17 +3321,17 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 | Предлог | Значение | Пример |
 |---|---|---|
-| **am** (an dem) | дни, даты, части дня | *am Montag, am 5. Mai, am Morgen, am Wochenende* |
-| **im** (in dem) | месяцы, времена года, годы (в речи) | *im Mai, im Sommer, im Jahr 2020* |
-| **um** | точное время | *um 8 Uhr* |
-| **in** | через (будущее), за (срок) | *in einer Stunde* — через час. *in drei Tagen.* |
+| **am** (an dem) | дни, даты, части дня | *am Montag, am 5. Mai, am Morgen, am Wochenende* — в понедельник, 5 мая, утром, на выходных |
+| **im** (in dem) | месяцы, времена года, годы со словом *Jahr* | *im Mai, im Sommer, im Jahr 2020* — в мае, летом, в 2020 году |
+| **um** | точное время | *um 8 Uhr* — в 8 часов |
+| **in** | через (будущее), за (срок) | *in einer Stunde* — через час. *in drei Tagen.* — Через три дня. |
 | **vor** | назад | *vor einer Woche* — неделю назад. |
-| **seit** | с (продолжается) | *seit zwei Jahren* |
+| **seit** | с (продолжается) | *seit zwei Jahren* — два года (и до сих пор) |
 | **für** | на (срок) | *für drei Tage* — на три дня. |
-| **bis** | до | *bis morgen* |
-| **von … bis** | с … до | *von 9 bis 17 Uhr* |
-| **ab** | начиная с | *ab Montag* |
-| **gegen** | около | *gegen Abend* |
+| **bis** | до | *bis morgen* — до завтра |
+| **von … bis** | с … до | *von 9 bis 17 Uhr* — с 9 до 17 часов |
+| **ab** | начиная с | *ab Montag* — с понедельника |
+| **gegen** | около | *gegen Abend* — под вечер |
 
 Подробнее — [раздел 33](#время-и-срок).
 
@@ -3345,14 +3344,14 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **auf** | на поверхности | *auf dem Tisch* — на столе. |
 | **bei** | у, возле (человека, организации) | *bei Anna; beim Bäcker* — у Анны; у булочника. |
 | **neben, vor, hinter, unter, über, zwischen** | рядом, перед, за, под, над, между | |
-| **zu** | к | *zum Bahnhof* |
-| **nach** | в (город/страна), домой | *nach Berlin; nach Hause* |
-| **aus** | из | *aus der Stadt* |
-| **von** | от | *vom Bahnhof* |
-| **durch** | через | *durch den Tunnel* |
-| **um** | вокруг | *um die Ecke* |
-| **entlang** | вдоль | *die Straße entlang* |
-| **gegenüber** | напротив | *gegenüber der Post* |
+| **zu** | к | *zum Bahnhof* — к вокзалу |
+| **nach** | в (город/страна), домой | *nach Berlin; nach Hause* — в Берлин; домой |
+| **aus** | из | *aus der Stadt* — из города |
+| **von** | от | *vom Bahnhof* — от вокзала |
+| **durch** | через | *durch den Tunnel* — через туннель |
+| **um** | вокруг | *um die Ecke* — за угол |
+| **entlang** | вдоль | *die Straße entlang* — вдоль улицы |
+| **gegenüber** | напротив | *gegenüber der Post* — напротив почты |
 
 #### Куда: *in, nach, zu, an, auf* — ловушка русскоязычных
 
@@ -3360,14 +3359,14 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 | Куда | Предлог | Пример |
 |---|---|---|
-| Страна, город без артикля | **nach** | *nach Berlin, nach Deutschland* |
-| Страна с артиклем | **in** + Akk. | *in die Schweiz, in die Türkei* |
-| Человек, учреждение, место с целью | **zu** + Dat. | *zum Arzt, zur Post, zum Bahnhof, zum Chef* |
-| Здание, помещение | **in** + Akk. | *ins Kino, in die Schule, ins Restaurant* |
-| Открытая местность | **auf** + Akk. | *aufs Land, auf den Markt, auf die Straße* |
-| Побережье, берег | **an** + Akk. | *ans Meer, an den See, an die Grenze* |
-| Домой | **nach Hause** | *Ich gehe nach Hause.* |
-| Работа | **zur Arbeit** | *Ich gehe zur Arbeit.* |
+| Страна, город без артикля | **nach** | *nach Berlin, nach Deutschland* — в Берлин, в Германию |
+| Страна с артиклем | **in** + Akk. | *in die Schweiz, in die Türkei* — в Швейцарию, в Турцию |
+| Человек, учреждение, место с целью | **zu** + Dat. | *zum Arzt, zur Post, zum Bahnhof, zum Chef* — к врачу, на почту, на вокзал, к начальнику |
+| Здание, помещение | **in** + Akk. | *ins Kino, in die Schule, ins Restaurant* — в кино, в школу, в ресторан |
+| Открытая местность | **auf** + Akk. | *aufs Land, auf den Markt, auf die Straße* — в деревню, на рынок, на улицу |
+| Побережье, берег | **an** + Akk. | *ans Meer, an den See, an die Grenze* — на море, к озеру, на границу |
+| Домой | **nach Hause** | *Ich gehe nach Hause.* — Я иду домой. |
+| Работа | **zur Arbeit** | *Ich gehe zur Arbeit.* — Я иду на работу. |
 
 *Ich gehe **zum Arzt**, **nach** Hause, **in die** Schule, **auf den** Markt.* — разные предлоги для русских «к, домой, в, на».
 
@@ -3447,7 +3446,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | | | *Was soll ich **nur** tun?* | Что же мне делать? |
 | **ruhig** | разрешение «спокойно» | *Du kannst **ruhig** kommen.* | Приходи спокойно. |
 | **vielleicht** | удивление «ну и …» | *Das war **vielleicht** ein Spaß!* | Вот это было весело! |
-| **auch** | вывод «тоже, ведь» | *Das ist **auch** richtig.* | Это тоже правильно. |
+| **auch** | подтверждение, «да и» | *Das ist **auch** kein Wunder.* | Да это и неудивительно. |
 | **ja doch / doch mal** | усиление | *Komm **doch mal** her!* | Подойди-ка, а? |
 | **etwa** | сомнение в вопросе | *Bist du **etwa** krank?* | Ты, часом, не болен? |
 | **mal eben** | «на минутку» | *Kannst du **mal eben** kommen?* | Можешь на минутку подойти? |
@@ -3489,11 +3488,11 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 ### doch в ответах: «нет, наоборот» {level=A2}
 
-*Doch* — не только частица, но и **самостоятельный ответ** (*Du kommst nicht? — **Doch!***), см. [раздел 18](#отрицание). Здесь — ударная форма: *Das ist **doch** nicht wahr!* — Это же неправда! (ударение на *doch*). Безударная: *Komm doch!* — Давай приходи! (приглашение).
+*Doch* — не только частица, но и **самостоятельный ответ** (*Du kommst nicht? — **Doch!***), см. [раздел 18](#отрицание). Под ударением *doch* внутри фразы значит «всё-таки»: *Er ist **doch** gekommen.* — Он всё-таки пришёл. Безударная частица: *Komm doch!* — Давай приходи! (приглашение).
 
 ### Сочетания частиц {level=B2}
 
-*ja doch, doch mal, doch wohl, eben doch, nur mal, mal eben, ja wohl*: *Du kannst **doch ruhig** kommen.* — Ты можешь прийти, не стесняйся. *Das ist **ja doch** nicht so schlimm.* — Это ведь не так уж страшно.
+*ja doch, doch mal, doch wohl, eben doch, nur mal, mal eben*: *Du kannst **doch ruhig** kommen.* — Ты можешь прийти, не стесняйся. *Das ist **ja doch** nicht so schlimm.* — Это ведь не так уж страшно.
 
 **Порядок сочетаний:** примерно *ja — doch — eben / halt — mal — schon — wohl*. Не обязательно запоминать: чем меньше, тем лучше.
 
@@ -3505,15 +3504,15 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 |---|---|---|
 | **na** | «ну» (введение вопроса, начало разговора) | *Na, wie geht's?* — Ну как дела? *Na gut.* — Ну ладно. *Na und?* — Ну и что? |
 | **ach** | «ах» | *Ach so!* — А-а, вот как! |
-| **ach was** | «да ладно, что ты» | *Ach was, das ist nicht schlimm.* |
+| **ach was** | «да ладно, что ты» | *Ach was, das ist nicht schlimm.* — Да ладно, ничего страшного. |
 | **naja** | «ну да, ну ладно» (неуверенное согласие) | *Naja, es geht.* — Ну, так себе. |
 | **tja** | «да уж…» | *Tja, so ist das Leben.* — Да уж, такова жизнь. |
-| **hm** | «хм» | *Hm, ich weiß nicht.* |
+| **hm** | «хм» | *Hm, ich weiß nicht.* — Хм, не знаю. |
 | **also** | «ну так» (в начале реплики) | *Also, ich muss jetzt los.* — Ну, мне пора. |
 | **ne? / nicht? / oder? / gell?** | «не так ли?» | *Schön, ne?* — Красиво, да? |
-| **halt mal** | «погоди-ка» | *Halt mal, das stimmt nicht.* |
+| **halt mal** | «погоди-ка» | *Halt mal, das stimmt nicht.* — Погоди-ка, это не так. |
 | **echt** | «правда» | *Echt? / Echt jetzt?* — Правда? Серьёзно? |
-| **krass** | «жёстко, сильно» | *Das ist krass!* |
+| **krass** | «жёстко, сильно» | *Das ist krass!* — Вот это да! |
 | **genau** | «точно» | *Genau!* — Именно! Точно! |
 
 ### Как усвоить частицы
@@ -3544,11 +3543,11 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **erst** | только (в смысле «лишь», «ещё» о малом); только что | *Es ist **erst** acht Uhr.* — Только восемь часов. *Ich bin **erst** gestern angekommen.* — Я приехал только вчера. |
 | **nur** | только, лишь (ограничение) | *Ich habe **nur** zwei Euro.* — У меня всего два евро. |
 | **bloß** | только (разг., усиление) | *Wie war das **bloß** möglich?* — Как это вообще было возможно? |
-| **allein / einzig** | единственный, только | *Er ist der **einzige** Gast.* |
+| **allein / einzig** | единственный, только | *Er ist der **einzige** Gast.* — Он единственный гость. |
 
-**Различие *erst / nur*:** *erst* — «ещё не так много, ожидаем больше»: *Es ist erst acht, wir haben Zeit.* *Nur* — «и всё»: *Ich habe nur zwei Kinder.* (без ожидания увеличения).
+**Различие *erst / nur*:** *erst* — «ещё не так много, ожидаем больше»: *Es ist erst acht, wir haben Zeit.* — Ещё только восемь, у нас есть время. *Nur* — «и всё»: *Ich habe nur zwei Kinder.* — У меня только двое детей. (без ожидания увеличения).
 
-**Различие *schon / bereits*:** *schon* — разговорный; *bereits* — книжный (*Er ist bereits gegangen.*).
+**Различие *schon / bereits*:** *schon* — разговорный; *bereits* — книжный (*Er ist bereits gegangen.* — Он уже ушёл.).
 
 ### noch nicht / schon nicht / nicht mehr / noch immer {level=B1}
 
@@ -3559,11 +3558,11 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **nicht mehr** | уже не | *Er wohnt **nicht mehr** hier.* — Он здесь больше не живёт. |
 | **kein … mehr** | больше нет | *Wir haben **kein** Brot **mehr**.* — У нас больше нет хлеба. |
 | **noch immer / immer noch** | всё ещё | *Er schläft **immer noch**.* — Он всё ещё спит. |
-| **nicht … mehr als** | не больше чем | *Das kostet nicht mehr als zehn Euro.* |
+| **nicht … mehr als** | не больше чем | *Das kostet nicht mehr als zehn Euro.* — Это стоит не больше десяти евро. |
 | **schon wieder** | опять | *Du bist **schon wieder** zu spät!* — Ты снова опоздал! |
 | **noch einmal / noch mal** | ещё раз | *Sag das **noch mal**.* — Скажи это ещё раз. |
 | **noch etwas** | ещё что-нибудь | *Brauchen Sie **noch etwas**?* — Вам ещё что-нибудь нужно? |
-| **noch mehr** | ещё больше | *Ich möchte noch mehr Zeit.* |
+| **noch mehr** | ещё больше | *Ich möchte noch mehr Zeit.* — Я хочу ещё больше времени. |
 
 ### auch / sogar / selbst / nicht einmal {level=B1}
 
@@ -3583,13 +3582,13 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 | Форма | Значение | Пример |
 |---|---|---|
-| **gern** | охотно, с удовольствием (с глаголом: люблю делать) | *Ich lese **gern**.* — Я люблю читать. *Ich esse **gern** Pizza.* |
+| **gern** | охотно, с удовольствием (с глаголом: люблю делать) | *Ich lese **gern**.* — Я люблю читать. *Ich esse **gern** Pizza.* — Я люблю пиццу. |
 | **lieber** | предпочитаю | *Ich trinke **lieber** Tee.* — Я предпочитаю чай. |
 | **am liebsten** | больше всего | *Ich esse **am liebsten** Pizza.* — Больше всего люблю пиццу. |
 | **nicht gern** | не люблю | *Ich esse **nicht gern** Fisch.* — Я не люблю рыбу. |
-| **gar nicht gern** | совсем не люблю | *Ich gehe **gar nicht gern** zum Arzt.* |
+| **gar nicht gern** | совсем не люблю | *Ich gehe **gar nicht gern** zum Arzt.* — Я совсем не люблю ходить к врачу. |
 | **Ich hätte gern …** | вежливое желание | *Ich hätte **gern** einen Kaffee.* — Мне бы кофе. |
-| **Gern geschehen.** | пожалуйста (в ответ на «спасибо») | *Danke! — **Gern geschehen**.* |
+| **Gern geschehen.** | пожалуйста (в ответ на «спасибо») | *Danke! — **Gern geschehen**.* — Спасибо! — Не за что. |
 
 **Не употребляется** *\*Ich mag gern* (*mögen* уже значит «любить»). Для людей: *Ich habe dich gern.* — Ты мне симпатичен.
 
@@ -3597,46 +3596,46 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **sehr** | очень (прилагательное, наречие) | *Das ist **sehr** gut.* *Ich freue mich **sehr**.* |
-| **viel** | много | *Ich habe **viel** Zeit.* |
-| **viele** | многие (исчисляемое) | *Ich habe **viele** Freunde.* |
+| **sehr** | очень (прилагательное, наречие) | *Das ist **sehr** gut.* — Это очень хорошо. *Ich freue mich **sehr**.* |
+| **viel** | много | *Ich habe **viel** Zeit.* — У меня много времени. |
+| **viele** | многие (исчисляемое) | *Ich habe **viele** Freunde.* — У меня много друзей. |
 | **ganz** | совсем, полностью, довольно | *Das ist **ganz** anders.* — Это совсем иначе. *Das ist **ganz** gut.* — Это вполне хорошо. |
 | **ziemlich** | довольно | *Es ist **ziemlich** kalt.* — Довольно холодно. |
-| **ein bisschen / ein wenig** | немного | *Ich bin **ein bisschen** müde.* |
-| **total / voll** | совсем, полностью (разг.) | *Das ist **total** gut.* *Ich bin **voll** müde.* |
-| **echt** | действительно (разг.) | *Das war **echt** gut.* |
-| **richtig** | по-настоящему | *Es war **richtig** toll.* |
+| **ein bisschen / ein wenig** | немного | *Ich bin **ein bisschen** müde.* — Я немного устал. |
+| **total / voll** | совсем, полностью (разг.) | *Das ist **total** gut.* — Это просто супер. *Ich bin **voll** müde.* — Я ужасно устал. |
+| **echt** | действительно (разг.) | *Das war **echt** gut.* — Это было правда хорошо. |
+| **richtig** | по-настоящему | *Es war **richtig** toll.* — Было по-настоящему здорово. |
 | **zu** | слишком | *Es ist **zu** kalt.* — Слишком холодно. |
 | **genug** | достаточно | *Ich habe **genug** Geld.* — У меня достаточно денег. |
-| **kaum** | едва, почти не | *Ich habe **kaum** Zeit.* |
+| **kaum** | едва, почти не | *Ich habe **kaum** Zeit.* — У меня почти нет времени. |
 | **fast / beinahe** | почти | *Ich bin **fast** fertig.* — Я почти готов. |
-| **etwa / ungefähr / circa** | примерно | *Es dauert **ungefähr** eine Stunde.* |
+| **etwa / ungefähr / circa** | примерно | *Es dauert **ungefähr** eine Stunde.* — Это длится примерно час. |
 
-**Ловушка: *sehr* или *viel*.** С **прилагательным и наречием** — *sehr* (*sehr groß, sehr gut*), с **существительным** — *viel / viele* (*viel Zeit, viele Leute*), с **Komparativ** — *viel* (*viel größer* — намного больше). С глаголом: *Ich freue mich **sehr**.* — Я очень рад; но *Ich habe **großen** Hunger / Durst* (устойчивое сочетание, не *\*sehr Hunger*).
+**Ловушка: *sehr* или *viel*.** С **прилагательным и наречием** — *sehr* (*sehr groß, sehr gut*), с **существительным** — *viel / viele* (*viel Zeit, viele Leute* — много времени, много людей), с **Komparativ** — *viel* (*viel größer* — намного больше). С глаголом: *Ich freue mich **sehr**.* — Я очень рад; но *Ich habe **großen** Hunger / Durst* (устойчивое сочетание, не *\*sehr Hunger*).
 
 ### so / solche / so ein / wie {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
 | **so** | так, настолько | *Er ist **so** müde.* — Он так устал. |
-| **so + Adj. + wie** | такой же … как | *Er ist **so** groß **wie** ich.* |
+| **so + Adj. + wie** | такой же … как | *Er ist **so** groß **wie** ich.* — Он такого же роста, как я. |
 | **so ein / solch ein** | такой | ***So ein** Wetter!* — Ну и погода! |
 | **solche** | такие (мн.) | ***Solche** Fehler passieren.* — Такие ошибки случаются. |
 | **wie** | как; (при сравнении) | *Er singt **wie** ein Profi.* — Он поёт, как профи. |
-| **als** | как (в роли); чем | *Er arbeitet **als** Arzt.* — Он работает врачом. *größer **als** ich.* |
+| **als** | как (в роли); чем | *Er arbeitet **als** Arzt.* — Он работает врачом. *größer **als** ich.* — выше меня. |
 
 ### immer / oft / manchmal / selten / nie {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **immer** | всегда | *Er ist **immer** pünktlich.* |
-| **meistens / meist** | обычно, чаще всего | *Ich stehe **meistens** früh auf.* |
-| **oft / häufig** | часто | *Wir gehen **oft** spazieren.* |
-| **manchmal** | иногда | *Ich trinke **manchmal** Wein.* |
-| **selten** | редко | *Das passiert **selten**.* |
-| **nie / niemals** | никогда | *Ich war **noch nie** in Wien.* |
-| **jedes Mal / jeden Tag** | каждый раз / каждый день | *Er ruft **jeden Tag** an.* |
-| **ab und zu / hin und wieder** | время от времени | *Ich rufe **ab und zu** an.* |
+| **immer** | всегда | *Er ist **immer** pünktlich.* — Он всегда пунктуален. |
+| **meistens / meist** | обычно, чаще всего | *Ich stehe **meistens** früh auf.* — Обычно я встаю рано. |
+| **oft / häufig** | часто | *Wir gehen **oft** spazieren.* — Мы часто гуляем. |
+| **manchmal** | иногда | *Ich trinke **manchmal** Wein.* — Иногда я пью вино. |
+| **selten** | редко | *Das passiert **selten**.* — Это случается редко. |
+| **nie / niemals** | никогда | *Ich war **noch nie** in Wien.* — Я никогда не был в Вене. |
+| **jedes Mal / jeden Tag** | каждый раз / каждый день | *Er ruft **jeden Tag** an.* — Он звонит каждый день. |
+| **ab und zu / hin und wieder** | время от времени | *Ich rufe **ab und zu** an.* — Время от времени я звоню. |
 
 ### Порядок наречий в предложении {level=B1}
 
@@ -3662,7 +3661,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **Следствие** | *deshalb, deswegen, daher, darum, folglich, also* | *Es regnet. **Deshalb bleibe ich** zu Hause.* — Идёт дождь. Поэтому я остаюсь дома. |
 | **Уступка** | *trotzdem, dennoch, allerdings, immerhin* | *Er ist krank. **Trotzdem geht er** arbeiten.* — Он болен. Всё равно идёт на работу. |
 | **Добавление** | *außerdem, zudem, darüber hinaus, ferner* | *Das Hotel ist billig. **Außerdem liegt es** zentral.* — Отель дешёвый. Кроме того, он в центре. |
-| **Противопоставление** | *dagegen, hingegen, aber, jedoch, sonst* | *Er ist faul, sie **dagegen ist** fleißig.* — Он ленивый, она же прилежная. |
+| **Противопоставление** | *dagegen, hingegen, jedoch, vielmehr* | *Er ist faul, sie **dagegen ist** fleißig.* — Он ленивый, она же прилежная. |
 | **Последовательность** | *zuerst, dann, danach, später, schließlich, zuletzt* | *Zuerst koche ich, **dann esse ich**.* — Сначала готовлю, потом ем. |
 | **Условие / альтернатива** | *sonst, andernfalls, ansonsten* | *Beeil dich, **sonst kommst du** zu spät.* — Поторопись, а то опоздаешь. |
 | **Время** | *inzwischen, mittlerweile, gleichzeitig, vorher, nachher* | *Er arbeitet. **Inzwischen kocht sie**.* — Он работает. А тем временем она готовит. |
@@ -3675,7 +3674,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 ### Сочинительные (порядок прямой) {level=B1}
 
-*und, aber, oder, denn, sondern, doch, jedoch, entweder … oder, sowohl … als auch, weder … noch, nicht nur … sondern auch*.
+*und, aber, oder, denn, sondern, doch, entweder … oder, sowohl … als auch, weder … noch, nicht nur … sondern auch*.
 
 ### Как начать, продолжить и закончить реплику {level=B1}
 
@@ -3687,7 +3686,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | *Guten Tag! / Guten Morgen! / Guten Abend!* | Добрый день! / Доброе утро! / Добрый вечер! | офиц. |
 | *Entschuldigung, …* | Извините, … | офиц. |
 | *Weißt du was?* | Знаешь что? | [разг.] |
-| *Übrigens, …* | Кстати, … | нейтрально |
+| *Übrigens …* | Кстати, … | нейтрально |
 | *Moment mal.* | Минутку. / Погоди-ка. | [разг.] |
 | *Also, …* | Ну так вот, … | [разг.] |
 
@@ -3697,13 +3696,13 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 |---|---|
 | *Das heißt, …* | То есть… |
 | *Mit anderen Worten, …* | Другими словами… |
-| *Zum Beispiel, …* | Например… |
-| *Und zwar, …* | А именно… |
-| *Nämlich, …* | Дело в том, что… |
+| *Zum Beispiel …* | Например… |
+| *Und zwar …* | А именно… |
+| *Es ist nämlich so: …* | Дело в том, что… (*nämlich* не ставят на первое место) |
 | *Wie gesagt, …* | Как я уже сказал… |
-| *Übrigens, …* | Кстати… |
-| *Im Übrigen, …* | Впрочем… |
-| *Außerdem, …* | Кроме того… |
+| *Übrigens …* | Кстати… |
+| *Im Übrigen …* | Впрочем… |
+| *Außerdem …* | Кроме того… |
 | *Also, …* | Итак, … |
 
 #### Мнение
@@ -3754,7 +3753,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 - *\*Weil deshalb* — двойная связь: либо *weil*, либо *deshalb*.
 - *\*Und dann ich gehe* → *Und dann **gehe ich**.*
 - *\*Trotzdem ich bin* → *Trotzdem **bin ich** …*
-- *\*Aber ich bin müde* — норма; *\*Aber bin ich müde* — ошибка (после *aber* порядок прямой).
+- *Aber ich bin müde* (Но я устал) — норма; *\*Aber bin ich müde* — ошибка (после *aber* порядок прямой).
 
 ## 33. Время: когда и как долго {#время-и-срок}
 
@@ -3769,14 +3768,14 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | Значение | Предлог | Пример |
 |---|---|---|
 | точное время | **um** | *um acht Uhr* — в восемь часов; *um Mitternacht* — в полночь |
-| день недели, дата, часть дня | **an** (*am*) | *am Montag; am 5. Mai; am Morgen; am Abend; am Wochenende* |
-| месяц, время года, год | **in** (*im*) | *im Mai; im Sommer; im Jahr 2020* (*2020* — без предлога в письме: *2020 zog er um*) |
+| день недели, дата, часть дня | **an** (*am*) | *am Montag; am 5. Mai; am Morgen; am Abend; am Wochenende* — в понедельник; 5 мая; утром; вечером; на выходных |
+| месяц, время года, год | **in** (*im*) | *im Mai; im Sommer; im Jahr 2020* — в мае; летом; в 2020 году (*2020* — без предлога в письме: *2020 zog er um*) |
 | ночью | **in der Nacht / nachts** | *in der Nacht* (или *nachts*) — но *am Morgen, am Mittag, am Abend* |
-| на праздники | **zu** | *zu Weihnachten; zu Ostern* (но *an Weihnachten* — в Австрии, Швейцарии, на юге) |
-| приблизительно | **gegen** | *gegen Abend; gegen drei Uhr* |
+| на праздники | **zu** | *zu Weihnachten; zu Ostern* — на Рождество; на Пасху (но *an Weihnachten* — в Австрии, Швейцарии, на юге) |
+| приблизительно | **gegen** | *gegen Abend; gegen drei Uhr* — под вечер; около трёх часов |
 | в течение | **während** + Gen. | *während der Woche* — на неделе |
 
-Заметка: **утром, днём, вечером** — *am Morgen, am Mittag, am Nachmittag, am Abend*; **ночью** — *in der Nacht*. Но *heute Morgen, gestern Abend, morgen Früh* — без предлога (**Akkusativ времени**, существительное с большой буквы в начале).
+Заметка: **утром, днём, вечером** — *am Morgen, am Mittag, am Nachmittag, am Abend*; **ночью** — *in der Nacht*. Но *heute Morgen, gestern Abend, morgen Früh* — без предлога (наречие + часть дня с большой буквы; *morgen früh* пишут и со строчной).
 
 ### Через сколько? Сколько назад? {level=A2}
 
@@ -3788,7 +3787,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **до** (конца) | ***bis*** | *Ich bleibe **bis** Freitag.* — Я остаюсь до пятницы. |
 | **с** (начала) | ***ab*** | ***Ab** Montag arbeite ich.* — С понедельника я работаю. |
 | **на** (срок) | ***für*** + Akk. | *Ich fahre **für** zwei Wochen weg.* — Я уезжаю на две недели. |
-| **в течение**, **за** (длится) | без предлога (Akk.) / ***lang*** / ***während*** | *Ich habe **zwei Stunden** gewartet.* *Wir bleiben **eine Woche**.* *Ich habe **zwei Stunden lang** gewartet.* |
+| **в течение**, **за** (длится) | без предлога (Akk.) / ***lang*** / ***während*** | *Ich habe **zwei Stunden** gewartet.* — Я ждал два часа. *Wir bleiben **eine Woche**.* — Мы останемся на неделю. *Ich habe **zwei Stunden lang** gewartet.* — Я ждал целых два часа. |
 | **за** (успеть за) | ***in*** + Dat. | *Ich schaffe das **in einer Stunde**.* — Я сделаю это за час. |
 
 ### seit / vor / in: три «когда» (главная ловушка) {level=B1}
@@ -3799,30 +3798,30 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **vor** | **прошлое, назад** (завершено) | *Ich habe **vor zwei Jahren** angefangen.* — Я начал **два года назад**. |
 | **in** | **будущее, вперёд** | *Ich fange **in zwei Jahren** an.* — Я начну **через два года**. |
 
-**Время глагола!** После *seit* — **Präsens** (действие продолжается): *Ich wohne **seit** 2015 hier.* (не *\*Ich habe seit 2015 hier gewohnt*). Если действие закончено — **Perfekt** с *vor*: *Ich habe **vor** zwei Jahren dort gewohnt.*
+**Время глагола!** После *seit* — **Präsens** (действие продолжается): *Ich wohne **seit** 2015 hier.* — Я живу здесь с 2015 года. (не *\*Ich habe seit 2015 hier gewohnt*). Если действие закончено — **Perfekt** с *vor*: *Ich habe **vor** zwei Jahren dort gewohnt.* — Два года назад я там жил.
 
 ### Как долго? (Wie lange?) {level=B1}
 
 | Значение | Выражение | Пример |
 |---|---|---|
 | **Akkusativ без предлога** | *einen Tag, zwei Stunden* | *Ich bleibe **einen Tag**.* — Остаюсь на день. |
-| **lang** | *zwei Wochen lang* | *Ich habe **zwei Stunden lang** gewartet.* |
+| **lang** | *zwei Wochen lang* | *Ich habe **zwei Stunden lang** gewartet.* — Я ждал целых два часа. |
 | **für** + Akk. | срок «на» (планирование) | *Ich fahre **für ein Jahr** nach Berlin.* — Еду на год. |
-| **bis** | до | *Ich warte **bis** zehn Uhr.* |
-| **von … bis** | с … до | *Ich arbeite **von** 9 **bis** 17 Uhr.* |
-| **seit** | с … по сей день | *seit gestern; seit Montag; seit einem Jahr* |
-| **während** + Gen. | в течение | *während des Sommers* |
-| **den ganzen Tag** | весь день | *Ich war **den ganzen Tag** zu Hause.* |
-| **ab** | с (начала) | *ab morgen* |
+| **bis** | до | *Ich warte **bis** zehn Uhr.* — Я жду до десяти часов. |
+| **von … bis** | с … до | *Ich arbeite **von** 9 **bis** 17 Uhr.* — Я работаю с 9 до 17. |
+| **seit** | с … по сей день | *seit gestern; seit Montag; seit einem Jahr* — со вчерашнего дня; с понедельника; уже год |
+| **während** + Gen. | в течение | *während des Sommers* — в течение лета |
+| **den ganzen Tag** | весь день | *Ich war **den ganzen Tag** zu Hause.* — Я весь день был дома. |
+| **ab** | с (начала) | *ab morgen* — с завтрашнего дня |
 
 ### Часто / регулярно (Wie oft?) {level=A2}
 
 | Слово | Пример |
 |---|---|
-| **jeden Tag / jede Woche / jeden Monat / jedes Jahr** | *Ich lerne **jeden Tag** Deutsch.* |
+| **jeden Tag / jede Woche / jeden Monat / jedes Jahr** | *Ich lerne **jeden Tag** Deutsch.* — Я учу немецкий каждый день. |
 | **einmal / zweimal / dreimal … pro Woche / im Jahr** | *Ich gehe **dreimal pro Woche** schwimmen.* — Хожу плавать три раза в неделю. |
 | **montags, dienstags … / morgens, abends** | *Ich arbeite **montags** nicht.* — По понедельникам я не работаю. *Ich laufe **morgens**.* — Бегаю по утрам. |
-| **am Montag** | **конкретный** понедельник: *Am Montag habe ich frei.* (в этот понедельник) |
+| **am Montag** | **конкретный** понедельник: *Am Montag habe ich frei.* — В понедельник у меня выходной. (в этот понедельник) |
 | **jeden Montag** | каждый понедельник |
 
 *montags* (**-s**, с маленькой буквы) = «по понедельникам», регулярно. *Am Montag* = конкретный день.
@@ -3856,15 +3855,15 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 | Союз | Значение | Время |
 |---|---|---|
-| **als** | когда (одно событие в прошлом) | *Als ich kam, schlief er.* |
-| **wenn** | когда (повтор, будущее) | *Wenn ich komme, rufe ich an.* |
-| **während** | пока, в то время как (одновременно) | *Während er kocht, deckt sie den Tisch.* |
-| **bevor / ehe** | прежде чем | *Bevor du gehst, ruf mich an.* |
-| **nachdem** | после того как | *Nachdem er gegessen hatte, ging er.* |
-| **sobald** | как только | *Sobald du kommst, fangen wir an.* |
-| **solange** | пока (в течение) | *Solange du hier bist, ist alles gut.* |
-| **bis** | пока не | *Warte, bis ich komme.* |
-| **seit / seitdem** | с тех пор как | *Seit ich hier bin, …* |
+| **als** | когда (одно событие в прошлом) | *Als ich kam, schlief er.* — Когда я пришёл, он спал. |
+| **wenn** | когда (повтор, будущее) | *Wenn ich komme, rufe ich an.* — Когда приду, позвоню. |
+| **während** | пока, в то время как (одновременно) | *Während er kocht, deckt sie den Tisch.* — Пока он готовит, она накрывает на стол. |
+| **bevor / ehe** | прежде чем | *Bevor du gehst, ruf mich an.* — Прежде чем уйдёшь, позвони мне. |
+| **nachdem** | после того как | *Nachdem er gegessen hatte, ging er.* — Поев, он ушёл. |
+| **sobald** | как только | *Sobald du kommst, fangen wir an.* — Как только ты придёшь, мы начнём. |
+| **solange** | пока (в течение) | *Solange du hier bist, ist alles gut.* — Пока ты здесь, всё хорошо. |
+| **bis** | пока не | *Warte, bis ich komme.* — Подожди, пока я не приду. |
+| **seit / seitdem** | с тех пор как | *Seit ich hier bin, …* — С тех пор как я здесь, … |
 
 ### Типичные ошибки
 
@@ -4019,11 +4018,11 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 - **«Хочу» — вежливо: *ich möchte*, не *ich will*.**
 - **«Мой» → *mein* склоняется по роду предмета.**
 - **«У меня нет» = *Ich habe kein / keine …*.**
-- **«Работать» — *arbeiten*, но «работает» о механизме — *funktionieren* / *laufen*: *Der Computer funktioniert nicht.*
+- **«Работать»** — *arbeiten*, но «работает» о механизме — *funktionieren* / *laufen*: *Der Computer funktioniert nicht.* — Компьютер не работает.
 
 ## 35. Словообразование: составные слова, суффиксы, уменьшительные {#словообразование}
 
-Немецкий — язык **составных слов**: из нескольких коротких слов собирается одно длинное (*das Donaudampfschifffahrtsgesellschaftskapitän* — шутка, но реальные слова вроде *die Krankenversicherungskarte* встречаются повсюду). Для русскоязычного это не катастрофа, если знать **правила чтения таких слов** — они всегда делятся на привычные части.
+Немецкий — язык **составных слов**: из нескольких коротких слов собирается одно длинное (*der Donaudampfschifffahrtsgesellschaftskapitän* — шутка, но реальные слова вроде *die Krankenversicherungskarte* встречаются повсюду). Для русскоязычного это не катастрофа, если знать **правила чтения таких слов** — они всегда делятся на привычные части.
 
 ### Составные существительные (Komposita) {level=B1}
 
@@ -4045,7 +4044,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 ### Соединительные элементы (Fugenelemente) {level=B2}
 
-Между частями часто стоит **-s-, -es-, -n-, -en-, -er-, -e-** или ничего: *die Geburtstag**s**feier, das Liebe**s**lied, die Arbeit**s**zeit, die Kind**er**zimmer, die Blume**n**vase, die Kranke**n**schwester, das Tag**e**buch*.
+Между частями часто стоит **-s-, -es-, -n-, -en-, -er-, -e-** или ничего: *die Geburtstag**s**feier, das Liebe**s**lied, die Arbeit**s**zeit, das Kind**er**zimmer, die Blume**n**vase, die Kranke**n**schwester, das Tag**e**buch*.
 
 - Нет надёжного правила; для слов на *-ung, -heit, -keit, -schaft, -ion, -tät* почти всегда **-s-**: *Wohnungstür, Gesundheitsamt, Gesellschaftsspiel*.
 - Учите конкретные слова.
@@ -4086,7 +4085,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 |---|---|---|
 | **-lich** | относящийся к | *freundlich, täglich, möglich, deutlich* |
 | **-ig** | с чем-то | *ruhig, wichtig, windig, richtig* |
-| **-isch** | относящийся | *typisch, politisch, praktisch, sportlich* |
+| **-isch** | относящийся | *typisch, politisch, praktisch, russisch* |
 | **-bar** | можно + глагол | *machbar* (выполнимо), *trinkbar, lesbar, sichtbar* |
 | **-los** | без | *arbeitslos, hilflos, sorglos* |
 | **-voll** | полный | *sinnvoll, liebevoll, geschmackvoll* |
@@ -4094,14 +4093,14 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **-arm** | бедный | *fettarm, wasserarm* |
 | **-frei** | свободный от | *zuckerfrei, steuerfrei* |
 | **-sam** | склонный | *sparsam, langsam, aufmerksam* |
-| **-haft** | подобный | *fehlerhaft, glaubhaft* |
+| **-haft** | подобный; имеющий | *märchenhaft, meisterhaft, fehlerhaft* |
 
 #### Приставки
 
 | Приставка | Значение | Примеры |
 |---|---|---|
-| **un-** | отрицание | *unmöglich, unfreundlich, unklar, der Unfall* |
-| **ur-** | древний, первоначальный | *uralt, der Urlaub (отпуск), die Urgroßmutter* |
+| **un-** | отрицание | *unmöglich, unfreundlich, unklar, das Unglück* |
+| **ur-** | древний, первоначальный | *uralt, der Ursprung (происхождение), die Urgroßmutter* |
 | **miss-** | неправильно | *das Missverständnis, missverstehen* |
 | **über-** | чрезмерно, над | *übermüdet, überraschend, die Überraschung* |
 | **vor-** | до | *die Vorsicht, vorbestellt* |
@@ -4114,10 +4113,9 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 
 Суффиксы **-chen** (преобладает) и **-lein** (юг и книжно). Всегда **средний род**, корневая гласная получает **умлаут**: *das Haus → das Häuschen, das Buch → das Büchlein, der Hund → das Hündchen, die Katze → das Kätzchen, die Mutter → das Mütterchen*.
 
-- **Значение:** маленький, милый, ласкательное: *das Brötchen* — булочка, *das Mädchen* — девочка, *das Küken* — цыплёнок.
-- **Название блюд:** *das Würstchen, das Plätzchen* (печенье), *das Märchen* (сказка).
-- В **Юге** и **Австрии** — **-erl, -l**: *das Haserl, das Mäderl, das Bübchen*; в **Швейцарии** — **-li**: *das Hündli, das Müesli*.
-- В **Берлине и Центральной Германии** суффикс нередко звучит ласково или с юмором.
+- **Значение:** маленький, милый, ласкательное: *das Brötchen* — булочка, *das Mädchen* — девочка, *das Kätzchen* — котёнок.
+- **Уменьшительное значение стёрлось:** *das Würstchen* (сосиска), *das Plätzchen* (печенье), *das Märchen* (сказка).
+- На **юге** и в **Австрии** — **-erl, -l**: *das Haserl* (зайчик), *das Mäderl* (девчушка), *das Häusl* (домик); в **Швейцарии** — **-li**: *das Hündli, das Müesli*.
 - **Нельзя** к словам на *-chen* прибавлять ещё суффикс; после *-chen* никаких окончаний множественного числа: *die Mädchen*.
 
 ### Производные от глаголов {level=B1}
@@ -4146,7 +4144,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 - *\*die Haus Tür* — писать **слитно**: *die Haustür*.
 - *\*die Arbeit Zeit* → *die Arbeitszeit* (нужен соединительный *-s-*).
 - *\*die Mädchen* в ед. числе → *das Mädchen* (суффикс *-chen* всегда даёт средний род).
-- Не **разбивать** длинное слово при переводе, а читать «целиком».
+- Читают длинное слово «целиком», не разбивая его на части.
 
 ## 36. Ложные друзья переводчика {#ложные-друзья}
 
@@ -4193,7 +4191,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **das Gift** | подарок (англ. *gift*) | яд | *Das ist Gift!* — Это яд! Подарок — *das Geschenk*. |
 | **die Mappe** | карта | папка, портфель | *Die Unterlagen sind in der Mappe.* — Документы в папке. Карта — *die Karte*. |
 | **die Karte** | карта | билет, открытка, меню, карточка | *eine Karte für das Konzert* — билет на концерт. Географическая карта — *die Landkarte*. |
-| **der Zug** | зуг | поезд; тяга, сквозняк | *Der Zug fährt ab.* — Поезд отправляется. *Es zieht, es gibt Zug.* — Сквозняк. |
+| **der Termin** | термин | назначенная встреча, срок | *Ich habe um zehn einen Termin.* — У меня на десять назначена встреча. Термин — *der Fachausdruck*. |
 | **das Lager** | лагерь | склад; лагерь | *Die Ware ist auf Lager.* — Товар есть на складе. *das Ferienlager* — летний лагерь. |
 | **der Kurs** | курс | курс (обучения, валюты) | *ein Deutschkurs* — курс немецкого. *der Kurs des Euro* — курс евро. |
 | **fast** | фаст (англ. *fast*) | почти | *Es ist fast fertig.* — Почти готово. Быстро — *schnell*. |
@@ -4201,8 +4199,8 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **die Zahl** | зал | число | *eine große Zahl* — большое число. Зал — *der Saal*. |
 | **das Mehl** | мел | мука | *ein Kilo Mehl* — килограмм муки. Мел — *die Kreide*. |
 | **die Flasche** | фляжка | бутылка | *eine Flasche Wasser* — бутылка воды. |
-| **die Tasche** | таска | сумка; карман | *Meine Tasche ist schwer.* — Моя сумка тяжёлая. |
-| **die Kneipe** | книпа | пивная, бар | *Wir gehen in die Kneipe.* — Идём в бар. |
+| **das Kabinett** | кабинет | правительство, кабинет министров | *Das Kabinett tagt heute.* — Сегодня заседает кабинет министров. Рабочий кабинет — *das Arbeitszimmer*. |
+| **der Akademiker** | академик | человек с высшим образованием | *Beide Eltern sind Akademiker.* — У обоих родителей высшее образование. Академик — *das Akademiemitglied*. |
 
 ### Похожи на английское слово {level=B1}
 
@@ -4217,7 +4215,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **die Art** | *art* — искусство | вид, способ | *auf diese Art* — таким образом. Искусство — *die Kunst*. |
 | **das Handy** | *handy* — удобный | мобильный телефон | *Mein Handy ist leer.* — Мой телефон разряжен. |
 | **brav** | *brave* — храбрый | послушный | *ein braves Kind* — послушный ребёнок. Храбрый — *mutig, tapfer*. |
-| **das Gymnasium** | *gymnasium* — спортзал | гимназия (старшая школа) | *Sie geht aufs Gymnasium.* Спортзал — *die Turnhalle*. |
+| **das Gymnasium** | *gymnasium* — спортзал | гимназия (старшая школа) | *Sie geht aufs Gymnasium.* — Она учится в гимназии. Спортзал — *die Turnhalle*. |
 | **sympathisch** | *sympathetic* — сочувствующий | приятный, симпатичный | *Er ist sehr sympathisch.* — Он очень приятный. Сочувствующий — *mitfühlend*. |
 | **der Mist** | *mist* — туман | навоз; ерунда | *So ein Mist!* [разг.] — Вот чёрт! Туман — *der Nebel*. |
 | **die Fabrik** | *fabric* — ткань | завод, фабрика | Ткань — *der Stoff*. |
@@ -4229,7 +4227,7 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **die Tablette** | *tablet* — планшет | таблетка | Планшет — *das Tablet*. |
 | **der Student** | *student* | **только студент вуза** | Школьник — *der Schüler*. |
 
-**Правда-друзья.** Много слов родственных, и их знание помогает: *Haus — house, Buch — book, Hand — hand, Wasser — water, trinken — drink, Tag — day, Nacht — night, kalt — cold, Winter, Sommer, Garten — garden, Apfel — apple, Mutter — mother, Vater — father, Bruder — brother, kommen — come, singen — sing, Finger, Arm, Schuh — shoe, Mann — man*.
+**Настоящие друзья.** Много слов родственных, и их знание помогает: *Haus — house, Buch — book, Hand — hand, Wasser — water, trinken — drink, Tag — day, Nacht — night, kalt — cold, Winter, Sommer, Garten — garden, Apfel — apple, Mutter — mother, Vater — father, Bruder — brother, kommen — come, singen — sing, Finger, Arm, Schuh — shoe, Mann — man*.
 
 ### Одно слово — два значения (разный артикль) {level=B1}
 
@@ -4279,14 +4277,14 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | **Множественное** | *ihr macht* | *Sie machen* (то же) |
 | **Притяжательное** | *dein, euer* | **Ihr** (с заглавной) |
 | **Фамилия** | имя: *Anna, Peter* | *Herr Müller, Frau Schmidt* |
-| **Пример** | *Kommst du mit?* | *Kommen Sie mit?* |
+| **Пример** | *Kommst du mit?* — Пойдёшь с нами? | *Kommen Sie mit?* — Пойдёте с нами? |
 
 В русском «ты / вы» работает похоже, но **порог перехода на *du*** в немецком другой:
 
 - На работе и в магазинах — **Sie** (особенно в консервативных компаниях и государственных учреждениях). В стартапах, IT, в ИКЕА и в компаниях с англоязычной культурой — часто **du**, даже с директором.
 - **Дети и подростки** — всегда *du*; взрослые детям (до ~16) — *du*.
 - **Студенты** и **спортивные клубы** — *du*.
-- **Предложение перейти на *du*** (*das Du anbieten*) делает **старший по возрасту или положению**: *Wir können uns duzen.* — Давайте на «ты». *Sollen wir uns duzen?* Отказаться неловко, но допустимо.
+- **Предложение перейти на *du*** (*das Du anbieten*) делает **старший по возрасту или положению**: *Wir können uns duzen.* — Давайте на «ты». *Sollen wir uns duzen?* — Перейдём на «ты»? Отказаться неловко, но допустимо.
 - **Ошибка *Sie* → *du*:** обращение *du* к незнакомому взрослому может звучать грубо или снисходительно. Если сомневаетесь — **Sie**.
 - В **интернете** (форумы, соцсети, игры) — *du*; на сайтах магазинов — **Sie** или *du* (молодёжные бренды).
 - **Регионально:** в Швейцарии *du* распространено чаще; в Австрии *Sie* держится крепче.
@@ -4296,8 +4294,8 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 | Ситуация | Форма |
 |---|---|
 | друзья, семья | *Wie geht's?* / *Kommst du?* |
-| незнакомый человек на улице | *Entschuldigung, können Sie mir helfen?* |
-| коллега, ровесник, на «вы» | *Hallo Herr Weber, hätten Sie kurz Zeit?* |
+| незнакомый человек на улице | *Entschuldigung, können Sie mir helfen?* — Извините, вы можете мне помочь? |
+| коллега, ровесник, на «вы» | *Hallo Herr Weber, hätten Sie kurz Zeit?* — Здравствуйте, господин Вебер, у вас есть минутка? |
 | коллега по имени, но на «вы» (в Германии встречается «Hamburger Sie») | *Anna, könnten Sie …?* — имя + *Sie* — традиция в некоторых кругах |
 
 ### Обращения: Herr, Frau, Titel {level=A2}
@@ -4305,24 +4303,24 @@ Genitiv (*meiner, deiner, seiner, ihrer*) почти не употребляет
 - **Herr + фамилия**, **Frau + фамилия**: *Herr Müller, Frau Schmidt*. *Fräulein* — устарело и неуместно (*Frau* для любой взрослой женщины).
 - **Титулы:** *Dr., Prof.* — перед фамилией, в официальной речи: *Frau Dr. Meier, Herr Professor Klein*. В Австрии и Швейцарии титулы ценятся больше (*Herr Magister, Frau Doktor, Herr Ingenieur*).
 - **Без фамилии:** *Guten Tag, Herr Doktor.* *Frau Doktor* в Австрии — ещё и к врачу-женщине.
-- **Не используются** обращения «господин», «товарищ» и т. п. Для женщин *Frau*, не *Fräulein* и не *Dame*.
+- *Herr* и *Frau* как обращение требуют фамилии, титула или должности: одного *\*Guten Tag, Herr!* не говорят. Для женщин — *Frau*, не *Fräulein* и не *Dame*.
 - **Обращение к группе:** *Meine Damen und Herren* — Дамы и господа; *Liebe Kolleginnen und Kollegen* — Дорогие коллеги; *Liebe Gäste* — Дорогие гости.
 
 ### Приветствия и прощания {level=A1}
 
 | Ситуация | Фраза | Регион |
 |---|---|---|
-| утро | *Guten Morgen!* | везде |
-| день | *Guten Tag!* | везде |
-| вечер | *Guten Abend!* | везде |
-| на ночь | *Gute Nacht!* | везде |
-| дружески | *Hallo! / Hi! / Hey!* | везде |
-| юг Германии, Австрия | *Grüß Gott! / Servus!* | |
-| север | *Moin! / Moin Moin!* (любое время суток) | |
-| Швейцария | *Grüezi!* (нейтр.), *Salü!* (дружески) | |
-| прощание | *Auf Wiedersehen!* — До свидания. *Tschüss!* — Пока. *Bis später! / Bis morgen!* — До скорого! | |
-| Австрия | *Servus! / Baba! / Pfiat di!* | |
-| Швейцария | *Ade! / Tschau!* | |
+| утро | *Guten Morgen!* — Доброе утро! | везде |
+| день | *Guten Tag!* — Добрый день! | везде |
+| вечер | *Guten Abend!* — Добрый вечер! | везде |
+| на ночь | *Gute Nacht!* — Спокойной ночи! | везде |
+| дружески | *Hallo! / Hi! / Hey!* — Привет! | везде |
+| юг Германии, Австрия | *Grüß Gott!* — Здравствуйте! *Servus!* — Привет! | |
+| север | *Moin! / Moin Moin!* — Привет! (в любое время суток) | |
+| Швейцария | *Grüezi!* — Здравствуйте! *Salü!* — Привет! | |
+| прощание | *Auf Wiedersehen!* — До свидания. *Tschüss!* — Пока. *Bis später! / Bis morgen!* — До скорого! / До завтра! | |
+| Австрия | *Servus! / Baba! / Pfiat di!* — Пока! | |
+| Швейцария | *Ade! / Tschau!* — Пока! | |
 
 *Grüß Gott* — не религиозное, а просто «здравствуйте» на юге.
 
@@ -4366,12 +4364,12 @@ Anna Schmidt
 | Элемент | Формулы |
 |---|---|
 | **Обращение** | *Sehr geehrte Damen und Herren,* (если неизвестно). *Sehr geehrter Herr Müller,* (мужчина). *Sehr geehrte Frau Müller,* (женщина). |
-| **Начало** | *ich schreibe Ihnen, weil …* / *ich beziehe mich auf …* / *vielen Dank für Ihre E-Mail.* — **с маленькой буквы после запятой** (если после запятой). |
+| **Начало** | *ich schreibe Ihnen, weil …* / *ich beziehe mich auf …* / *vielen Dank für Ihre E-Mail.* — **с маленькой буквы**, потому что после обращения стоит запятая. |
 | **Просьба** | *Ich würde mich freuen, wenn …* / *Könnten Sie mir bitte … schicken?* / *Ich bitte Sie um …* |
 | **Окончание** | *Ich freue mich auf Ihre Antwort.* / *Für Rückfragen stehe ich gern zur Verfügung.* |
 | **Подпись** | *Mit freundlichen Grüßen* (стандарт). *Freundliche Grüße.* *Viele Grüße.* (полуформально). *Hochachtungsvoll* (устар., очень официально). |
 
-После обращения в письме принята **запятая**, и **следующее предложение с маленькой буквы** (если не существительное): *Sehr geehrter Herr Müller, / vielen Dank für Ihre Nachricht.* (Допустимо и с большой.)
+После обращения в письме принята **запятая**, и **следующее предложение с маленькой буквы** (если не существительное): *Sehr geehrter Herr Müller, / vielen Dank für Ihre Nachricht.* — Уважаемый господин Мюллер, / большое спасибо за ваше сообщение. В Швейцарии запятую не ставят и начинают с большой буквы.
 
 ### Письмо: неформальное {level=A2}
 
@@ -4392,8 +4390,8 @@ Anna Schmidt
 ### Типичные ошибки
 
 - *du* незнакомому взрослому: лучше **Sie**.
-- *\*Sie* с маленькой буквы в формальном тексте → **Sie, Ihnen, Ihr** — всегда с заглавной (в письме; в *du*-письме *du, dir, dein* — с маленькой буквы с 1996 г. допускается и с большой, но маленькая — норма).
-- *\*Herr Doktor Müller* → *Herr Dr. Müller*.
+- *\*sie, ihnen, ihr* с маленькой буквы в значении «Вы» → **Sie, Ihnen, Ihr** — всегда с заглавной. *Du, dir, dein* пишут с маленькой, в письмах допустимо и с большой.
+- *Herr Doktor Müller* — так говорят; на письме сокращают: *Herr Dr. Müller*.
 - *\*Fräulein* → *Frau*.
 - Слишком прямое «Дайте мне …» → *Ich hätte gern …* / *Könnten Sie mir … geben?*
 - Начинать e-mail с *Hallo* к незнакомому → *Sehr geehrte Damen und Herren*.
@@ -4406,10 +4404,10 @@ Anna Schmidt
 
 ### Ударение {level=A1}
 
-- В немецких словах ударение обычно падает на **первый слог корня**: *Ártikel, Wásser, Fréund, bésser*.
+- В немецких словах ударение обычно падает на **первый слог корня**: *Árbeit, Wásser, Ántwort, bésser*.
 - **Отделяемые приставки ударные:** *ánkommen, áufstehen, ábfahren*; **неотделяемые безударные:** *bekómmen, verstéhen, erzählen*.
-- В **словах иностранного происхождения** ударение часто на последнем или предпоследнем слоге: *Studént, Univérsität, Natúr, Musík, Fotografíe, Telefón, Hotél*.
-- **Суффиксы *-ieren*, *-ion*, *-tät*, *-ik*, *-ur*** ударные: *studíeren, Nation, Universität, Musík, Kultúr*.
+- В **словах иностранного происхождения** ударение часто на последнем или предпоследнем слоге: *Studént, Universitä́t, Natúr, Musík, Fotografíe, Telefón, Hotél*.
+- **Суффиксы *-ieren*, *-ion*, *-tät*, *-ur*** ударные: *studíeren, Natión, Universitä́t, Kultúr*. В словах на *-ik* бывает по-разному: *Musík*, но *Grammátik*.
 - В **сложных словах** главное ударение на первой части: *Háustür, Báhnhof, Háuptbahnhof, Kínderzimmer*.
 - Знаков ударения в немецком **нет**, ударные слоги учат вместе со словом.
 
@@ -4480,7 +4478,7 @@ Anna Schmidt
 | **pf** | [pf] — «пф» (слитно) | *Pferd* [pfeːɐt] — лошадь, *Apfel* |
 | **ng** | [ŋ] — как в англ. *sing* | *Ring, Zeitung, lang* |
 | **nk** | [ŋk] | *danke* [ˈdaŋkə], *Bank* |
-| **th** | [t] — «т» | *Theater, Mathe, Thema* (без «зуба») |
+| **th** | [t] — «т» | *Theater, Mathe, Thema* (не как в англ. *think*) |
 | **ck** | [k] | *Zucker, backen, Block* |
 | **dt, tt, tz** | [t], [ts] | *Stadt, Bett, Katze* |
 | **h** в начале слога | [h] — **выдох, не «х»** (как в англ. *house*) | *Haus* [haʊs], *Hand, Hund, heute* |
@@ -4495,7 +4493,7 @@ Anna Schmidt
 | **ich-Laut [ç]** | после *i, e, ä, ö, ü, ei, eu, äu* и после *l, n, r*; в суффиксе *-chen*; в начале слова (*China, Chemie* — в одних регионах [ç], в других [k]) | язык близко к нёбу, **мягкий шипящий** («хь»); не «х» и не «ш» | *ich* [ɪç] — я, *Milch* — молоко, *Mädchen* [ˈmɛːtçən], *nicht* [nɪçt] — не |
 | **ach-Laut [x]** | после *a, o, u, au* | как русское «х», только слегка сильнее, с щелью в задней части | *Bach* [bax] — ручей, *Buch* — книга, *auch* [aʊx] — тоже, *Nacht* — ночь |
 
-Нет «ч»: русское «ч» (*чай*) отсутствует. *Ich* ≠ *\*ик* ≠ *\*их*. Чтобы услышать [ç], шёпотом скажите «и», выдохните — получится нужный шум.
+*Ch* никогда не читается как «ч»: этот звук пишут *tsch* (*Deutsch, tschüss*). *Ich* ≠ *\*ик* ≠ *\*их*. Чтобы услышать [ç], шёпотом скажите «и», выдохните — получится нужный шум.
 
 **-ig** на конце слова: [ɪç] (*König* [ˈkøːnɪç]). *-chen* — [çən]; *-lich* — [lɪç]. **chs** — [ks] (*Wachs*), **sch** — всегда [ʃ] (не *s* + *ch*: *Häuschen* — *Häus-chen*).
 
@@ -4529,7 +4527,7 @@ Anna Schmidt
 | **Русское «ш» вместо [ç]** | *ich* — не «иш» |
 | **Русское «р» вместо вокализованного** | *Vater* [ˈfaːtɐ] |
 | **Недолгие гласные** (*Staat* = *Stadt*) | Следите за долготой |
-| **Оглушение внутри слова** (*Lieder → «лидер»*) | Внутри слова *d, b, g* **звонкие**: *Lieder* [ˈliːdɐ]; оглушаются только в конце слога |
+| **Оглушение внутри слова** (*Lieder → «литер»*) | Внутри слова *d, b, g* **звонкие**: *Lieder* [ˈliːdɐ]; оглушаются только в конце слога |
 | **«s» вместо [z]** (*sagen → «сагэн»*) | *s* перед гласной — **звонкое** «з» |
 | **Нет придыхания** | Мягко выдыхайте после *p, t, k* |
 | **Редукция безударных** | Сохраняйте гласные чёткими |
@@ -4584,19 +4582,19 @@ Anna Schmidt
 **Потренироваться:** заглавные буквы, ß или ss, das или dass — [drills.f-y.name/de/rechtschreibung](https://drills.f-y.name/de/rechtschreibung).
 :::
 
-Немецкая орфография в целом **фонетична**, но у неё несколько особенностей, которые для русскоязычного непривычны: **все существительные с большой буквы**, **ss / ß**, **строгие правила запятых**, **слитное / раздельное написание**. Нормы определяет Совет по немецкой орфографии (*Rat für deutsche Rechtschreibung*); справочник *Duden* — наиболее известная публикация этих правил. С 1996 г. действует реформа (с уточнениями 2004, 2006 и 2017 годов).
+Немецкая орфография в целом **фонетична**, но у неё несколько особенностей, которые для русскоязычного непривычны: **все существительные с большой буквы**, **ss / ß**, **строгие правила запятых**, **слитное / раздельное написание**. Нормы определяет Совет по немецкой орфографии (*Rat für deutsche Rechtschreibung*); справочник *Duden* — наиболее известная публикация этих правил. С 1996 г. действует реформа (с уточнениями 2004, 2006, 2011, 2017 и 2024 годов).
 
 ### Большая буква: существительные и не только {level=A2}
 
 **С большой буквы пишутся:**
 
 - **все существительные**, в том числе абстрактные: *das Haus, die Liebe, der Mensch, das Essen*;
-- **субстантивированные слова** (глаголы, прилагательные, наречия, местоимения), если перед ними артикль, предлог с артиклем или *viel, nichts, etwas, alles*: *das Lesen* (чтение), *beim Essen* (за едой), *das Gute* (добро), *etwas Neues* (что-то новое), *nichts Schlechtes*, *alles Gute*; но **много / мало**: *viel Gutes*;
+- **субстантивированные слова** (глаголы, прилагательные, наречия, местоимения), если перед ними артикль, предлог с артиклем или *viel, nichts, etwas, alles*: *das Lesen* (чтение), *beim Essen* (за едой), *das Gute* (добро), *etwas Neues* (что-то новое), *nichts Schlechtes* (ничего плохого), *alles Gute* (всего хорошего), *viel Gutes* (много хорошего);
 - **вежливое «Вы»** и производные: *Sie, Ihnen, Ihr, Ihre* (в письмах, формальном стиле); *du, dir, dein* — с маленькой буквы (допустимо и с большой в письмах: *Du, Dein*);
 - **первое слово предложения**, **имена собственные**, **названия** (*die Deutsche Bahn, das Rote Kreuz*);
 - **дни недели, месяцы, времена года** (*am Montag, im Mai, im Sommer*); **наречия времени** от них — с маленькой (*montags, abends*), но **с большой** после *heute, gestern, morgen*: *heute Morgen, gestern Abend, morgen Früh*;
-- **названия языков** после предлога и в роли существительного: *auf Deutsch, das Deutsche, Ich lerne Deutsch.*; но **с маленькой**, если слово отвечает на вопрос «как?»: *Er spricht deutsch.* (допустимо и *Deutsch*);
-- **числительные как существительные**: *eine Drei, die Hundert, im Hunderter*; *Tausende* (тысячи) — с большой; *tausend* — с маленькой;
+- **названия языков** после предлога и в роли существительного: *auf Deutsch, das Deutsche, Ich lerne Deutsch.*; но **с маленькой**, если слово отвечает на вопрос «как?»: *Er spricht deutsch.* — Он говорит по-немецки. (допустимо и *Deutsch*);
+- **числительные как существительные**: *eine Drei* (тройка), *die Hundert* (число сто), *der Hunderter* (сотенная купюра); *Tausende* (тысячи) — с большой; *tausend* — с маленькой;
 - **«Du» в смысле «человек»:** *das Du* (ты-обращение).
 
 **С маленькой буквы:**
@@ -4608,7 +4606,7 @@ Anna Schmidt
 - **числительные как прилагательные:** *zwei, hundert, tausend*; **порядковые:** *der erste Mai*;
 - **союзы и предлоги:** *und, aber, wegen*.
 
-**Проверка «большой — маленькой»:** есть ли **артикль, предлог с артиклем или признак существительного**? Тогда — большая: *Das Essen schmeckt. Ich gehe zum Essen.* Но *Wir essen.* — маленькая.
+**Проверка «большой — маленькой»:** есть ли **артикль, предлог с артиклем или признак существительного**? Тогда — большая: *Das Essen schmeckt. Ich gehe zum Essen.* — Еда вкусная. Я иду есть. Но *Wir essen.* — маленькая.
 
 ### ß или ss {level=A2}
 
@@ -4627,13 +4625,13 @@ Anna Schmidt
 
 | Слово | Что это | Пример | Проверка |
 |---|---|---|---|
-| **das** | артикль / местоимение | *Das Buch, das ich lese …* | можно заменить на *dieses / welches* |
-| **dass** | союз «что» | *Ich weiß, dass er kommt.* | можно заменить на «что»; после запятой, глагол в конце |
-| **seit** | предлог (время) | *seit zwei Jahren* | = «с … времени» |
-| **seid** | глагол *sein* (*ihr seid*) | *Ihr seid müde.* | = «вы (мн.) есть» |
+| **das** | артикль / местоимение | *Das Buch, das ich lese …* — Книга, которую я читаю… | можно заменить на *dieses / welches* |
+| **dass** | союз «что» | *Ich weiß, dass er kommt.* — Я знаю, что он придёт. | можно заменить на «что»; после запятой, глагол в конце |
+| **seit** | предлог (время) | *seit zwei Jahren* — два года (и до сих пор) | = «с … времени» |
+| **seid** | глагол *sein* (*ihr seid*) | *Ihr seid müde.* — Вы устали. | = «вы (мн.) есть» |
 | **wider** | «против» (книжно) | *wider Willen* — против воли | |
-| **wieder** | «снова» | *Er ist wieder da.* | |
-| **mehr / Meer** | больше / море | *Ich will mehr.* *Das Meer ist blau.* | |
+| **wieder** | «снова» | *Er ist wieder da.* — Он снова здесь. | |
+| **mehr / Meer** | больше / море | *Ich will mehr.* — Я хочу больше. *Das Meer ist blau.* — Море синее. | |
 | **sie / Sie, ihr / Ihr** | они, она, её / Вы, Ваш | *Sie kommen.* (вы или они — по контексту) | с большой — вежливое «Вы» |
 
 ### Запятые {level=B1}
@@ -4642,26 +4640,26 @@ Anna Schmidt
 
 **Обязательно:**
 
-1. **Между главным и придаточным предложениями** — **всегда**: *Ich weiß, dass er kommt.* *Wenn es regnet, bleibe ich zu Hause.* *Er sagte, er komme.*
+1. **Между главным и придаточным предложениями** — **всегда**: *Ich weiß, dass er kommt.* — Я знаю, что он придёт. *Wenn es regnet, bleibe ich zu Hause.* *Er sagte, er komme.* — Он сказал, что придёт.
 2. **Перед *dass*, *weil*, *wenn*, *ob*, *obwohl*, *damit*, *als*, *bevor*, *nachdem*, *während*, *bis* и другими подчинительными союзами.**
-3. **Вокруг относительного придаточного**: *Der Mann, der dort steht, ist mein Vater.* (обе запятые).
-4. **Перед *aber, sondern, doch, jedoch, nur*:** *Er ist klug, aber faul.* *Nicht er, sondern sie.*
-5. **При перечислении:** *Äpfel, Birnen, Pflaumen und Kirschen.* **Перед *und / oder*** запятая **не** ставится (кроме случаев, когда *und* соединяет два главных предложения со своими подлежащими — допустима).
-6. **При обращении и междометиях:** *Peter, komm mit!* *Ja, ich komme.* *Ach, wie schön!*
-7. **При уточнениях и приложениях:** *Berlin, die Hauptstadt Deutschlands, ist groß.* *Herr Müller, mein Nachbar, kommt.*
-8. **Перед расширенным инфинитивным оборотом** с *um, ohne, statt, anstatt, außer, als* + *zu*: *Er geht, um Brot zu kaufen.*
+3. **Вокруг относительного придаточного**: *Der Mann, der dort steht, ist mein Vater.* — Мужчина, который там стоит, — мой отец. (обе запятые).
+4. **Перед *aber, sondern, doch, jedoch, nur*:** *Er ist klug, aber faul.* — Он умный, но ленивый. *Nicht er, sondern sie.* — Не он, а она.
+5. **При перечислении:** *Äpfel, Birnen, Pflaumen und Kirschen.* — Яблоки, груши, сливы и вишни. **Перед *und / oder*** запятая **не** ставится (кроме случаев, когда *und* соединяет два главных предложения со своими подлежащими — допустима).
+6. **При обращении и междометиях:** *Peter, komm mit!* — Петер, пойдём! *Ja, ich komme.* — Да, я приду. *Ach, wie schön!* — Ах, как красиво!
+7. **При уточнениях и приложениях:** *Berlin, die Hauptstadt Deutschlands, ist groß.* — Берлин, столица Германии, большой. *Herr Müller, mein Nachbar, kommt.* — Придёт господин Мюллер, мой сосед.
+8. **Перед инфинитивным оборотом** — инфинитивом с *zu* и зависимыми словами, в том числе с *um, ohne, statt, anstatt, außer, als*: *Sie versucht, das Fenster zu öffnen.* — Она пытается открыть окно. *Er geht, um Brot zu kaufen.* — Он идёт купить хлеба.
 
 **Необязательно (но допустимо):**
 
-- перед инфинитивным оборотом, если он **не** зависит от существительного или указательного слова: *Er hat vergessen anzurufen.* (запятая необязательна, но можно);
+- перед одиночным инфинитивом с *zu* без зависимых слов: *Er hat vergessen anzurufen.* — Он забыл позвонить;
 - перед *und*, если оба предложения самостоятельны.
 
 **Нельзя:**
 
 - пропускать запятую перед *dass*: *\*Ich weiß dass er kommt.*
-- ставить запятую перед *und* между двумя однородными придаточными: *Ich weiß, dass er kommt und dass er bleibt.* (запятой перед *und* нет).
+- ставить запятую перед *und* между двумя однородными придаточными: *Ich weiß, dass er kommt und dass er bleibt.* — Я знаю, что он придёт и что он останется. (запятой перед *und* нет).
 
-**Сравнение с русским.** Запятая перед придаточным в обоих языках обязательна, но в немецком она ставится **и перед относительным местоимением, и после придаточного, если оно стоит внутри** (две запятые). Расширенный инфинитивный оборот выделяется запятой **не всегда**: в русском аналогичный деепричастный оборот выделяется всегда.
+**Сравнение с русским.** Запятая перед придаточным в обоих языках обязательна, но в немецком она ставится **и перед относительным местоимением, и после придаточного, если оно стоит внутри** (две запятые). Инфинитивный оборот с *zu* тоже отделяют запятой, хотя в русском переводе её часто нет: *Sie versucht, das Fenster zu öffnen* — «Она пытается открыть окно». До 2024 года во многих случаях эта запятая была необязательной, поэтому встречаются тексты без неё.
 
 ### Слитно или раздельно {level=B1}
 
@@ -4670,17 +4668,17 @@ Anna Schmidt
 | **Существительное + глагол** (как действие) | раздельно / слитно по значению | *Auto fahren, Rad fahren, Klavier spielen, Kaffee trinken* — раздельно; но *stattfinden, teilnehmen, standhalten* — слитно |
 | **Глагол + глагол** | раздельно | *spazieren gehen* (гулять), *kennenlernen* (познакомиться, слитно), *sitzen bleiben* |
 | **Прилагательное + глагол** (с буквальным значением) | раздельно | *schnell laufen* (быстро бежать), *gut gehen* |
-| **Прилагательное + глагол** (с новым значением) | слитно | *schwarzarbeiten, krankschreiben, kennenlernen* |
+| **Прилагательное + глагол** (с новым значением) | слитно | *schwarzarbeiten* (работать нелегально), *krankschreiben* (выдать больничный), *schwerfallen* (даваться с трудом) |
 | **Наречие + прилагательное** | раздельно | *sehr gut, nicht schlecht, ziemlich groß* |
 | **Предлог + существительное** (составные предлоги) | слитно | *anhand, zugunsten, infolge, mithilfe* (и *mit Hilfe*) |
 | **Составные существительные** | всегда слитно (или через дефис) | *Haustür, Kindergarten, Autobahn* |
 | **Числительные** | слитно | *einundzwanzig, zweitausend, dreihundert* |
 
-**Дефис:** ставится в сочетаниях с **аббревиатурами** (*die E-Mail, der UKW-Sender, die SMS-Nachricht*), **числами** (*die 3-Zimmer-Wohnung*), **иностранными словами** (*das Know-how*), **для ясности** (*die Schiff-Fahrt* → *Schifffahrt*, тройное *f* допустимо; *der Kaffee-Ersatz*), **ряды** (*Hin- und Rückfahrt*).
+**Дефис:** ставится в сочетаниях с **аббревиатурами** (*die E-Mail, der UKW-Sender, die SMS-Nachricht*), **числами** (*die 3-Zimmer-Wohnung*), **иностранными словами** (*das Know-how*), **для ясности** (*der Kaffee-Ersatz*; *die Schifffahrt* пишут с тремя *f*, но можно и *Schiff-Fahrt*), **ряды** (*Hin- und Rückfahrt*).
 
 ### Правописание заимствованных слов {level=B2}
 
-- **ph / th / rh** сохраняются в старых заимствованиях: *Physik, Philosophie, Theater, Mathematik, Rhythmus*; в новых и в обиходных словах — *f*: *Foto, Telefon, Fotograf*. В некоторых словах допустимы оба варианта: *Thunfisch / Tunfisch, Delphin / Delfin*.
+- **ph / th / rh** сохраняются в старых заимствованиях: *Physik, Philosophie, Theater, Mathematik, Rhythmus*; в новых и в обиходных словах — *f*: *Foto, Telefon, Fotograf*. В некоторых словах допустимы оба варианта: *Geographie / Geografie, Delphin / Delfin*.
 - **-ieren:** *studieren, telefonieren, fotografieren*.
 - **Англицизмы** часто сохраняют написание: *das Handy, der Computer, das Meeting, die Cloud, das Update, das Team*.
 - **-tion, -tät:** *Nation, Aktion, Universität* — всегда **t**.
@@ -4689,16 +4687,16 @@ Anna Schmidt
 
 | Знак | Правило | Пример |
 |---|---|---|
-| **Кавычки** | „…“ (нижние открывающие, верхние закрывающие) | *Er sagte: „Ich komme.“* |
+| **Кавычки** | „…“ (нижние открывающие, верхние закрывающие) | *Er sagte: „Ich komme.“* — Он сказал: «Я приду». |
 | **Двоеточие** | перед прямой речью, перечнем | *Er sagte: …* — **после** двоеточия с **большой буквы**, если полное предложение |
-| **Точка после порядкового числительного** | *der 1. Mai, am 30. November* | |
+| **Точка** | после порядкового числительного, записанного цифрой | *der 1. Mai, am 30. November* |
 | **Апостроф** | только при пропуске букв в разговорных формах и перед *s* у имён на *-s, -ß, -x, -z* | *Wie geht's?* (*geht es*), *Hans' Auto*, *Max' Idee*; в именах без таких окончаний апострофа **нет**: *Peters Auto, Annas Buch* |
 | **Тире / дефис** | дефис в составных, тире в расстановке | *Bahnhofstraße — Ecke Hauptstraße* |
 | **Скобки** | как в русском | |
 | **Вопросительный / восклицательный** | в конце, нет «?!» в формальном письме | |
 | **Нет пробела перед** | знаком препинания | *Wie geht's?* (не *\*Wie geht's ?*) |
 
-**Прямая речь:** в немецком: *„Ich komme“, sagte er.* (запятая **после** закрывающей кавычки — не внутри, в отличие от русского). *Er sagte: „Ich komme.“*
+**Прямая речь:** в немецком: *„Ich komme“, sagte er.* (запятая стоит **после** закрывающей кавычки, как и в русском, но тире нет). *Er sagte: „Ich komme.“* — Он сказал: «Я приду».
 
 ### Типичные ошибки
 
@@ -4795,7 +4793,7 @@ Anna Schmidt
 
 **Eins** — число; **ein** — артикль и числительное при существительном:
 
-- **Счёт и телефон:** *eins, zwei, drei.* *Ich wohne in Nummer **eins**.*
+- **Счёт и телефон:** *eins, zwei, drei.* *Ich wohne in Nummer **eins**.* — Я живу в доме номер один.
 - **Перед существительным:** *ein Tag, eine Woche, ein Jahr*.
 - **В составных числах** *eins* сохраняется в конце (*hunderteins* — 101), а перед существительным числительное тоже не склоняется: *hunderteins Tage* — сто один день.
 
@@ -4807,7 +4805,7 @@ Anna Schmidt
 
 **Исключения (формы без -s и -en):**
 - **единицы измерения мужского и среднего рода** — **ед. число**: *zwei Euro, fünf Cent, drei Meter, vier Kilo, zwei Glas Bier, zwei Paar Schuhe, fünf Mark*; но **женского рода** — мн.: *zwei Tassen, drei Flaschen, fünf Tonnen*.
-- **Время:** *zwei Jahre, fünf Tage, drei Stunden*.
+- **Единицы времени**, наоборот, стоят во множественном числе: *zwei Jahre, fünf Tage, drei Stunden*.
 
 **«Оба» и «по одному»:** *Beide Brüder wohnen weit weg.* — Оба брата живут далеко. *Die beiden wohnen weit weg.* — Эти двое живут далеко. *Beides* — «и то и другое»: *Ich mag beides.* — Мне нравится и то и другое. *Je* — «по»: *Sie bekamen je zwei Karten.* — Они получили по два билета.
 
@@ -4815,33 +4813,33 @@ Anna Schmidt
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **viel / viele** | много (неисчисл. / исчисл.) | *viel Zeit, viele Leute* |
-| **wenig / wenige** | мало | *wenig Geld, wenige Menschen* |
+| **viel / viele** | много (неисчисл. / исчисл.) | *viel Zeit, viele Leute* — много времени, много людей |
+| **wenig / wenige** | мало | *wenig Geld, wenige Menschen* — мало денег, мало людей |
 | **ein paar** | пара, несколько | *ein paar Minuten* — пару минут |
 | **einige** | несколько | *einige Fehler* — несколько ошибок |
-| **mehrere** | несколько, многие | *mehrere Tage* |
-| **manche** | некоторые | *manche Leute* |
-| **alle** | все | *alle Kinder* |
-| **beide** | оба | *beide Eltern* |
-| **ein bisschen / ein wenig** | немного | *ein bisschen Zucker* |
-| **etwas** | немного, что-то | *etwas Brot* |
-| **genug** | достаточно | *genug Geld* |
-| **zu viel / zu wenig** | слишком много / мало | *zu viel Salz* |
-| **jede(r)** | каждый | *jeden Tag* |
-| **kein** | ни один | *keine Zeit* |
-| **die Hälfte** | половина | *die Hälfte des Geldes* |
-| **das Doppelte / das Dreifache** | вдвое / втрое больше | *das Doppelte kosten* |
+| **mehrere** | несколько, многие | *mehrere Tage* — несколько дней |
+| **manche** | некоторые | *manche Leute* — некоторые люди |
+| **alle** | все | *alle Kinder* — все дети |
+| **beide** | оба | *beide Eltern* — оба родителя |
+| **ein bisschen / ein wenig** | немного | *ein bisschen Zucker* — немного сахара |
+| **etwas** | немного, что-то | *etwas Brot* — немного хлеба |
+| **genug** | достаточно | *genug Geld* — достаточно денег |
+| **zu viel / zu wenig** | слишком много / мало | *zu viel Salz* — слишком много соли |
+| **jede(r)** | каждый | *jeden Tag* — каждый день |
+| **kein** | ни один | *keine Zeit* — нет времени |
+| **die Hälfte** | половина | *die Hälfte des Geldes* — половина денег |
+| **das Doppelte / das Dreifache** | вдвое / втрое больше | *das Doppelte kosten* — стоить вдвое больше |
 
 ### Меры и упаковка {level=A2}
 
 - **das Kilo, das Pfund** (500 г), **das Gramm, der Liter, der Meter, der Zentimeter**: *ein Kilo Äpfel, ein Pfund Butter, zwei Liter Milch, ein Meter achtzig*.
-- **Дозировка:** *ein Glas Wasser* (один стакан воды), *eine Tasse Tee*, *eine Flasche Wein*, *eine Packung Nudeln*, *eine Dose Cola*, *ein Stück Kuchen*, *eine Scheibe Brot*.
+- **Порции и упаковка:** *ein Glas Wasser* (один стакан воды), *eine Tasse Tee*, *eine Flasche Wein*, *eine Packung Nudeln*, *eine Dose Cola*, *ein Stück Kuchen*, *eine Scheibe Brot*.
 - *Ein Kilo* / *zwei Kilo* (разг.: без -s).
 
 ### Типичные ошибки
 
 - *\*zwanzig-ein* → *einundzwanzig*.
-- *\*dreißig* ≠ *\*dreizig* → *dreißig*.
+- *\*dreizig* → *dreißig*.
 - *\*sechszehn, sechszig, siebenzehn* → *sechzehn, sechzig, siebzehn*.
 - *\*zwei Euros* → *zwei Euro*.
 - *\*fünf Jahren* → *fünf Jahre*.
@@ -4865,7 +4863,7 @@ Anna Schmidt
 | 4. | **der vierte** | 20. | **der zwanzigste** |
 | 5. | **der fünfte** | 21. | **der einundzwanzigste** |
 | 6. | **der sechste** | 30. | **der dreißigste** |
-| 7. | **der siebte** (не *\*siebente*) | 100. | **der hundertste** |
+| 7. | **der siebte** (реже *siebente*) | 100. | **der hundertste** |
 | 8. | **der achte** (не *\*achtte*) | 1000. | **der tausendste** |
 | 9. | **der neunte** | | |
 | 10. | **der zehnte** | | |
@@ -4892,7 +4890,7 @@ Anna Schmidt
 
 | Что | Формулировка | Пример |
 |---|---|---|
-| **Дата** | *am* + порядковое (Dat.) | *am dritten Oktober*, *am 3. Oktober* |
+| **Дата** | *am* + порядковое (Dat.) | *am dritten Oktober* — третьего октября, *am 3. Oktober* |
 | **Вопрос** | *Der Wievielte ist heute?* / *Welches Datum haben wir heute?* | *Heute ist der 30. November.* — Сегодня 30 ноября. |
 | **Месяц** | *im* + месяц | *im Mai* — в мае |
 | **Год** | *im Jahr* + год или просто год | *2026* |
@@ -4928,19 +4926,18 @@ Anna Schmidt
 | Форма | Значение | Пример |
 |---|---|---|
 | **einmal, zweimal, dreimal** | один раз, два раза | *Ich war schon zweimal in Berlin.* — Я был в Берлине два раза. |
-| **das erste Mal, zum ersten Mal** | в первый раз | *Das ist das erste Mal.* |
+| **das erste Mal, zum ersten Mal** | в первый раз | *Das ist das erste Mal.* — Это в первый раз. |
 | **mehrmals, oftmals** | неоднократно | |
 | **einfach, doppelt, dreifach** | простой, двойной, тройной | *ein doppelter Espresso* — двойной эспрессо |
-| **das Doppelte, das Dreifache** | вдвое / втрое | *das Doppelte kosten* |
-| **erstens, zweitens, drittens** | во-первых … | *Erstens habe ich keine Zeit, zweitens …* |
+| **das Doppelte, das Dreifache** | вдвое / втрое | *das Doppelte kosten* — стоить вдвое больше |
+| **erstens, zweitens, drittens** | во-первых … | *Erstens habe ich keine Zeit, zweitens …* — Во-первых, у меня нет времени, во-вторых… |
 | **zu zweit, zu dritt** | вдвоём, втроём | *Wir fahren zu dritt.* — Едем втроём. |
 | **zu viert** | вчетвером | |
-| **beide** | оба | *Wir beide.* |
+| **beide** | оба | *Wir beide.* — Мы оба. |
 | **zweifach, dreifach** | двукратно | |
 
 ### Типичные ошибки
 
-- *\*der siebente* — допустимо, но стандарт: *der siebte*.
 - *\*der acht* → *der achte*.
 - *\*am erste Mai* → *am **ersten** Mai* (Dativ: *-en*).
 - *\*Der 3 Oktober* → *Der **3.** Oktober* (с точкой).
@@ -4995,10 +4992,10 @@ Anna Schmidt
 
 ### Даты и календарь {level=A2}
 
-- *Heute ist der 30. November.* / *Heute ist Montag.*
-- *Wann hast du Geburtstag? — Am 5. Mai.*
+- *Heute ist der 30. November.* — Сегодня 30 ноября. / *Heute ist Montag.* — Сегодня понедельник.
+- *Wann hast du Geburtstag? — Am 5. Mai.* — Когда у тебя день рождения? — Пятого мая.
 - *Der Wievielte ist heute?* — Какое сегодня число?
-- *Von Montag bis Freitag; am Wochenende; unter der Woche.*
+- *Von Montag bis Freitag; am Wochenende; unter der Woche.* — С понедельника по пятницу; на выходных; в будни.
 - *Feiertage:* *Neujahr (1. Januar), Karfreitag, Ostern, der Tag der Arbeit (1. Mai), Pfingsten, der Tag der Deutschen Einheit (3. Oktober), Weihnachten (25. und 26. Dezember), Silvester (31. Dezember).* В Германии часть праздников зависит от федеральной земли.
 
 ### Деньги {level=A1}
@@ -5008,7 +5005,7 @@ Anna Schmidt
 | **Валюта** | *der Euro* (€), *der Cent*; в Швейцарии — *der (Schweizer) Franken* (CHF) / *der Rappen* |
 | **Запись** | *12,50 €* / *12,50 Euro* / *€ 12,50* — запятая отделяет центы |
 | **Чтение** | *zwölf Euro fünfzig* / *zwölf fünfzig* (разг.) |
-| **Цена** | *Das kostet zehn Euro.* / *Wie viel kostet das?* |
+| **Цена** | *Das kostet zehn Euro.* — Это стоит десять евро. / *Wie viel kostet das?* |
 | **Оплата** | *bar* (наличными), *mit Karte* (картой), *kontaktlos*, *überweisen* (перевести) |
 | **Сдача** | *Stimmt so.* — Сдачи не надо. |
 | **Скидка / НДС** | *der Rabatt, die Mehrwertsteuer (MwSt.), brutto / netto* |
@@ -5030,23 +5027,22 @@ Hauptstraße 12
 ```
 
 - **Номер дома — после названия улицы**: *Hauptstraße 12* (не *\*12 Hauptstraße*).
-- **Индекс** (*die Postleitzahl, PLZ*) — **пять цифр** перед городом.
-- **Этаж и квартира:** *3. OG* (*Obergeschoss*, третий этаж), *EG* (*Erdgeschoss*, первый этаж), *Hinterhaus*, *Wohnung 5*.
+- **Индекс** (*die Postleitzahl, PLZ*) — **пять цифр** перед городом (в Австрии и Швейцарии четыре).
+- **Этаж и квартира:** *3. OG* (*Obergeschoss*, четвёртый этаж по-русски), *EG* (*Erdgeschoss*, первый этаж), *Hinterhaus*, *Wohnung 5*.
 - **Этаж:** в Германии **первый этаж — *Erdgeschoss* (EG)**, а *erster Stock* — **второй** по-русски: *im ersten Stock* = на втором этаже (по нумерации в России).
 
 ### Размеры и температура {level=A2}
 
 - **Метрическая система:** *Meter, Kilometer, Kilo, Gramm, Liter*. *Er ist 1,80 m groß.* — *eins achtzig*.
-- **Температура:** *Grad Celsius*: *Es hat 20 Grad.* / *Es sind zwanzig Grad.* Для лихорадки: *Er hat 38,5 Fieber.* — *achtunddreißig fünf*.
-- **Скорость:** *km/h*: *Tempo 50.*
+- **Температура:** *Grad Celsius*: *Es hat 20 Grad.* / *Es sind zwanzig Grad.* — Двадцать градусов. Для лихорадки: *Er hat 38,5 Fieber.* — *achtunddreißig fünf*.
+- **Скорость:** *km/h*: *Tempo 50.* — Скорость до 50 км/ч.
 
 ### Типичные ошибки
 
 - *\*halb acht* в значении 8:30 → 8:30 — *halb neun*; *halb acht* = 7:30.
-- *\*Es ist 8 Uhr 30* (вслух) → *Es ist halb neun.* / *acht Uhr dreißig* (официально).
-- *\*im Jahre 2020* → *im Jahr 2020* / *2020*.
+- *\*in 2020* → *im Jahr 2020* / *2020* (*im Jahre 2020* — книжно).
 - *\*12 Hauptstraße* → *Hauptstraße 12*.
-- *\*Das Büro ist im ersten Stock* — по-русски это второй этаж; *Erdgeschoss* (EG) — первый этаж.
+- *Das Büro ist im ersten Stock* (Офис на втором этаже) — *erster Stock* по-русски второй этаж; *Erdgeschoss* (EG) — первый этаж.
 
 # Часть 7. Живая речь и регионы {.part}
 
@@ -5086,7 +5082,7 @@ Hauptstraße 12
 | **этот год** | *dieses Jahr* | ***heuer*** | *dieses Jahr* |
 | **чердак** | *Dachboden* | *Dachboden* | *Estrich* |
 | **столовая** | *Kantine* | *Kantine* | *Kantine* / *Mensa* |
-| **спасибо** | *Danke* | *Danke* | ***Merci*** (шутл.) |
+| **спасибо** | *Danke* | *Danke* | ***Merci*** (обычное слово) |
 | **приятного аппетита** | *Guten Appetit!* | *Mahlzeit!* | *En Guete!* |
 
 **Приветствия** — в [разделе 37](#вежливость). Разница в вежливости: в Швейцарии и Австрии церемониальные формы чаще (*Grüezi, Servus, Pfiat di*).
@@ -5095,7 +5091,7 @@ Hauptstraße 12
 
 | Особенность | Германия | Австрия / Юг | Швейцария |
 |---|---|---|---|
-| **Perfekt с *sein*** (stehen, sitzen, liegen) | *Ich habe gesessen.* | *Ich bin gesessen.* | *Ich bin gesessen.* |
+| **Perfekt с *sein*** (stehen, sitzen, liegen) | *Ich habe gesessen.* — Я сидел. | *Ich bin gesessen.* — Я сидел. | *Ich bin gesessen.* — Я сидел. |
 | **Präteritum** | в разговоре редко | **почти нет**, только *war / hatte* | **нет** (кроме *war*) |
 | **ß** | *Straße* | *Straße* | ***Strasse*** (ß нет) |
 | **Род** | *die E-Mail* | *das E-Mail* | *das E-Mail* / *die E-Mail* |
@@ -5124,18 +5120,18 @@ Hauptstraße 12
 
 - **Сокращения и слияния** (*Verschleifung*): *geht's, hab ich, kann ich, ham wir, nich, wat, 'ne, 'n, 'nen* (*eine, ein, einen*), *ned* (юг: *nicht*).
 - **Выпадение конечного -e:** *ich hab* (*habe*), *ich komm* (*komme*), *ich weiß nich*.
-- **Звательный / вопросительный *ne? / nicht? / oder? / gell?* / *wa?*.**
+- **Вопросительные хвостики** в конце фразы: *ne? / nicht? / oder? / gell? / wa?* — да? / не так ли?
 - **Дательный притяжательный:** *Dem Peter sein Auto* (вместо *Peters Auto*) — просторечие.
 - **Weil + V2:** *Ich komme nicht, weil ich hab keine Zeit.* — разговорное.
-- **Wo** вместо относительного: *Die Frau, wo da steht …* (юг, разговорно).
-- **Tun-Umschreibung:** *Er tut kochen.* (юг, диалект).
+- **Wo** вместо относительного: *Die Frau, wo da steht …* — Женщина, которая там стоит… (юг, разговорно).
+- **Tun-Umschreibung:** *Er tut kochen.* — Он готовит. (юг, диалект).
 - **am + Infinitiv** (прогрессив): *Ich bin am Kochen.* — Я как раз готовлю (запад, центр, повсеместно в разговоре).
 
 ### Что нужно знать иностранцу
 
 - **Стандарт** — основа. Диалектные формы **понимайте**, но не используйте в письме.
-- **В Швейцарии** с иностранцами **переходят на *Hochdeutsch***: просто просите говорить медленнее: *Könnten Sie bitte Hochdeutsch sprechen?*
-- **Австрийская лексика** встречается в меню и документах: *Paradeiser, Erdäpfel, Marillen* (абрикосы), *Palatschinken* (блины), *Topfen*.
+- **В Швейцарии** с иностранцами **переходят на *Hochdeutsch***: просто просите говорить медленнее: *Könnten Sie bitte Hochdeutsch sprechen?* — Не могли бы вы говорить на литературном немецком?
+- **Австрийская лексика** встречается в меню и документах: *Paradeiser* (помидоры), *Erdäpfel* (картофель), *Marillen* (абрикосы), *Palatschinken* (блины), *Topfen* (творог).
 - **Швейцарские объявления** используют *ss* (*Strasse*) и французские заимствования (*Billett, Trottoir, Perron* — платформа).
 
 ### Типичные ошибки
@@ -5175,7 +5171,7 @@ Hauptstraße 12
 |---|---|
 | *Gut, danke. Und dir?* | Хорошо, спасибо. А тебе? |
 | *Super! / Prima! / Bestens!* | Отлично! |
-| *Muss ja.* [разг.] | Да так, надо же. |
+| *Muss ja.* [разг.] | Да куда деваться, живём. |
 | *Es geht.* / *Naja, es geht.* | Так себе. |
 | *Nicht schlecht.* | Неплохо. |
 | *Na ja, wie immer.* | Ну, как всегда. |
@@ -5213,7 +5209,7 @@ Hauptstraße 12
 | **Чаевые** | в Германии принято округлять до ближайшего евро (**5–10 %**), *Trinkgeld* — на словах: *Stimmt so.* |
 | **Приятного аппетита** | *Guten Appetit!* / *Mahlzeit!* (в Германии в обед), *En Guete!* (Швейцария) |
 
-**Ресторанные особенности:** платит каждый **за себя** (*getrennt*) — это норма; воду обычно **платно** (*mit* или *ohne Kohlensäure*: с газом / без). *Leitungswasser* (водопроводная вода) просят как *ein Glas Leitungswasser, bitte.*
+**Ресторанные особенности:** платит каждый **за себя** (*getrennt*) — это норма; воду обычно **платно** (*mit* или *ohne Kohlensäure*: с газом / без). *Leitungswasser* (водопроводная вода) просят как *ein Glas Leitungswasser, bitte.* — Стакан воды из-под крана, пожалуйста.
 
 ### Еда по часам, Mittagstisch и Kaffee und Kuchen {level=A2}
 
@@ -5248,8 +5244,8 @@ Hauptstraße 12
 - *Wie viel kostet das?* — Сколько стоит?
 - *Das ist mir zu teuer.* — Мне слишком дорого. *Haben Sie etwas Günstigeres?* — Есть подешевле?
 - *Ich nehme es.* — Беру.
-- *Zahlen Sie bar oder mit Karte?* — Платите наличными или картой? *Mit Karte, bitte.*
-- *Brauchen Sie eine Tüte?* — Нужен пакет? *Nein, danke, ich habe einen Beutel dabei.*
+- *Zahlen Sie bar oder mit Karte?* — Платите наличными или картой? *Mit Karte, bitte.* — Картой, пожалуйста.
+- *Brauchen Sie eine Tüte?* — Нужен пакет? *Nein, danke, ich habe einen Beutel dabei.* — Нет, спасибо, у меня с собой сумка.
 - *Haben Sie eine Kundenkarte?* — Есть карта клиента?
 - *Kann ich das umtauschen?* — Можно обменять? *Ich möchte das zurückgeben.* — Хочу вернуть.
 - *Der Kassenzettel / Kassenbon* — чек.
@@ -5286,7 +5282,7 @@ Hauptstraße 12
 
 - *Entschuldigung, wie komme ich zum Bahnhof?* — Извините, как пройти на вокзал?
 - *Gehen Sie geradeaus.* — Идите прямо. *Gehen Sie links / rechts.* — Идите налево / направо.
-- *Nehmen Sie die erste Straße links.* — Свернёте на первую улицу налево.
+- *Nehmen Sie die erste Straße links.* — Сверните на первую улицу налево.
 - *Es ist gleich um die Ecke.* — Это сразу за углом.
 - *Es ist nicht weit, nur fünf Minuten zu Fuß.* — Недалеко, пять минут пешком.
 - *Ich bin fremd hier.* — Я здесь не местный.
@@ -5302,11 +5298,11 @@ Hauptstraße 12
 | **Попросить** | *Kann ich bitte Herrn Weber sprechen?* — Можно господина Вебера? |
 | **Ответ** | *Einen Moment, ich verbinde Sie.* — Минутку, соединяю. |
 | **Нет на месте** | *Er ist leider nicht da.* — Его нет. *Kann ich etwas ausrichten?* — Могу что-то передать? |
-| **Перезвонить** | *Ich rufe später noch mal an.* / *Rufen Sie mich bitte zurück.* |
-| **Плохая связь** | *Die Verbindung ist schlecht.* — Плохая связь. *Ich verstehe Sie schlecht.* |
+| **Перезвонить** | *Ich rufe später noch mal an.* — Я перезвоню позже. / *Rufen Sie mich bitte zurück.* — Перезвоните мне, пожалуйста. |
+| **Плохая связь** | *Die Verbindung ist schlecht.* — Плохая связь. *Ich verstehe Sie schlecht.* — Я вас плохо слышу. |
 | **Закончить** | *Danke für Ihren Anruf. Auf Wiederhören!* — Спасибо за звонок. До свидания! (по телефону — *Wiederhören*) |
 | **Автоответчик** | *Bitte hinterlassen Sie eine Nachricht.* — Оставьте сообщение. |
-| **По буквам** | *Können Sie das bitte buchstabieren?* Названия букв и формулы вроде *A wie Anton* — в [разделе 38](#по-буквам). |
+| **По буквам** | *Können Sie das bitte buchstabieren?* — Продиктуете, пожалуйста, по буквам? Названия букв и формулы вроде *A wie Anton* — в [разделе 38](#по-буквам). |
 
 ### У врача и в аптеке {level=A2}
 
@@ -5369,14 +5365,14 @@ Hauptstraße 12
 - *Die Heizung funktioniert nicht.* — Не работает отопление.
 - *Ich muss umziehen.* — Мне надо переезжать.
 - *WG (Wohngemeinschaft)* — совместная аренда комнат: *Ich suche ein WG-Zimmer.* — Ищу комнату в WG.
-- **Ruhezeiten** — часы тишины (22:00–6:00, в воскресенье весь день): *Sonntags ist Ruhetag.*
+- **Ruhezeiten** — часы тишины (22:00–6:00, в воскресенье весь день): *Sonntags ist Ruhetag.* — По воскресеньям — день тишины.
 
-### Work и коллеги {level=B1}
+### Работа и коллеги {level=B1}
 
 - *Wie war dein Tag?* — Как прошёл день?
 - *Ich habe Feierabend.* — Рабочий день окончен. *Schönen Feierabend!* — Хорошего вечера!
 - *Ich nehme mir einen Tag frei / Urlaub.* — Беру выходной / отпуск.
-- *Ich bin krank gemeldet.* — Я на больничном.
+- *Ich bin krankgeschrieben.* — Я на больничном.
 - *Kurze Pause?* — Небольшой перерыв? *Kaffeepause* — перерыв на кофе.
 - *Das Meeting ist um zehn.* — Встреча в десять.
 - *Homeoffice* — удалённая работа. *Ich arbeite heute im Homeoffice.* — Сегодня работаю дома.
@@ -5551,11 +5547,11 @@ Hauptstraße 12
 | *Ich denke / glaube, …* | Я думаю… |
 | *Für mich ist …* | Для меня… |
 | *Ich würde sagen, …* | Я бы сказал, что… |
-| *Wenn du mich fragst, …* | Если ты меня спросишь… |
+| *Wenn du mich fragst, …* | Если хочешь знать моё мнение… |
 | *Meines Wissens …* | Насколько я знаю… |
 | *Ich habe den Eindruck, dass …* | У меня впечатление, что… |
-| *Das kommt darauf an.* | Это зависит. |
-| *Das hängt davon ab.* | Это зависит от того. |
+| *Das kommt darauf an.* | Смотря по обстоятельствам. |
+| *Das hängt davon ab, ob …* | Это зависит от того, … ли … |
 | *Es kommt drauf an, ob …* | Смотря, будет ли … |
 
 ### Нейтральная и вежливая «неопределённость» {level=B1}
@@ -5851,7 +5847,7 @@ Hauptstraße 12
 | Я согласен | *Geht klar!* [разг.] | *Ich bin einverstanden.* | *Ich nehme Ihr Angebot an.* |
 | Позвони(те) мне | *Klingel mal durch.* [разг.] | *Ruf mich an, wenn du kannst.* | *Sie erreichen mich unter dieser Nummer.* |
 | Не работает | *Das Ding ist hin.* [разг.] | *Das funktioniert nicht.* | *Das Gerät ist defekt.* |
-| Извини(те) за опоздание | *Sorry, bin spät dran.* [разг.] | *Entschuldige die Verspätung.* | *Ich bitte die Verspätung zu entschuldigen.* |
+| Извини(те) за опоздание | *Sorry, bin spät dran.* [разг.] | *Entschuldige die Verspätung.* | *Ich bitte, die Verspätung zu entschuldigen.* |
 | Он ушёл с работы | *Er hat den Job geschmissen.* [разг.] | *Er hat gekündigt.* | *Er hat das Arbeitsverhältnis beendet.* |
 
 Отличается дистанция между людьми, а не смысл. Дословно: *ein Vermögen* — «состояние», *durchklingeln* — «прозвонить», *hin sein* — «сломаться, пропасть», *schmeißen* — «швырнуть».
@@ -5963,7 +5959,7 @@ Hauptstraße 12
 | *Mistwetter!* / *Schmuddelwetter!* / *Hundewetter!* [разг.] | Мерзкая погода! |
 | *Schönes Wetter heute, nicht?* | Хорошая сегодня погода, да? |
 | *Wir haben Glück mit dem Wetter.* | Нам повезло с погодой. |
-| *Es ist aprilwetterhaft.* | Погода непостоянная (как в апреле: *Aprilwetter*). |
+| *Das ist richtiges Aprilwetter.* | Погода меняется каждый час (как в апреле). |
 
 В Германии погода — вечная тема *Smalltalk*. Типичный ход: *Schon wieder Regen!* — *Ja, typisch!* — Опять дождь! — Да, как всегда!
 
@@ -6052,7 +6048,7 @@ Hauptstraße 12
 |---|---|---|
 | Идите прямо | *Gehen Sie geradeaus.* | *immer geradeaus* — всё время прямо. |
 | Поверните направо / налево | *Biegen Sie rechts / links ab.* | *abbiegen* — сворачивать; в разговоре проще: *Gehen Sie rechts.* — Идите направо. |
-| Вторая улица налево | *die zweite Straße links* | *Nehmen Sie die zweite links.* — Свернёте на вторую налево. |
+| Вторая улица налево | *die zweite Straße links* | *Nehmen Sie die zweite links.* — Сверните на вторую налево. |
 | Перейдите улицу | *Gehen Sie über die Straße.* | *über die Kreuzung* — через перекрёсток. |
 | До светофора | *bis zur Ampel* | *An der Ampel links.* — На светофоре налево. |
 | На перекрёстке | *an der Kreuzung* | *am Kreisverkehr* — на круговом движении. |
@@ -6213,7 +6209,7 @@ Hauptstraße 12
 | *Da liegt der Hund begraben.* (здесь зарыта собака) | вот в чём дело | *Ach, da liegt der Hund begraben!* — Так вот где собака зарыта! |
 | *Schwein haben* (иметь свинью) | повезти | *Da hast du aber Schwein gehabt!* [разг.] — Ну тебе и повезло! |
 | *Ich glaub, mein Schwein pfeift!* [разг.] (кажется, моя свинья свистит) | ушам своим не верю | *Er will mehr Geld? Ich glaub, mein Schwein pfeift!* — Он хочет больше денег? Ну это уже слишком! |
-| *mit den Hühnern ins Bett gehen* (ложиться с курами) | ложиться очень рано | *Opa geht mit den Hühnern ins Bett.* — Дедушка ложится с петухами. |
+| *mit den Hühnern ins Bett gehen* (ложиться с курами) | ложиться очень рано | *Opa geht mit den Hühnern ins Bett.* — Дедушка ложится с курами. |
 | *einen Kater haben* (иметь кота) | страдать похмельем | *Nach der Party hatte ich einen Kater.* — После вечеринки у меня было похмелье. |
 | *Affentheater* (обезьяний театр) | цирк, балаган | *Was soll dieses Affentheater?* — Что это за цирк? |
 
@@ -6224,7 +6220,7 @@ Hauptstraße 12
 | *pleite sein* [разг.] | быть на мели | *Ich bin total pleite.* — Я совсем на мели. |
 | *Das kostet ein Vermögen.* | стоит целое состояние | *Die Reparatur hat ein Vermögen gekostet.* — Ремонт обошёлся в целое состояние. |
 | *Feierabend machen* | закончить рабочий день | *Lass uns Feierabend machen.* — Давай закругляться. *Schönen Feierabend!* — Хорошего вечера (после работы)! |
-| *blau machen* (делать синее) | прогулять работу | *Er hat gestern blaugemacht.* — Он вчера прогулял. |
+| *blaumachen* (делать синее) | прогулять работу | *Er hat gestern blaugemacht.* — Он вчера прогулял. |
 | *auf Zack sein* [разг.] | быть расторопным | *Die neue Kollegin ist echt auf Zack.* — Новая коллега очень толковая. |
 | *Es ist höchste Eisenbahn.* (самая высокая железная дорога) | пора, давно пора | *Es ist höchste Eisenbahn, wir müssen los!* — Пора бежать! |
 | *auf die lange Bank schieben* (отодвинуть на длинную скамью) | откладывать в долгий ящик | *Schieb das nicht auf die lange Bank.* — Не откладывай это. |
@@ -6243,7 +6239,7 @@ Hauptstraße 12
 ### Пословицы {level=B2}
 
 - *Aller Anfang ist schwer.* — Лиха беда начало.
-- *Übung macht den Meister.* — Повторение — мать учения.
+- *Übung macht den Meister.* — Навык мастера ставит.
 - *Morgenstund hat Gold im Mund.* — Кто рано встаёт, тому бог подаёт.
 - *Wer A sagt, muss auch B sagen.* — Назвался груздем — полезай в кузов.
 - *Ordnung muss sein.* — Порядок прежде всего (часто с иронией о немцах).
@@ -6270,30 +6266,30 @@ Hauptstraße 12
 |---|---|---|
 | **Alter** [разг.] | «старик», обращение к другу | *Alter, was geht?* — Чувак, как дела? |
 | **Digga / Digger** [молод.] | «чувак» (Гамбург) | *Digga, echt jetzt?* — Чувак, серьёзно? |
-| **Kumpel** | приятель | *Er ist mein Kumpel.* |
+| **Kumpel** | приятель | *Er ist mein Kumpel.* — Он мой приятель. |
 | **Typ / Kerl** | парень, тип | *Ein netter Typ.* — Приятный парень. |
 | **Kohle / Knete / Asche** [разг.] | деньги | *Ich habe keine Kohle.* — У меня нет денег. |
 | **Bock haben auf …** [разг.] | хотеть, иметь охоту | *Ich hab Bock auf Pizza.* — Хочется пиццы. *Null Bock.* — Совсем не хочется. |
 | **geil** [разг., молод.] | круто, классно (ранее — вульгарно) | *Das ist geil!* — Это круто! |
-| **krass** | жёстко, сильно (хорошо и плохо) | *Das war krass.* |
-| **mega / super / echt** | усилители: очень, ну очень | *mega gut, echt gut* |
-| **cool** | круто | *Das ist cool.* |
-| **lecker** | вкусно | *Das ist lecker.* |
-| **Quatsch / Blödsinn / Käse** [разг.] | ерунда | *Das ist doch Quatsch!* |
+| **krass** | жёстко, сильно (хорошо и плохо) | *Das war krass.* — Это было сильно. |
+| **mega / super / echt** | усилители: очень, ну очень | *mega gut, echt gut* — очень круто, правда хорошо |
+| **cool** | круто | *Das ist cool.* — Это круто. |
+| **lecker** | вкусно | *Das ist lecker.* — Это вкусно. |
+| **Quatsch / Blödsinn / Käse** [разг.] | ерунда | *Das ist doch Quatsch!* — Да это же ерунда! |
 | **Mist** | досада | *So ein Mist!* — Вот чёрт! |
 | **nervig / nerven** | раздражающий / раздражать | *Du nervst.* — Ты меня достаёшь. |
-| **abhängen** | тусоваться | *Wir hängen oft zusammen ab.* |
+| **abhängen** | тусоваться | *Wir hängen oft zusammen ab.* — Мы часто тусуемся вместе. |
 | **chillen** | расслабляться | *Heute chille ich nur.* — Сегодня просто отдыхаю. |
 | **abgehen** | происходить / отрываться | *Was geht ab?* — Что происходит? |
 | **Bude** | комната, берлога | *Meine Bude ist klein.* — Моя комнатушка маленькая. |
-| **Klamotten** | шмотки | *neue Klamotten kaufen* |
-| **pennen** | спать | *Ich penne bis zehn.* |
+| **Klamotten** | шмотки | *neue Klamotten kaufen* — купить новые шмотки |
+| **pennen** | спать | *Ich penne bis zehn.* — Я дрыхну до десяти. |
 | **Kippe** | сигарета | |
 | **Knast** | тюрьма | |
 | **Pfusch** | халтура | |
 | **Mensa** | университетская столовая | |
-| **Uni** | университет | *Ich gehe zur Uni.* |
-| **Abi** | аттестат зрелости | *Ich mache nächstes Jahr Abi.* |
+| **Uni** | университет | *Ich gehe zur Uni.* — Я иду в университет. |
+| **Abi** | аттестат зрелости | *Ich mache nächstes Jahr Abi.* — В следующем году я сдаю выпускные экзамены. |
 | **Azubi** | ученик, обучающийся профессии | |
 | **Kita** | детский сад | |
 | **WG** | совместная аренда квартиры | |
@@ -6305,7 +6301,7 @@ Hauptstraße 12
 
 | Слово | Значение |
 |---|---|
-| **lost** | потерянный, не понимающий (*Ich bin lost.*) |
+| **lost** | потерянный, не понимающий (*Ich bin lost.* — Я вообще не понимаю, что происходит.) |
 | **cringe** | неловко, стыдно за других |
 | **safe** | конечно, наверняка (*Safe!*) |
 | **läuft bei dir** | у тебя всё отлично (*Läuft bei dir!*) |
@@ -6318,7 +6314,7 @@ Hauptstraße 12
 | **Slay** | круто сделал(а) |
 | **Hater** | ненавистник |
 | **Fail** | провал |
-| **Flex** | хвастаться |
+| **flexen** | хвастаться |
 | **ghosten** | пропасть без объяснений |
 | **vibe** | настроение, атмосфера |
 | **random** | случайный |
@@ -6335,7 +6331,7 @@ Hauptstraße 12
 | **das Handy** | мобильный (в английском — *mobile / cell phone*) |
 | **der Beamer** | проектор (в английском — *projector*) |
 | **das Public Viewing** | совместный просмотр матча на экране |
-| **das Home Office** | удалённая работа (*mobiles Arbeiten*) |
+| **das Homeoffice** | удалённая работа (*mobiles Arbeiten*) |
 | **das Meeting, der Call, das Update** | встреча, звонок, обновление |
 | **downloaden / uploaden** | скачать / загрузить |
 | **googeln** | искать в Google |
@@ -6346,7 +6342,7 @@ Hauptstraße 12
 | **der Pullunder** | безрукавка |
 | **das Dressing** | соус для салата |
 | **das Mobbing** | травля |
-| **das Body Bag** | сумка через плечо |
+| **der Bodybag** | сумка через плечо |
 
 Глаголы английского происхождения спрягаются как слабые: *ich google, du googelst, er hat gegoogelt; ich maile, ich habe gemailt*.
 
@@ -6369,7 +6365,7 @@ Hauptstraße 12
 | **Nr.** | Nummer | номер |
 | **Str.** | Straße | улица |
 | **Tel.** | Telefon | телефон |
-| **Std.** | Stunde | час |
+| **Std.** | Stunde(n) | час(ы) |
 | **MwSt.** | Mehrwertsteuer | НДС |
 | **Dr., Prof.** | Doktor, Professor | |
 
@@ -6687,7 +6683,7 @@ Hauptstraße 12
 | 11 | \**Wir treffen um acht.* | *Wir treffen uns um acht.* — Встречаемся в восемь. | *Sich treffen*: [раздел&nbsp;7](#возвратные-глаголы). |
 | 12 | \**Wenn ich Zeit würde haben …* | *Wenn ich Zeit hätte …* — Если бы у меня было время… | *Haben* → *hätte*: [раздел&nbsp;3](#конъюнктив). |
 | 13 | \**Als ich komme, rufe ich an.* | *Wenn ich komme, rufe ich an.* — Когда приду, позвоню. | *Als* — только о прошлом: [раздел&nbsp;15](#придаточные-предложения). |
-| 14 | \**Wenn ich klein war …* | *Als ich klein war …* — Когда я был маленьким… | Одно время в прошлом — *als*: [раздел&nbsp;15](#придаточные-предложения). |
+| 14 | \**Wenn ich klein war …* | *Als ich klein war …* — Когда я был маленьким… | Один период в прошлом — *als*: [раздел&nbsp;15](#придаточные-предложения). |
 | 15 | \**Ich weiß ihn.* | *Ich kenne ihn.* — Я его знаю. | Человека — *kennen*: [раздел&nbsp;13](#похожие-глаголы-2). |
 | 16 | \**Mir gefällt schwimmen.* | *Ich schwimme gern.* — Я люблю плавать. | Любимое занятие — *gern*: [раздел&nbsp;31](#короткие-слова). |
 | 17 | \**Ich gehe nach Berlin mit dem Zug.* | *Ich fahre mit dem Zug nach Berlin.* — Еду в Берлин поездом. | На транспорте — *fahren*: [раздел&nbsp;12](#похожие-глаголы). |
@@ -6716,7 +6712,7 @@ Hauptstraße 12
 | 30 | \**Ich frage dir.* | *Ich frage dich.* — Я тебя спрашиваю. | *Fragen* + Akkusativ: [раздел&nbsp;11](#управление-глаголов). |
 | 31 | \**Mit mein Bruder* | *Mit meinem Bruder* — с моим братом | *Mit* + Dativ: [раздел&nbsp;29](#предлоги). |
 | 32 | \**Der Tisch? Es ist neu.* | *Der Tisch? Er ist neu.* — Стол? Он новый. | Местоимение повторяет род: [раздел&nbsp;27](#местоимения). |
-| 33 | \**Ich wasche meine Hände.* | *Ich wasche mir die Hände.* — Я мою руки. | Чьи руки, показывает *mir*: [раздел&nbsp;7](#возвратные-глаголы). |
+| 33 | \**Ich wasche mich die Hände.* | *Ich wasche mir die Hände.* — Я мою руки. | Есть прямое дополнение, поэтому *mir*: [раздел&nbsp;7](#возвратные-глаголы). |
 | 34 | \**Eine gute Wein* | *Ein guter Wein* — хорошее вино | *Der Wein*: мужской род: [раздел&nbsp;25](#склонение-прилагательных). |
 | 35 | \**Der Mädchen* | *Das Mädchen* — девочка | *-chen* — средний род: [раздел&nbsp;21](#род). |
 | 36 | \**Ich kenne der Student.* | *Ich kenne den Studenten.* — Я знаю этого студента. | Слабое склонение: *-en*: [раздел&nbsp;22](#множественное-число). |
@@ -6808,7 +6804,7 @@ Hauptstraße 12
 | **Не хватает** | *fehlen* | [раздел&nbsp;11](#управление-глаголов) |
 | **Неужели** | *wirklich?; echt?* | [раздел&nbsp;45](#реакции-и-мнение) |
 | **Ничего себе!** | *Wahnsinn!; krass!* | [раздел&nbsp;45](#реакции-и-мнение) |
-| **Ну** | *na; tja; also* | [раздел&nbsp;32](#связующие-слова) |
+| **Ну** | *na; tja; also* | [раздел&nbsp;30](#модальные-частицы) |
 | **Оба, обе** | *beide; die beiden; beides* | [раздел&nbsp;40](#числа-и-количества) |
 
 ### О–Р {#указатель-о-р}
@@ -6823,7 +6819,7 @@ Hauptstraße 12
 | **По-моему** | *meiner Meinung nach; ich finde* | [раздел&nbsp;45](#реакции-и-мнение) |
 | **Пока** (в то время как) | *während; solange* | [раздел&nbsp;15](#придаточные-предложения) |
 | **Пока не** | *bis* | [раздел&nbsp;15](#придаточные-предложения) |
-| **Получается** (удаётся) | *es klappt; schaffen; gelingen* — *Es hat geklappt!* — Получилось! | [раздел&nbsp;13](#похожие-глаголы-2) |
+| **Получается** (удаётся) | *es klappt; schaffen; gelingen* — *Es hat geklappt!* — Получилось! | [раздел&nbsp;11](#управление-глаголов) |
 | **Пора** | *es ist Zeit* — *Es ist Zeit zu gehen.* — Пора идти. | — |
 | **Прийти** | *kommen; ankommen* | [раздел&nbsp;12](#похожие-глаголы) |
 | **Просто** | *einfach; halt* | [раздел&nbsp;30](#модальные-частицы) |
